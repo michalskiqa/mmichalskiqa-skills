@@ -1,0 +1,8 @@
+{
+  "name": "test-data-pools",
+  "version": "0.2.0",
+  "description": "Lists to draw from when making test or seed data: common U.S. and Spanish people names, scrambled nonprofit business names, common street names and sampled postal codes for the U.S., Canada and Mexico.",
+  "author": {
+    "name": "Miranda Michalski"
+  }
+}

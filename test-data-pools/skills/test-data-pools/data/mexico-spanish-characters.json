@@ -1,0 +1,7500 @@
+{
+ "title": "Mexico test data, Spanish characters",
+ "builtOn": "2026-12-11",
+ "purpose": "Mexico postal codes and street names with their Spanish letters (á, é, í, ó, ú, ü, ñ) kept, for testing that a system accepts and stores accented letters. Mexico City rows use the state name Ciudad de México.",
+ "howToUse": [
+  "Pick a postal row from postalCodes and use its postalCode, placeName, county (the municipality) and state together.",
+  "placeName is the settlement (colonia) and county is the municipality (municipio).",
+  "Pick a street name from streetNames and a type from streetTypes, then add a made-up house number. The type usually comes first: Calle Hidalgo.",
+  "NINGUNO, the last street type, means none. INEGI uses it for a street that has no type. Use it to test an address without a street type.",
+  "GeoNames gives no promise that postal codes are accurate or current, so don't rely on them for mailing.",
+  "The same rows, in the same order, with plain letters only, are in mexico-english-only.json."
+ ],
+ "sources": {
+  "postalCodes": "GeoNames postal code files US.zip, CA_full.csv.zip and MX.zip, https://download.geonames.org/export/zip/, downloaded 2026-12-11. Licensed under Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/). Credit: GeoNames, www.geonames.org.",
+  "streetNames": "Fuente: INEGI, Catálogo Único de Claves Geoestadísticas (vialidades), https://www.inegi.org.mx/servicios/catalogounico.html, consulted 2026-12-11. Counted and filtered as described in detail.rules; not an INEGI product."
+ },
+ "counts": {
+  "postalCodes": 1000,
+  "streetNames": 100,
+  "streetTypes": 16
+ },
+ "postalCodes": [
+  {
+   "postalCode": "20040",
+   "placeName": "La Concordia",
+   "county": "Aguascalientes",
+   "state": "Aguascalientes",
+   "stateCode": "01"
+  },
+  {
+   "postalCode": "20230",
+   "placeName": "Las Américas",
+   "county": "Aguascalientes",
+   "state": "Aguascalientes",
+   "stateCode": "01"
+  },
+  {
+   "postalCode": "20355",
+   "placeName": "San Ramón",
+   "county": "San Francisco de los Romo",
+   "state": "Aguascalientes",
+   "stateCode": "01"
+  },
+  {
+   "postalCode": "20540",
+   "placeName": "Paredes",
+   "county": "San José de Gracia",
+   "state": "Aguascalientes",
+   "stateCode": "01"
+  },
+  {
+   "postalCode": "20713",
+   "placeName": "Los Tepetates",
+   "county": "Asientos",
+   "state": "Aguascalientes",
+   "stateCode": "01"
+  },
+  {
+   "postalCode": "20715",
+   "placeName": "INFONAVIT",
+   "county": "Asientos",
+   "state": "Aguascalientes",
+   "stateCode": "01"
+  },
+  {
+   "postalCode": "20874",
+   "placeName": "El Ocote [Banco de Tierra]",
+   "county": "Calvillo",
+   "state": "Aguascalientes",
+   "stateCode": "01"
+  },
+  {
+   "postalCode": "20905",
+   "placeName": "Los Sauces",
+   "county": "Jesús María",
+   "state": "Aguascalientes",
+   "stateCode": "01"
+  },
+  {
+   "postalCode": "20907",
+   "placeName": "Arboledas de Paso Blanco",
+   "county": "Jesús María",
+   "state": "Aguascalientes",
+   "stateCode": "01"
+  },
+  {
+   "postalCode": "20922",
+   "placeName": "La Troje",
+   "county": "Jesús María",
+   "state": "Aguascalientes",
+   "stateCode": "01"
+  },
+  {
+   "postalCode": "20926",
+   "placeName": "Tulipanes Residencial",
+   "county": "Jesús María",
+   "state": "Aguascalientes",
+   "stateCode": "01"
+  },
+  {
+   "postalCode": "21138",
+   "placeName": "El Coloso",
+   "county": "Mexicali",
+   "state": "Baja California",
+   "stateCode": "02"
+  },
+  {
+   "postalCode": "21229",
+   "placeName": "Parque Industrial Álamo",
+   "county": "Mexicali",
+   "state": "Baja California",
+   "stateCode": "02"
+  },
+  {
+   "postalCode": "21395",
+   "placeName": "Pedregal Turquesa",
+   "county": "Mexicali",
+   "state": "Baja California",
+   "stateCode": "02"
+  },
+  {
+   "postalCode": "21396",
+   "placeName": "Mexicali",
+   "county": "Mexicali",
+   "state": "Baja California",
+   "stateCode": "02"
+  },
+  {
+   "postalCode": "21503",
+   "placeName": "Parque Industrial El Bajío",
+   "county": "Tecate",
+   "state": "Baja California",
+   "stateCode": "02"
+  },
+  {
+   "postalCode": "22127",
+   "placeName": "Pinos de Narez",
+   "county": "Tijuana",
+   "state": "Baja California",
+   "stateCode": "02"
+  },
+  {
+   "postalCode": "22195",
+   "placeName": "Monte Bello",
+   "county": "Tijuana",
+   "state": "Baja California",
+   "stateCode": "02"
+  },
+  {
+   "postalCode": "22425",
+   "placeName": "Bosque de las Araucarias",
+   "county": "Tijuana",
+   "state": "Baja California",
+   "stateCode": "02"
+  },
+  {
+   "postalCode": "22760",
+   "placeName": "Lomas Del Sauzal",
+   "county": "Ensenada",
+   "state": "Baja California",
+   "stateCode": "02"
+  },
+  {
+   "postalCode": "22794",
+   "placeName": "La Bufadora",
+   "county": "Ensenada",
+   "state": "Baja California",
+   "stateCode": "02"
+  },
+  {
+   "postalCode": "22873",
+   "placeName": "Villa Cortez",
+   "county": "Ensenada",
+   "state": "Baja California",
+   "stateCode": "02"
+  },
+  {
+   "postalCode": "22890",
+   "placeName": "Valle Dorado Sección Lagos",
+   "county": "Ensenada",
+   "state": "Baja California",
+   "stateCode": "02"
+  },
+  {
+   "postalCode": "23244",
+   "placeName": "Los Tamales",
+   "county": "La Paz",
+   "state": "Baja California Sur",
+   "stateCode": "03"
+  },
+  {
+   "postalCode": "23317",
+   "placeName": "San Simón",
+   "county": "La Paz",
+   "state": "Baja California Sur",
+   "stateCode": "03"
+  },
+  {
+   "postalCode": "23888",
+   "placeName": "Lote 11",
+   "county": "Loreto",
+   "state": "Baja California Sur",
+   "stateCode": "03"
+  },
+  {
+   "postalCode": "23912",
+   "placeName": "El Perdido",
+   "county": "Mulegé",
+   "state": "Baja California Sur",
+   "stateCode": "03"
+  },
+  {
+   "postalCode": "24099",
+   "placeName": "Ampliación San Antonio",
+   "county": "Campeche",
+   "state": "Campeche",
+   "stateCode": "04"
+  },
+  {
+   "postalCode": "24158",
+   "placeName": "Santa Rita",
+   "county": "Carmen",
+   "state": "Campeche",
+   "stateCode": "04"
+  },
+  {
+   "postalCode": "24316",
+   "placeName": "Las Cruces",
+   "county": "Carmen",
+   "state": "Campeche",
+   "stateCode": "04"
+  },
+  {
+   "postalCode": "24343",
+   "placeName": "San José de las Montañas",
+   "county": "Candelaria",
+   "state": "Campeche",
+   "stateCode": "04"
+  },
+  {
+   "postalCode": "24345",
+   "placeName": "El Mirador Primero",
+   "county": "Candelaria",
+   "state": "Campeche",
+   "stateCode": "04"
+  },
+  {
+   "postalCode": "24348",
+   "placeName": "Ignacio Zaragoza (El Salvaje)",
+   "county": "Candelaria",
+   "state": "Campeche",
+   "stateCode": "04"
+  },
+  {
+   "postalCode": "24375",
+   "placeName": "Belén",
+   "county": "Escárcega",
+   "state": "Campeche",
+   "stateCode": "04"
+  },
+  {
+   "postalCode": "24400",
+   "placeName": "Tajonal",
+   "county": "Champotón",
+   "state": "Campeche",
+   "stateCode": "04"
+  },
+  {
+   "postalCode": "24400",
+   "placeName": "La Santa",
+   "county": "Champotón",
+   "state": "Campeche",
+   "stateCode": "04"
+  },
+  {
+   "postalCode": "24500",
+   "placeName": "Pesquera",
+   "county": "Campeche",
+   "state": "Campeche",
+   "stateCode": "04"
+  },
+  {
+   "postalCode": "24523",
+   "placeName": "Chulbac",
+   "county": "Campeche",
+   "state": "Campeche",
+   "stateCode": "04"
+  },
+  {
+   "postalCode": "24658",
+   "placeName": "Santa Lucia",
+   "county": "Calakmul",
+   "state": "Campeche",
+   "stateCode": "04"
+  },
+  {
+   "postalCode": "24830",
+   "placeName": "Pocboc",
+   "county": "Hecelchakán",
+   "state": "Campeche",
+   "stateCode": "04"
+  },
+  {
+   "postalCode": "25015",
+   "placeName": "Salomón Abedrop",
+   "county": "Saltillo",
+   "state": "Coahuila de Zaragoza",
+   "stateCode": "05"
+  },
+  {
+   "postalCode": "25130",
+   "placeName": "Isabel Amalia Dávila",
+   "county": "Saltillo",
+   "state": "Coahuila de Zaragoza",
+   "stateCode": "05"
+  },
+  {
+   "postalCode": "25157",
+   "placeName": "Valle Escondido",
+   "county": "Saltillo",
+   "state": "Coahuila de Zaragoza",
+   "stateCode": "05"
+  },
+  {
+   "postalCode": "25194",
+   "placeName": "Los Berros",
+   "county": "Saltillo",
+   "state": "Coahuila de Zaragoza",
+   "stateCode": "05"
+  },
+  {
+   "postalCode": "25298",
+   "placeName": "San Ángel",
+   "county": "Saltillo",
+   "state": "Coahuila de Zaragoza",
+   "stateCode": "05"
+  },
+  {
+   "postalCode": "25298",
+   "placeName": "Plaza",
+   "county": "Saltillo",
+   "state": "Coahuila de Zaragoza",
+   "stateCode": "05"
+  },
+  {
+   "postalCode": "25628",
+   "placeName": "Sierrita",
+   "county": "Frontera",
+   "state": "Coahuila de Zaragoza",
+   "stateCode": "05"
+  },
+  {
+   "postalCode": "26060",
+   "placeName": "Central",
+   "county": "Piedras Negras",
+   "state": "Coahuila de Zaragoza",
+   "stateCode": "05"
+  },
+  {
+   "postalCode": "26193",
+   "placeName": "Santo Domingo",
+   "county": "Nava",
+   "state": "Coahuila de Zaragoza",
+   "stateCode": "05"
+  },
+  {
+   "postalCode": "26269",
+   "placeName": "La Misión",
+   "county": "Acuña",
+   "state": "Coahuila de Zaragoza",
+   "stateCode": "05"
+  },
+  {
+   "postalCode": "27016",
+   "placeName": "Torreón 2000",
+   "county": "Torreón",
+   "state": "Coahuila de Zaragoza",
+   "stateCode": "05"
+  },
+  {
+   "postalCode": "27403",
+   "placeName": "La Rosa",
+   "county": "Torreón",
+   "state": "Coahuila de Zaragoza",
+   "stateCode": "05"
+  },
+  {
+   "postalCode": "27444",
+   "placeName": "Carolinas",
+   "county": "Matamoros",
+   "state": "Coahuila de Zaragoza",
+   "stateCode": "05"
+  },
+  {
+   "postalCode": "27457",
+   "placeName": "Purísima (Padres Santos)",
+   "county": "Matamoros",
+   "state": "Coahuila de Zaragoza",
+   "stateCode": "05"
+  },
+  {
+   "postalCode": "27458",
+   "placeName": "El Rocío [Granja]",
+   "county": "Matamoros",
+   "state": "Coahuila de Zaragoza",
+   "stateCode": "05"
+  },
+  {
+   "postalCode": "27610",
+   "placeName": "La Esmeralda",
+   "county": "Sierra Mojada",
+   "state": "Coahuila de Zaragoza",
+   "stateCode": "05"
+  },
+  {
+   "postalCode": "27642",
+   "placeName": "1ro de Mayo",
+   "county": "Cuatro Ciénegas",
+   "state": "Coahuila de Zaragoza",
+   "stateCode": "05"
+  },
+  {
+   "postalCode": "27913",
+   "placeName": "La Esperanza",
+   "county": "Francisco I. Madero",
+   "state": "Coahuila de Zaragoza",
+   "stateCode": "05"
+  },
+  {
+   "postalCode": "27925",
+   "placeName": "Noria de Ramón Marrufo",
+   "county": "Francisco I. Madero",
+   "state": "Coahuila de Zaragoza",
+   "stateCode": "05"
+  },
+  {
+   "postalCode": "27943",
+   "placeName": "Marte",
+   "county": "San Pedro",
+   "state": "Coahuila de Zaragoza",
+   "stateCode": "05"
+  },
+  {
+   "postalCode": "27953",
+   "placeName": "San Carlos (Las Margaritas)",
+   "county": "San Pedro",
+   "state": "Coahuila de Zaragoza",
+   "stateCode": "05"
+  },
+  {
+   "postalCode": "27960",
+   "placeName": "Santa Anita Dos (El Jacalón)",
+   "county": "San Pedro",
+   "state": "Coahuila de Zaragoza",
+   "stateCode": "05"
+  },
+  {
+   "postalCode": "27960",
+   "placeName": "Las Margaritas",
+   "county": "San Pedro",
+   "state": "Coahuila de Zaragoza",
+   "stateCode": "05"
+  },
+  {
+   "postalCode": "27986",
+   "placeName": "Santa María",
+   "county": "Parras",
+   "state": "Coahuila de Zaragoza",
+   "stateCode": "05"
+  },
+  {
+   "postalCode": "27996",
+   "placeName": "Piedra Blanca",
+   "county": "Parras",
+   "state": "Coahuila de Zaragoza",
+   "stateCode": "05"
+  },
+  {
+   "postalCode": "28010",
+   "placeName": "El Diezmo",
+   "county": "Colima",
+   "state": "Colima",
+   "stateCode": "06"
+  },
+  {
+   "postalCode": "28010",
+   "placeName": "Lomas de Circunvalación",
+   "county": "Colima",
+   "state": "Colima",
+   "stateCode": "06"
+  },
+  {
+   "postalCode": "28979",
+   "placeName": "Villas del Cañaveral",
+   "county": "Villa de Álvarez",
+   "state": "Colima",
+   "stateCode": "06"
+  },
+  {
+   "postalCode": "29059",
+   "placeName": "Ampliación El Puente",
+   "county": "Tuxtla Gutiérrez",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29130",
+   "placeName": "San Miguel",
+   "county": "Berriozábal",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29265",
+   "placeName": "Villa Real",
+   "county": "San Cristóbal de las Casas",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29298",
+   "placeName": "Jardines de Vista Hermosa",
+   "county": "San Cristóbal de las Casas",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29350",
+   "placeName": "Patosil",
+   "county": "Zinacantán",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29386",
+   "placeName": "Fortunata Pérez Gómez",
+   "county": "Acala",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29420",
+   "placeName": "Nuevo León",
+   "county": "Teopisca",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29480",
+   "placeName": "Naranja Seca",
+   "county": "Tenejapa",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29524",
+   "placeName": "El Cerro 1a Sección",
+   "county": "Pichucalco",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29683",
+   "placeName": "San Andrés Carrizal",
+   "county": "Ocotepec",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29700",
+   "placeName": "Amatán",
+   "county": "Amatán",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29720",
+   "placeName": "Siglo XX",
+   "county": "Ixhuatán",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29756",
+   "placeName": "Aurora Ermita",
+   "county": "Pueblo Nuevo Solistahuacán",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29764",
+   "placeName": "Cafetal Socorro",
+   "county": "Jitotol",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29800",
+   "placeName": "Buenavista",
+   "county": "Sabanilla",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29820",
+   "placeName": "Juan Gómez",
+   "county": "Simojovel",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29862",
+   "placeName": "Patentic",
+   "county": "Larráinzar",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29879",
+   "placeName": "Yoctontic",
+   "county": "Aldama",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29880",
+   "placeName": "La Aurora Esquipulas",
+   "county": "Pantelhó",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29885",
+   "placeName": "San Antonio Baltic",
+   "county": "Pantelhó",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29903",
+   "placeName": "Tioquipa el Bascán",
+   "county": "Salto de Agua",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29904",
+   "placeName": "El Conejo",
+   "county": "Salto de Agua",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29904",
+   "placeName": "El Palmar 2a. Sección",
+   "county": "Salto de Agua",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29904",
+   "placeName": "San Javier López Moreno (La Viena)",
+   "county": "Salto de Agua",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29942",
+   "placeName": "Sacjum",
+   "county": "Chilón",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29956",
+   "placeName": "Nuevo Veracruz",
+   "county": "Benemérito de las Américas",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "29960",
+   "placeName": "Lindavista 1a Sección",
+   "county": "Palenque",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30093",
+   "placeName": "Chichima Acapetahua",
+   "county": "Comitán de Domínguez",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30107",
+   "placeName": "Caxh",
+   "county": "Comitán de Domínguez",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30124",
+   "placeName": "Nuevo Morelia",
+   "county": "Chicomuselo",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30365",
+   "placeName": "El Vergel",
+   "county": "La Concordia",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30406",
+   "placeName": "Gracias a Dios",
+   "county": "Cintalapa",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30407",
+   "placeName": "Guillermo Ramos",
+   "county": "Cintalapa",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30415",
+   "placeName": "El Saltillito",
+   "county": "Cintalapa",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30417",
+   "placeName": "Monte Oreb",
+   "county": "Cintalapa",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30417",
+   "placeName": "Nueva Reforma (El Recreo)",
+   "county": "Cintalapa",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30417",
+   "placeName": "Santo Domingo",
+   "county": "Cintalapa",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30420",
+   "placeName": "Santa Rita",
+   "county": "Cintalapa",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30438",
+   "placeName": "El Porvenir",
+   "county": "Jiquipilas",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30453",
+   "placeName": "Los Laureles",
+   "county": "Arriaga",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30535",
+   "placeName": "Vera Paz",
+   "county": "Villa Corzo",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30540",
+   "placeName": "La Balastrera",
+   "county": "Pijijiapan",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30583",
+   "placeName": "El Rosario",
+   "county": "Acapetahua",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30607",
+   "placeName": "El Arenal",
+   "county": "Escuintla",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30738",
+   "placeName": "Valle Hermoso",
+   "county": "Tapachula",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30786",
+   "placeName": "Nuevo Mundo 2",
+   "county": "Tapachula",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30826",
+   "placeName": "Santa Amalia",
+   "county": "Tapachula",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30827",
+   "placeName": "Murillo",
+   "county": "Tapachula",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30835",
+   "placeName": "El Pensamiento",
+   "county": "Tapachula",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30906",
+   "placeName": "Nueva Independencia",
+   "county": "Motozintla",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30919",
+   "placeName": "Santa Ana",
+   "county": "Motozintla",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30925",
+   "placeName": "Cambil",
+   "county": "Mazapa de Madero",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30935",
+   "placeName": "Lagunita",
+   "county": "Amatenango de la Frontera",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "30965",
+   "placeName": "20 de Noviembre",
+   "county": "La Grandeza",
+   "state": "Chiapas",
+   "stateCode": "07"
+  },
+  {
+   "postalCode": "31115",
+   "placeName": "Las Canteras",
+   "county": "Chihuahua",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "31124",
+   "placeName": "Cordilleras",
+   "county": "Chihuahua",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "31136",
+   "placeName": "Alamedas",
+   "county": "Chihuahua",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "31137",
+   "placeName": "Real de Santa Eulalia",
+   "county": "Chihuahua",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "31220",
+   "placeName": "Poblado Labor de Terrazas o Portillo",
+   "county": "Chihuahua",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "31605",
+   "placeName": "Campo 1 A",
+   "county": "Cuauhtémoc",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "31607",
+   "placeName": "Campo 20",
+   "county": "Cuauhtémoc",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "31643",
+   "placeName": "Sandoval",
+   "county": "Riva Palacio",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "31646",
+   "placeName": "Campo Sesenta y Cuatro",
+   "county": "Riva Palacio",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "31657",
+   "placeName": "Santo Domingo (Francisco Portillo)",
+   "county": "Aquiles Serdán",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "31687",
+   "placeName": "Basuchil",
+   "county": "Guerrero",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "31688",
+   "placeName": "Miñaca",
+   "county": "Guerrero",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "31985",
+   "placeName": "Sehue",
+   "county": "Temósachic",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "31987",
+   "placeName": "San José",
+   "county": "Temósachic",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "31987",
+   "placeName": "Las Ánimas",
+   "county": "Temósachic",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "32410",
+   "placeName": "Barrio Hierro",
+   "county": "Juárez",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "32439",
+   "placeName": "San Lorenzo",
+   "county": "Juárez",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "32459",
+   "placeName": "Jardines Senecu",
+   "county": "Juárez",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "32505",
+   "placeName": "Hacienda",
+   "county": "Juárez",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "32575",
+   "placeName": "Praderas del Sur",
+   "county": "Juárez",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "32575",
+   "placeName": "Vistas de Zaragoza",
+   "county": "Juárez",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "32685",
+   "placeName": "Parque Industrial Zaragoza",
+   "county": "Juárez",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "32696",
+   "placeName": "Los Agaves",
+   "county": "Juárez",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "32885",
+   "placeName": "Lindavista",
+   "county": "Ojinaga",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33084",
+   "placeName": "Haciendas del Valle",
+   "county": "Delicias",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33100",
+   "placeName": "Rancho Santa Fe",
+   "county": "Delicias",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33106",
+   "placeName": "Colonia Terrazas",
+   "county": "Delicias",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33123",
+   "placeName": "El Pantano",
+   "county": "Rosales",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33186",
+   "placeName": "Arenales",
+   "county": "Guachochi",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33188",
+   "placeName": "Arroyo Hondo",
+   "county": "Guachochi",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33188",
+   "placeName": "La Linterna",
+   "county": "Guachochi",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33193",
+   "placeName": "Pechique",
+   "county": "Guachochi",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33194",
+   "placeName": "Yepo",
+   "county": "Guachochi",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33195",
+   "placeName": "Higuarare",
+   "county": "Guachochi",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33195",
+   "placeName": "Chuiachi",
+   "county": "Guachochi",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33196",
+   "placeName": "Motosatavo",
+   "county": "Guachochi",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33197",
+   "placeName": "El Ojito",
+   "county": "Guachochi",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33220",
+   "placeName": "Panalachi",
+   "county": "Bocoyna",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33273",
+   "placeName": "Rancho de Peña",
+   "county": "Santa Isabel",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33330",
+   "placeName": "La Mesa",
+   "county": "Ocampo",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33363",
+   "placeName": "La Cumbre",
+   "county": "Chínipas",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33367",
+   "placeName": "Vuelta del Cerro",
+   "county": "Chínipas",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33419",
+   "placeName": "Yoquivo",
+   "county": "Batopilas",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33477",
+   "placeName": "El Chirimoyo",
+   "county": "Guadalupe y Calvo",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33477",
+   "placeName": "Arroyo Chiquito",
+   "county": "Guadalupe y Calvo",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33484",
+   "placeName": "Cosoachi",
+   "county": "Guadalupe y Calvo",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33484",
+   "placeName": "El Cebollín",
+   "county": "Guadalupe y Calvo",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33485",
+   "placeName": "Arroyo Azul",
+   "county": "Guadalupe y Calvo",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33486",
+   "placeName": "Puerto de Ánimas",
+   "county": "Guadalupe y Calvo",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33487",
+   "placeName": "Mineral de Calabacillas",
+   "county": "Guadalupe y Calvo",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33487",
+   "placeName": "Armadillo",
+   "county": "Guadalupe y Calvo",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33496",
+   "placeName": "Bajío Redondo",
+   "county": "Guadalupe y Calvo",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33563",
+   "placeName": "La Cruzada",
+   "county": "Balleza",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33563",
+   "placeName": "Las Juntas",
+   "county": "Balleza",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33567",
+   "placeName": "Los Álamos (San Fernando de los Álamos)",
+   "county": "Balleza",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33567",
+   "placeName": "El Molino",
+   "county": "Balleza",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33570",
+   "placeName": "Las Dos W",
+   "county": "Balleza",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33575",
+   "placeName": "Tecorichi",
+   "county": "Balleza",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33600",
+   "placeName": "Pascualeño",
+   "county": "Camargo",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33601",
+   "placeName": "Maravillas",
+   "county": "Camargo",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33637",
+   "placeName": "Saucillo [Quesería]",
+   "county": "Saucillo",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33645",
+   "placeName": "El Chutis",
+   "county": "Saucillo",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33768",
+   "placeName": "Benito Juárez",
+   "county": "Camargo",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33970",
+   "placeName": "San Felipe",
+   "county": "Jiménez",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33970",
+   "placeName": "San Miguel",
+   "county": "Jiménez",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33970",
+   "placeName": "Los Tres Hermanos",
+   "county": "Jiménez",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "33970",
+   "placeName": "La Curva (La Cueva)",
+   "county": "Jiménez",
+   "state": "Chihuahua",
+   "stateCode": "08"
+  },
+  {
+   "postalCode": "01125",
+   "placeName": "Ampliación Acueducto",
+   "county": "Álvaro Obregón",
+   "state": "Ciudad de México",
+   "stateCode": "09"
+  },
+  {
+   "postalCode": "02350",
+   "placeName": "Jardines de Ceylán",
+   "county": "Azcapotzalco",
+   "state": "Ciudad de México",
+   "stateCode": "09"
+  },
+  {
+   "postalCode": "02710",
+   "placeName": "San Isidro",
+   "county": "Azcapotzalco",
+   "state": "Ciudad de México",
+   "stateCode": "09"
+  },
+  {
+   "postalCode": "04330",
+   "placeName": "Rosedal",
+   "county": "Coyoacán",
+   "state": "Ciudad de México",
+   "stateCode": "09"
+  },
+  {
+   "postalCode": "04909",
+   "placeName": "Culhuacán CTM Sección IX-B",
+   "county": "Coyoacán",
+   "state": "Ciudad de México",
+   "stateCode": "09"
+  },
+  {
+   "postalCode": "06010",
+   "placeName": "Centro (Área 2)",
+   "county": "Cuauhtémoc",
+   "state": "Ciudad de México",
+   "stateCode": "09"
+  },
+  {
+   "postalCode": "07369",
+   "placeName": "Residencial Zacatenco",
+   "county": "Gustavo A. Madero",
+   "state": "Ciudad de México",
+   "stateCode": "09"
+  },
+  {
+   "postalCode": "07620",
+   "placeName": "Santa Rosa",
+   "county": "Gustavo A. Madero",
+   "state": "Ciudad de México",
+   "stateCode": "09"
+  },
+  {
+   "postalCode": "07980",
+   "placeName": "Narciso Bassols",
+   "county": "Gustavo A. Madero",
+   "state": "Ciudad de México",
+   "stateCode": "09"
+  },
+  {
+   "postalCode": "08810",
+   "placeName": "Reforma Iztaccíhuatl Norte",
+   "county": "Iztacalco",
+   "state": "Ciudad de México",
+   "stateCode": "09"
+  },
+  {
+   "postalCode": "09230",
+   "placeName": "José María Morelos y Pavón",
+   "county": "Iztapalapa",
+   "state": "Ciudad de México",
+   "stateCode": "09"
+  },
+  {
+   "postalCode": "09366",
+   "placeName": "Norma FOVISSSTE",
+   "county": "Iztapalapa",
+   "state": "Ciudad de México",
+   "stateCode": "09"
+  },
+  {
+   "postalCode": "09840",
+   "placeName": "Los Reyes Culhuacán",
+   "county": "Iztapalapa",
+   "state": "Ciudad de México",
+   "stateCode": "09"
+  },
+  {
+   "postalCode": "14320",
+   "placeName": "Vergel Coapa",
+   "county": "Tlalpan",
+   "state": "Ciudad de México",
+   "stateCode": "09"
+  },
+  {
+   "postalCode": "16080",
+   "placeName": "Barrio San Diego",
+   "county": "Xochimilco",
+   "state": "Ciudad de México",
+   "stateCode": "09"
+  },
+  {
+   "postalCode": "34000",
+   "placeName": "Victoria de Durango Centro",
+   "county": "Durango",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34139",
+   "placeName": "Barrio Tierra Blanca",
+   "county": "Durango",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34197",
+   "placeName": "Morelos Sur",
+   "county": "Durango",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34225",
+   "placeName": "Valle del Rocío",
+   "county": "Durango",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34287",
+   "placeName": "Villas San José",
+   "county": "Durango",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34303",
+   "placeName": "Rancho Ramírez (Sagrado Corazón)",
+   "county": "Durango",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34490",
+   "placeName": "San Agustín de Ocampo",
+   "county": "San Juan del Río",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34495",
+   "placeName": "La Boca del Reliz (El Bajío)",
+   "county": "San Juan del Río",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34543",
+   "placeName": "Los Guayabos",
+   "county": "Topia",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34573",
+   "placeName": "Hacienda de Camarones",
+   "county": "Tamazula",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34586",
+   "placeName": "La Cieneguita",
+   "county": "Tamazula",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34598",
+   "placeName": "Las Lajas",
+   "county": "Tamazula",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34600",
+   "placeName": "Hervideros",
+   "county": "Santiago Papasquiaro",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34627",
+   "placeName": "San Juan Viejo",
+   "county": "Santiago Papasquiaro",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34630",
+   "placeName": "Santiago Papasquiaro Centro",
+   "county": "Santiago Papasquiaro",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34638",
+   "placeName": "Francisco Villa",
+   "county": "Santiago Papasquiaro",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34674",
+   "placeName": "Gavilanes",
+   "county": "San Dimas",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34674",
+   "placeName": "El Madroño",
+   "county": "San Dimas",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34693",
+   "placeName": "La Tecolota",
+   "county": "San Dimas",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34840",
+   "placeName": "Nombre de Dios Centro",
+   "county": "Nombre de Dios",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34945",
+   "placeName": "El Brillante",
+   "county": "Pueblo Nuevo",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34964",
+   "placeName": "San Felipe",
+   "county": "Pueblo Nuevo",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34964",
+   "placeName": "Carboneras",
+   "county": "Pueblo Nuevo",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34968",
+   "placeName": "Los Ojos de Agua",
+   "county": "Pueblo Nuevo",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34977",
+   "placeName": "Santa María Magdalena de Taxicaringa",
+   "county": "Mezquital",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34980",
+   "placeName": "Mesa de Tierras Coloradas",
+   "county": "Mezquital",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34983",
+   "placeName": "La Esquina",
+   "county": "Mezquital",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34983",
+   "placeName": "Piedra Parada",
+   "county": "Mezquital",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34986",
+   "placeName": "Zacatecas (Chalchihuitillo)",
+   "county": "Mezquital",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34993",
+   "placeName": "Tempisque",
+   "county": "Mezquital",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34994",
+   "placeName": "Los Balones",
+   "county": "Mezquital",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34997",
+   "placeName": "Calitique",
+   "county": "Mezquital",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "34997",
+   "placeName": "Tonalampa",
+   "county": "Mezquital",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "35015",
+   "placeName": "Residencial Campanario",
+   "county": "Gómez Palacio",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "35134",
+   "placeName": "El Junco",
+   "county": "Gómez Palacio",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "35157",
+   "placeName": "Rincón del Periférico",
+   "county": "Lerdo",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "35159",
+   "placeName": "San Felipe",
+   "county": "Lerdo",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "35417",
+   "placeName": "El Ojito",
+   "county": "Guanaceví",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "35465",
+   "placeName": "San Simón",
+   "county": "San Bernardo",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "35627",
+   "placeName": "El Ojito",
+   "county": "Tepehuanes",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "35635",
+   "placeName": "El Cercado",
+   "county": "Tepehuanes",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "35640",
+   "placeName": "La Agua Caliente",
+   "county": "Tepehuanes",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "35640",
+   "placeName": "Ojos Azules I",
+   "county": "Tepehuanes",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "35644",
+   "placeName": "El Puerto de la Pelea",
+   "county": "Tepehuanes",
+   "state": "Durango",
+   "stateCode": "10"
+  },
+  {
+   "postalCode": "36210",
+   "placeName": "Donasiano Salinas y Sansón",
+   "county": "Romita",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "36245",
+   "placeName": "Cieneguita de San Bartolo",
+   "county": "Guanajuato",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "36245",
+   "placeName": "Calera de los Ruiz",
+   "county": "Guanajuato",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "36247",
+   "placeName": "Puerto de las Jarillas (Puerto del Atajo)",
+   "county": "Guanajuato",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "36253",
+   "placeName": "Águilas",
+   "county": "Guanajuato",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "36283",
+   "placeName": "La Ladera",
+   "county": "Silao de la Victoria",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "36294",
+   "placeName": "San Francisco de Asís (El Espinazo)",
+   "county": "Silao de la Victoria",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "36294",
+   "placeName": "Lucero de la Pila (El Chorizo)",
+   "county": "Silao de la Victoria",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "36364",
+   "placeName": "Purísima Concepción",
+   "county": "San Francisco del Rincón",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "36424",
+   "placeName": "Los Tanques",
+   "county": "Purísima del Rincón",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "36584",
+   "placeName": "Jardines de la Virgen",
+   "county": "Irapuato",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "36732",
+   "placeName": "Las Granjas",
+   "county": "Salamanca",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "36807",
+   "placeName": "Noria de Camarena",
+   "county": "Irapuato",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "36837",
+   "placeName": "Refugio de Munguía",
+   "county": "Irapuato",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "36858",
+   "placeName": "Potrerillos",
+   "county": "Salamanca",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "36867",
+   "placeName": "San Juan",
+   "county": "Salamanca",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "36888",
+   "placeName": "Rancho la Soledad",
+   "county": "Salamanca",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "36896",
+   "placeName": "Durazno de Fonseca",
+   "county": "Pueblo Nuevo",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "36935",
+   "placeName": "El Sauz de Pastores",
+   "county": "Pénjamo",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "36948",
+   "placeName": "Vista Hermosa de la Trinidad (Villaseñor)",
+   "county": "Pénjamo",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "37178",
+   "placeName": "Valle Jacarandas",
+   "county": "León",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "37238",
+   "placeName": "Lomas de los Naranjos",
+   "county": "León",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "37267",
+   "placeName": "La Mora (cruz de Cantera)",
+   "county": "León",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "37278",
+   "placeName": "Popular Inca",
+   "county": "León",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "37530",
+   "placeName": "Jardines de Jerez II",
+   "county": "León",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "37600",
+   "placeName": "Los Espinos",
+   "county": "San Felipe",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "37605",
+   "placeName": "La Obra",
+   "county": "San Felipe",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "37615",
+   "placeName": "Los Chilitos (Huerta los Chilitos)",
+   "county": "San Felipe",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "37641",
+   "placeName": "La Tinaja",
+   "county": "Ocampo",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "37814",
+   "placeName": "Rancho Nuevo de San José Badillo",
+   "county": "Dolores Hidalgo Cuna de la Independencia Nacional",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "37867",
+   "placeName": "Charco del Huizache",
+   "county": "San Diego de la Unión",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "37893",
+   "placeName": "Polo Habitacional La Esmeralda",
+   "county": "San Miguel de Allende",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "37913",
+   "placeName": "San Juan de los Rangeles",
+   "county": "San Luis de la Paz",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "37914",
+   "placeName": "San José de Vista Hermosa",
+   "county": "San Luis de la Paz",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "37915",
+   "placeName": "San Antonio Primero",
+   "county": "San Luis de la Paz",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "37917",
+   "placeName": "El Carmen",
+   "county": "San Luis de la Paz",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "37926",
+   "placeName": "La Luz",
+   "county": "Victoria",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "37927",
+   "placeName": "Milpillas del Tepetate",
+   "county": "Victoria",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "37927",
+   "placeName": "Panales",
+   "county": "Victoria",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "37984",
+   "placeName": "Vista Real",
+   "county": "San José Iturbide",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "37993",
+   "placeName": "La Colmena",
+   "county": "San José Iturbide",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "37993",
+   "placeName": "La Reforma",
+   "county": "San José Iturbide",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "37994",
+   "placeName": "La Escondida",
+   "county": "San José Iturbide",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "38016",
+   "placeName": "Privada el Sauz",
+   "county": "Celaya",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "38088",
+   "placeName": "Paseos del Campestre",
+   "county": "Celaya",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "38210",
+   "placeName": "Sector Reforma",
+   "county": "Comonfort",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "38217",
+   "placeName": "Camino Real a San Isidro",
+   "county": "Comonfort",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "38250",
+   "placeName": "El Tecolote",
+   "county": "Santa Cruz de Juventino Rosas",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "38404",
+   "placeName": "Praderas del Sol",
+   "county": "Valle de Santiago",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "38424",
+   "placeName": "Granja de José Hernández",
+   "county": "Valle de Santiago",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "38587",
+   "placeName": "Puruagüita",
+   "county": "Jerécuaro",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "38612",
+   "placeName": "El Vergel",
+   "county": "Acámbaro",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "38654",
+   "placeName": "La Soledad",
+   "county": "Acámbaro",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "38730",
+   "placeName": "San Pedro",
+   "county": "Acámbaro",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "38733",
+   "placeName": "Alfredo Soto",
+   "county": "Acámbaro",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "38734",
+   "placeName": "La Mesa de San José",
+   "county": "Acámbaro",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "38736",
+   "placeName": "Jaral del Refugio",
+   "county": "Acámbaro",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "38770",
+   "placeName": "Iramuco",
+   "county": "Acámbaro",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "38790",
+   "placeName": "Tarandacuao Centro",
+   "county": "Tarandacuao",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "38796",
+   "placeName": "El Jaral",
+   "county": "Tarandacuao",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "38985",
+   "placeName": "Rancho Nuevo de Cupuato",
+   "county": "Uriangato",
+   "state": "Guanajuato",
+   "stateCode": "11"
+  },
+  {
+   "postalCode": "39016",
+   "placeName": "Zona Industrial",
+   "county": "Chilpancingo de los Bravo",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "39060",
+   "placeName": "Militar",
+   "county": "Chilpancingo de los Bravo",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "39120",
+   "placeName": "Cuauhtémoc",
+   "county": "Chilpancingo de los Bravo",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "39200",
+   "placeName": "San Felipe",
+   "county": "Ayutla de los Libres",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "39224",
+   "placeName": "El Salto",
+   "county": "Ayutla de los Libres",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "39270",
+   "placeName": "San Francisco",
+   "county": "Tecoanapa",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "39358",
+   "placeName": "Progreso",
+   "county": "Acapulco de Juárez",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "39407",
+   "placeName": "La Puñalada",
+   "county": "Acapulco de Juárez",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "39430",
+   "placeName": "Nueva Era",
+   "county": "Acapulco de Juárez",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "39710",
+   "placeName": "Democrática",
+   "county": "Acapulco de Juárez",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "39750",
+   "placeName": "Unidos Por Guerrero",
+   "county": "Acapulco de Juárez",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "39830",
+   "placeName": "Lomas de Costa Azul",
+   "county": "Acapulco de Juárez",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "39901",
+   "placeName": "Barrio Nuevo de los Muertos",
+   "county": "Acapulco de Juárez",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "40052",
+   "placeName": "Cereso Iguala",
+   "county": "Iguala de la Independencia",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "40080",
+   "placeName": "El Capire",
+   "county": "Iguala de la Independencia",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "40250",
+   "placeName": "Huixteco",
+   "county": "Taxco de Alarcón",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "40322",
+   "placeName": "Huahuaxtla",
+   "county": "Taxco de Alarcón",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "40405",
+   "placeName": "La Guadalupe",
+   "county": "Teloloapan",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "40494",
+   "placeName": "Mina de La Concepción",
+   "county": "General Canuto A. Neri",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "40680",
+   "placeName": "La Ciénega",
+   "county": "Tlalchapa",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "40703",
+   "placeName": "Monte Grande",
+   "county": "Coyuca de Catalán",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "40804",
+   "placeName": "Las Juntas",
+   "county": "La Unión de Isidoro Montes de Oca",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "40815",
+   "placeName": "La Barranca de Marmolejo",
+   "county": "La Unión de Isidoro Montes de Oca",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "40845",
+   "placeName": "La Botella",
+   "county": "Petatlán",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "40855",
+   "placeName": "El Olivo",
+   "county": "Petatlán",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "40904",
+   "placeName": "El Chilcahuite",
+   "county": "Técpan de Galeana",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "41005",
+   "placeName": "Ahuachichilco",
+   "county": "Olinalá",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "41007",
+   "placeName": "Tierra Colorada",
+   "county": "Olinalá",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "41105",
+   "placeName": "Las Brisas",
+   "county": "Chilapa de Álvarez",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "41503",
+   "placeName": "Rancho Ponciano Rea Bruno",
+   "county": "Malinaltepec",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "41560",
+   "placeName": "Metlapilapa",
+   "county": "Tlacoapa",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "41761",
+   "placeName": "Rancho Viejo",
+   "county": "Tlacoachistlahuaca",
+   "state": "Guerrero",
+   "stateCode": "12"
+  },
+  {
+   "postalCode": "42020",
+   "placeName": "Pachuca 88",
+   "county": "Pachuca de Soto",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "42182",
+   "placeName": "El Huizachal",
+   "county": "Mineral de la Reforma",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "42188",
+   "placeName": "San Miguel la  Higa",
+   "county": "Mineral de la Reforma",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "42225",
+   "placeName": "Plan de Ayala",
+   "county": "Pisaflores",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "42256",
+   "placeName": "Saucillo",
+   "county": "Pacula",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "42325",
+   "placeName": "López Flores",
+   "county": "Ixmiquilpan",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "42345",
+   "placeName": "Morelos (Trancas)",
+   "county": "Zimapán",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "42355",
+   "placeName": "Las Adjuntas",
+   "county": "Zimapán",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "42627",
+   "placeName": "El Aguacate",
+   "county": "Santiago de Anaya",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "42645",
+   "placeName": "Quemtha",
+   "county": "San Salvador",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "42646",
+   "placeName": "Demacu",
+   "county": "San Salvador",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "42665",
+   "placeName": "El Villano",
+   "county": "Francisco I. Madero",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "42682",
+   "placeName": "El Meje",
+   "county": "El Arenal",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "42803",
+   "placeName": "El Llano 1a Sección",
+   "county": "Tula de Allende",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "42855",
+   "placeName": "Tlaxinacalpan",
+   "county": "Tepeji del Río de Ocampo",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "43021",
+   "placeName": "Huitzitzilingo",
+   "county": "San Felipe Orizatlán",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "43036",
+   "placeName": "Zacapilol",
+   "county": "San Felipe Orizatlán",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "43045",
+   "placeName": "Vinazco",
+   "county": "Jaltocán",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "43095",
+   "placeName": "Santiago I",
+   "county": "Xochiatipan",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "43150",
+   "placeName": "Vista Hermosa",
+   "county": "Tlanchinol",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "43197",
+   "placeName": "Los Tejocotes",
+   "county": "Juárez Hidalgo",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "43354",
+   "placeName": "El Tablón",
+   "county": "Metztitlán",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "43398",
+   "placeName": "Arroyo Hondo",
+   "county": "San Agustín Metzquititlán",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "43412",
+   "placeName": "Cañada de Flores",
+   "county": "Metepec",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "43412",
+   "placeName": "Las Trojas",
+   "county": "Metepec",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "43449",
+   "placeName": "San Juan de las Flores",
+   "county": "San Bartolo Tutotepec",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "43451",
+   "placeName": "Arroyo Seco",
+   "county": "San Bartolo Tutotepec",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "43547",
+   "placeName": "Alcholoya (El Salto de Alcholoya)",
+   "county": "Acatlán",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "43623",
+   "placeName": "San Nicolás el Chico",
+   "county": "Tulancingo de Bravo",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "43700",
+   "placeName": "Santa Alicia",
+   "county": "Tulancingo de Bravo",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "43725",
+   "placeName": "Ixtlahuaca",
+   "county": "Acaxochitlán",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "43763",
+   "placeName": "La Esmeralda",
+   "county": "Santiago Tulantepec de Lugo Guerrero",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "43795",
+   "placeName": "Crucero de Jalapilla",
+   "county": "Singuilucan",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "43804",
+   "placeName": "C.T.M.",
+   "county": "Tizayuca",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "43933",
+   "placeName": "Capula",
+   "county": "Tlanalapa",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "43993",
+   "placeName": "Villas Napoleón",
+   "county": "Tepeapulco",
+   "state": "Hidalgo",
+   "stateCode": "13"
+  },
+  {
+   "postalCode": "44150",
+   "placeName": "Barrera",
+   "county": "Guadalajara",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "44210",
+   "placeName": "Jardines del Country 2a. Sección",
+   "county": "Guadalajara",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "44765",
+   "placeName": "Ampliación Provincia",
+   "county": "Guadalajara",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "44970",
+   "placeName": "Zona Industrial 3a. Sección",
+   "county": "Guadalajara",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "45066",
+   "placeName": "Villas de la Primavera",
+   "county": "Zapopan",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "45068",
+   "placeName": "La Floresta Del Colli",
+   "county": "Zapopan",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "45110",
+   "placeName": "Jardines de La Patria",
+   "county": "Zapopan",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "45200",
+   "placeName": "La Cima",
+   "county": "Zapopan",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "45230",
+   "placeName": "Jardines de Santa Ana",
+   "county": "Zapopan",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "45230",
+   "placeName": "Santa Ana Tepetitlán",
+   "county": "Zapopan",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "45235",
+   "placeName": "Agua Blanca Sur",
+   "county": "Zapopan",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "45238",
+   "placeName": "La Loma",
+   "county": "Zapopan",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "45307",
+   "placeName": "Las Rosas",
+   "county": "Tala",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "45408",
+   "placeName": "La Mojonera",
+   "county": "Tonalá",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "45429",
+   "placeName": "Lagunitas Tonallan",
+   "county": "Tonalá",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "45475",
+   "placeName": "El Refugio",
+   "county": "Acatic",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "45479",
+   "placeName": "La Leonerita",
+   "county": "Acatic",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "45493",
+   "placeName": "La Esperanza",
+   "county": "Cuquío",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "45600",
+   "placeName": "Ponciano Arriaga",
+   "county": "San Pedro Tlaquepaque",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "45638",
+   "placeName": "La Arena",
+   "county": "San Pedro Tlaquepaque",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "45640",
+   "placeName": "La Providencia",
+   "county": "Tlajomulco de Zúñiga",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "45640",
+   "placeName": "La Teja",
+   "county": "Tlajomulco de Zúñiga",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "46009",
+   "placeName": "Los Sauces",
+   "county": "Huejuquilla el Alto",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "46386",
+   "placeName": "El Platanito",
+   "county": "San Martín de Bolaños",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "47246",
+   "placeName": "La Capilla",
+   "county": "Teocaltiche",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "47246",
+   "placeName": "El Eucalipto",
+   "county": "Teocaltiche",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "47325",
+   "placeName": "Agua Colorada",
+   "county": "Yahualica de González Gallo",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "47386",
+   "placeName": "El Trigo",
+   "county": "Valle de Guadalupe",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "47480",
+   "placeName": "Lagos de Moreno",
+   "county": "Lagos de Moreno",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "47532",
+   "placeName": "Las Barrancas",
+   "county": "Lagos de Moreno",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "47694",
+   "placeName": "Sierra Hermosa",
+   "county": "Tepatitlán de Morelos",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "47750",
+   "placeName": "Guadalupana",
+   "county": "Atotonilco el Alto",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "47777",
+   "placeName": "San Joaquín",
+   "county": "Atotonilco el Alto",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "48280",
+   "placeName": "Las Flores",
+   "county": "Puerto Vallarta",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "48320",
+   "placeName": "Valentín Gómez Farias",
+   "county": "Puerto Vallarta",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "48327",
+   "placeName": "Independencia II",
+   "county": "Puerto Vallarta",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "48556",
+   "placeName": "Los Ailes",
+   "county": "Tecolotlán",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "48943",
+   "placeName": "El Zapotillo",
+   "county": "Casimiro Castillo",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "49090",
+   "placeName": "Fovissste (jose Clemente Orozco)",
+   "county": "Zapotlán el Grande",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "49700",
+   "placeName": "San Gabriel",
+   "county": "San Gabriel",
+   "state": "Jalisco",
+   "stateCode": "14"
+  },
+  {
+   "postalCode": "50050",
+   "placeName": "Santa Bárbara",
+   "county": "Toluca",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "50100",
+   "placeName": "San Mateo Oxtotitlán",
+   "county": "Toluca",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "50180",
+   "placeName": "Bosques de Colón",
+   "county": "Toluca",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "50290",
+   "placeName": "El Cajón",
+   "county": "Toluca",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "50295",
+   "placeName": "San Carlos",
+   "county": "Toluca",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "50315",
+   "placeName": "Santa María las Arenas Dos",
+   "county": "Acambay de Ruíz Castañeda",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "50345",
+   "placeName": "Dongu",
+   "county": "Acambay de Ruíz Castañeda",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "50570",
+   "placeName": "Tlalpujahuilla",
+   "county": "Morelos",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "50654",
+   "placeName": "Plateros Palmillas",
+   "county": "San Felipe del Progreso",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "50710",
+   "placeName": "San Andrés",
+   "county": "Jocotitlán",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "50726",
+   "placeName": "Cheje",
+   "county": "Jocotitlán",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "50966",
+   "placeName": "San Agustín Altamirano 2da. Sección",
+   "county": "Villa Victoria",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "51005",
+   "placeName": "Santa Teresa",
+   "county": "Villa de Allende",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "51007",
+   "placeName": "Las Mesas de San Jerónimo",
+   "county": "Villa de Allende",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "51019",
+   "placeName": "Ejido de Macia",
+   "county": "Villa de Allende",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "51098",
+   "placeName": "La Calera",
+   "county": "Ixtapan del Oro",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "51355",
+   "placeName": "San Luis Mextepec",
+   "county": "Zinacantepec",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "51400",
+   "placeName": "La Florida",
+   "county": "Tejupilco",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "51465",
+   "placeName": "El Crusillo",
+   "county": "Luvianos",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "51485",
+   "placeName": "La Cumbre",
+   "county": "San Simón de Guerrero",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "51540",
+   "placeName": "El Pino",
+   "county": "Amatepec",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "51578",
+   "placeName": "Corral de Piedra",
+   "county": "Tlatlaya",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "51695",
+   "placeName": "Huayatenco",
+   "county": "Texcaltitlán",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "52172",
+   "placeName": "Quintas de San Jerónimo",
+   "county": "Metepec",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "52355",
+   "placeName": "San Pedro Tlanixco",
+   "county": "Tenango del Valle",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "52387",
+   "placeName": "Techuchulco de Allende",
+   "county": "Joquicingo",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "52919",
+   "placeName": "Revolución",
+   "county": "Atizapán de Zaragoza",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "52934",
+   "placeName": "Rancho Blanco",
+   "county": "Atizapán de Zaragoza",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "53127",
+   "placeName": "La Alteña II",
+   "county": "Naucalpan de Juárez",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "53218",
+   "placeName": "Rancho Colorado",
+   "county": "Naucalpan de Juárez",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "53425",
+   "placeName": "El Corralito",
+   "county": "Naucalpan de Juárez",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "53430",
+   "placeName": "Reubicación el Torito",
+   "county": "Naucalpan de Juárez",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "54090",
+   "placeName": "Rosario 1 Sector III-A",
+   "county": "Tlalnepantla de Baz",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "54234",
+   "placeName": "La Purísima (Buenavista)",
+   "county": "Polotitlán",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "54425",
+   "placeName": "Vicente Guerrero 1a. Sección",
+   "county": "Nicolás Romero",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "54467",
+   "placeName": "Mirador del Conde",
+   "county": "Nicolás Romero",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "54614",
+   "placeName": "El Trébol",
+   "county": "Tepotzotlán",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "54680",
+   "placeName": "Huehuetoca",
+   "county": "Huehuetoca",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "54694",
+   "placeName": "Santa Teresa 2",
+   "county": "Huehuetoca",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "54719",
+   "placeName": "Claustros de San Miguel",
+   "county": "Cuautitlán Izcalli",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "54740",
+   "placeName": "Urbi Hacienda Balboa",
+   "county": "Cuautitlán Izcalli",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "54932",
+   "placeName": "San Pablo III-B",
+   "county": "Tultitlán",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "54943",
+   "placeName": "Ojo de Agua Primera Sección",
+   "county": "Tultitlán",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "55067",
+   "placeName": "Los Llanetes",
+   "county": "Ecatepec de Morelos",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "55100",
+   "placeName": "Río de Luz",
+   "county": "Ecatepec de Morelos",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "55416",
+   "placeName": "Progreso Tlajoyuca",
+   "county": "Ecatepec de Morelos",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "55604",
+   "placeName": "Unidad Familiar C.T.C. de Jaltenco",
+   "county": "Zumpango",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "55888",
+   "placeName": "Pirules",
+   "county": "Acolman",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "55927",
+   "placeName": "Belén",
+   "county": "Otumba",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "56070",
+   "placeName": "Tepetlaoxtoc de Hidalgo",
+   "county": "Tepetlaoxtoc",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "56120",
+   "placeName": "San Juanito",
+   "county": "Texcoco",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "56140",
+   "placeName": "El Carmen",
+   "county": "Texcoco",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "56313",
+   "placeName": "La Longaniza",
+   "county": "Atenco",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "56334",
+   "placeName": "Canasteros",
+   "county": "Chimalhuacán",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "56343",
+   "placeName": "Balcones de San Agustín",
+   "county": "Chimalhuacán",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "56500",
+   "placeName": "San Salvador Tecamachalco",
+   "county": "La Paz",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "56538",
+   "placeName": "Santa Bárbara",
+   "county": "Ixtapaluca",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "56607",
+   "placeName": "Covadonga",
+   "county": "Chalco",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "56640",
+   "placeName": "Santa Ana (Predio San Juan)",
+   "county": "Chalco",
+   "state": "México",
+   "stateCode": "15"
+  },
+  {
+   "postalCode": "58080",
+   "placeName": "Colonial Morelia",
+   "county": "Morelia",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "58140",
+   "placeName": "Javier Mina",
+   "county": "Morelia",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "58146",
+   "placeName": "Ampliación Francisca Xaviera Villegas",
+   "county": "Morelia",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "58254",
+   "placeName": "Terrazas Zero",
+   "county": "Morelia",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "58313",
+   "placeName": "La Soledad",
+   "county": "Morelia",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "58404",
+   "placeName": "El Rodeo",
+   "county": "Coeneo",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "58436",
+   "placeName": "El Cárcamo",
+   "county": "Quiroga",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "58486",
+   "placeName": "Los Aguacates",
+   "county": "Madero",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "58664",
+   "placeName": "Juventud Deportiva INFONAVIT",
+   "county": "Zacapu",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "58931",
+   "placeName": "Vasco de Quiroga",
+   "county": "Zinapécuaro",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "58945",
+   "placeName": "San Pedro Bocaneo",
+   "county": "Zinapécuaro",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "59493",
+   "placeName": "La Jamacua",
+   "county": "Penjamillo",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "59514",
+   "placeName": "Lomas del Pastor Ángel Novoa",
+   "county": "Jiquilpan",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "59578",
+   "placeName": "La Palmita (La Palma)",
+   "county": "Villamar",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "59776",
+   "placeName": "Las Cañas",
+   "county": "Tangancícuaro",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "59828",
+   "placeName": "Nueva España",
+   "county": "Jacona",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "59843",
+   "placeName": "El Aserradero",
+   "county": "Jacona",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "59980",
+   "placeName": "Lomas de Tingüindín",
+   "county": "Tingüindín",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "60060",
+   "placeName": "Ampliación San Juan Evangelista",
+   "county": "Uruapan",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "60090",
+   "placeName": "Casa Del Niño",
+   "county": "Uruapan",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "60090",
+   "placeName": "La Pinera",
+   "county": "Uruapan",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "60135",
+   "placeName": "Uruapan Progreso",
+   "county": "Uruapan",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "60203",
+   "placeName": "El Calvario",
+   "county": "Uruapan",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "60235",
+   "placeName": "Lagunillas (Las Carmelitas)",
+   "county": "Uruapan",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "60485",
+   "placeName": "Tamácuaro",
+   "county": "Tancítaro",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "60486",
+   "placeName": "Potrero de los Zamora",
+   "county": "Tancítaro",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "60493",
+   "placeName": "El Mirador",
+   "county": "Nuevo Parangaricutiro",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "60714",
+   "placeName": "Cenobio Moreno (Las Colonias)",
+   "county": "Apatzingán",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "60804",
+   "placeName": "Valle Verde",
+   "county": "Coahuayana",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "60924",
+   "placeName": "La Playa",
+   "county": "Arteaga",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "60927",
+   "placeName": "La Guayabilla",
+   "county": "Arteaga",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "60938",
+   "placeName": "El Pino",
+   "county": "Arteaga",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "60946",
+   "placeName": "Mata de Bule",
+   "county": "Arteaga",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "60950",
+   "placeName": "Centro",
+   "county": "Lázaro Cárdenas",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "60965",
+   "placeName": "Los Amates",
+   "county": "Lázaro Cárdenas",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "60982",
+   "placeName": "Playa Azul",
+   "county": "Lázaro Cárdenas",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "60985",
+   "placeName": "Argentina",
+   "county": "Lázaro Cárdenas",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61060",
+   "placeName": "Tlalpujahua de Rayón",
+   "county": "Tlalpujahua",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61063",
+   "placeName": "La Presa Brokman",
+   "county": "Tlalpujahua",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61075",
+   "placeName": "Guadalupe Victoria",
+   "county": "Tlalpujahua",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61192",
+   "placeName": "Camelinas",
+   "county": "Hidalgo",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61205",
+   "placeName": "La Alborada (El Pavo)",
+   "county": "Hidalgo",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61241",
+   "placeName": "Loma Bonita",
+   "county": "Hidalgo",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61244",
+   "placeName": "El Bayo",
+   "county": "Hidalgo",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61267",
+   "placeName": "El Tejocote",
+   "county": "Maravatío",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61280",
+   "placeName": "Cristo Rey",
+   "county": "Irimbo",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61323",
+   "placeName": "Las Trojes (Colonia las Trojes)",
+   "county": "Charo",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61334",
+   "placeName": "Santa Inés",
+   "county": "Tzitzio",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61377",
+   "placeName": "El Añil",
+   "county": "Tiquicheo de Nicolás Romero",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61470",
+   "placeName": "Los Viveros",
+   "county": "Jungapeo",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61517",
+   "placeName": "Las Palmas",
+   "county": "Zitácuaro",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61519",
+   "placeName": "Manga de Clavo",
+   "county": "Zitácuaro",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61557",
+   "placeName": "La Camelina",
+   "county": "Tuzantla",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61618",
+   "placeName": "Ex-Hacienda la Tinaja",
+   "county": "Pátzcuaro",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61625",
+   "placeName": "Yuretzio (La Mesa)",
+   "county": "Pátzcuaro",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61630",
+   "placeName": "María Luisa Martínez",
+   "county": "Erongarícuaro",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61664",
+   "placeName": "San Jerónimo Arroyo de Apo (Huatzanguío)",
+   "county": "Tacámbaro",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61675",
+   "placeName": "El Conejo",
+   "county": "Tacámbaro",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61684",
+   "placeName": "Tetenguio",
+   "county": "Turicato",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61685",
+   "placeName": "Chiquito el Grande",
+   "county": "Turicato",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61696",
+   "placeName": "El Capire",
+   "county": "Turicato",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61698",
+   "placeName": "Quiringucas",
+   "county": "Turicato",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61760",
+   "placeName": "Campo de Aviación",
+   "county": "Múgica",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61775",
+   "placeName": "El Terreplén",
+   "county": "Múgica",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61830",
+   "placeName": "Lindavista",
+   "county": "Ario",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61838",
+   "placeName": "Puentecillas",
+   "county": "Ario",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61840",
+   "placeName": "El Valle (Valle Nuevo)",
+   "county": "Ario",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61847",
+   "placeName": "Puerta del Durazno",
+   "county": "Ario",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61863",
+   "placeName": "Las Cruces (Las Crucitas)",
+   "county": "La Huacana",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61866",
+   "placeName": "La Máquina",
+   "county": "La Huacana",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61878",
+   "placeName": "Zapote de las Cuatas (El Zapote)",
+   "county": "La Huacana",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61887",
+   "placeName": "Angamio",
+   "county": "Churumuco",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61940",
+   "placeName": "Regional",
+   "county": "Huetamo",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61958",
+   "placeName": "El Zipiate de los Ayllón",
+   "county": "Huetamo",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61995",
+   "placeName": "El Cueramo",
+   "county": "San Lucas",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "61998",
+   "placeName": "Tiringueo de Abajo",
+   "county": "San Lucas",
+   "state": "Michoacán de Ocampo",
+   "stateCode": "16"
+  },
+  {
+   "postalCode": "62115",
+   "placeName": "Adolfo López Mateos",
+   "county": "Cuernavaca",
+   "state": "Morelos",
+   "stateCode": "17"
+  },
+  {
+   "postalCode": "62130",
+   "placeName": "Real de Tetela",
+   "county": "Cuernavaca",
+   "state": "Morelos",
+   "stateCode": "17"
+  },
+  {
+   "postalCode": "62233",
+   "placeName": "La Paloma",
+   "county": "Cuernavaca",
+   "state": "Morelos",
+   "stateCode": "17"
+  },
+  {
+   "postalCode": "62326",
+   "placeName": "Jardines de Zoquipa",
+   "county": "Cuernavaca",
+   "state": "Morelos",
+   "stateCode": "17"
+  },
+  {
+   "postalCode": "62528",
+   "placeName": "Ángel Boca Negra",
+   "county": "Tepoztlán",
+   "state": "Morelos",
+   "stateCode": "17"
+  },
+  {
+   "postalCode": "62636",
+   "placeName": "La Trilla",
+   "county": "Mazatepec",
+   "state": "Morelos",
+   "stateCode": "17"
+  },
+  {
+   "postalCode": "62715",
+   "placeName": "Las Llaves",
+   "county": "Ayala",
+   "state": "Morelos",
+   "stateCode": "17"
+  },
+  {
+   "postalCode": "62733",
+   "placeName": "Buenavista",
+   "county": "Yautepec",
+   "state": "Morelos",
+   "stateCode": "17"
+  },
+  {
+   "postalCode": "62823",
+   "placeName": "Aquiles Serdán",
+   "county": "Yecapixtla",
+   "state": "Morelos",
+   "stateCode": "17"
+  },
+  {
+   "postalCode": "62833",
+   "placeName": "Colinas del Paraíso",
+   "county": "Totolapan",
+   "state": "Morelos",
+   "stateCode": "17"
+  },
+  {
+   "postalCode": "62857",
+   "placeName": "Casahuatitla",
+   "county": "Ocuituco",
+   "state": "Morelos",
+   "stateCode": "17"
+  },
+  {
+   "postalCode": "62864",
+   "placeName": "Molotla",
+   "county": "Ocuituco",
+   "state": "Morelos",
+   "stateCode": "17"
+  },
+  {
+   "postalCode": "62914",
+   "placeName": "Azuchilera",
+   "county": "Jojutla",
+   "state": "Morelos",
+   "stateCode": "17"
+  },
+  {
+   "postalCode": "62920",
+   "placeName": "Buenos Aires",
+   "county": "Tepalcingo",
+   "state": "Morelos",
+   "stateCode": "17"
+  },
+  {
+   "postalCode": "63030",
+   "placeName": "Cuitlahuac",
+   "county": "Tepic",
+   "state": "Nayarit",
+   "stateCode": "18"
+  },
+  {
+   "postalCode": "63205",
+   "placeName": "Guadalupe Peña",
+   "county": "Tuxpan",
+   "state": "Nayarit",
+   "stateCode": "18"
+  },
+  {
+   "postalCode": "63330",
+   "placeName": "Cuauhtémoc",
+   "county": "Santiago Ixcuintla",
+   "state": "Nayarit",
+   "stateCode": "18"
+  },
+  {
+   "postalCode": "63421",
+   "placeName": "Las Bugambilias",
+   "county": "Acaponeta",
+   "state": "Nayarit",
+   "stateCode": "18"
+  },
+  {
+   "postalCode": "63485",
+   "placeName": "Santa María de Picachos",
+   "county": "Huajicori",
+   "state": "Nayarit",
+   "stateCode": "18"
+  },
+  {
+   "postalCode": "63533",
+   "placeName": "El Salitre",
+   "county": "Del Nayar",
+   "state": "Nayarit",
+   "stateCode": "18"
+  },
+  {
+   "postalCode": "63537",
+   "placeName": "Las Cuevas",
+   "county": "Del Nayar",
+   "state": "Nayarit",
+   "stateCode": "18"
+  },
+  {
+   "postalCode": "63537",
+   "placeName": "Los Yugos",
+   "county": "Del Nayar",
+   "state": "Nayarit",
+   "stateCode": "18"
+  },
+  {
+   "postalCode": "63596",
+   "placeName": "El Mirador",
+   "county": "La Yesca",
+   "state": "Nayarit",
+   "stateCode": "18"
+  },
+  {
+   "postalCode": "63607",
+   "placeName": "La Mojonera",
+   "county": "Ruíz",
+   "state": "Nayarit",
+   "stateCode": "18"
+  },
+  {
+   "postalCode": "63655",
+   "placeName": "La Higuerita",
+   "county": "Rosamorada",
+   "state": "Nayarit",
+   "stateCode": "18"
+  },
+  {
+   "postalCode": "63744",
+   "placeName": "Gómez Reyes",
+   "county": "San Blas",
+   "state": "Nayarit",
+   "stateCode": "18"
+  },
+  {
+   "postalCode": "63773",
+   "placeName": "El Cora",
+   "county": "San Blas",
+   "state": "Nayarit",
+   "stateCode": "18"
+  },
+  {
+   "postalCode": "63787",
+   "placeName": "Kiekari",
+   "county": "Xalisco",
+   "state": "Nayarit",
+   "stateCode": "18"
+  },
+  {
+   "postalCode": "63794",
+   "placeName": "Emiliano Zapata (Majadas)",
+   "county": "Xalisco",
+   "state": "Nayarit",
+   "stateCode": "18"
+  },
+  {
+   "postalCode": "63947",
+   "placeName": "La Higuerita",
+   "county": "Ixtlán del Río",
+   "state": "Nayarit",
+   "stateCode": "18"
+  },
+  {
+   "postalCode": "63975",
+   "placeName": "El Portezuelo",
+   "county": "Amatlán de Cañas",
+   "state": "Nayarit",
+   "stateCode": "18"
+  },
+  {
+   "postalCode": "64367",
+   "placeName": "La Esperanza",
+   "county": "Monterrey",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "64390",
+   "placeName": "UH.Lázaro Cárdenas",
+   "county": "Monterrey",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "64639",
+   "placeName": "Colinas de San Jerónimo 8 Sector",
+   "county": "Monterrey",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "64765",
+   "placeName": "Laderas del Mirador (F-XXI)",
+   "county": "Monterrey",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "64820",
+   "placeName": "El Realito",
+   "county": "Monterrey",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "64979",
+   "placeName": "Balcones de Mederos",
+   "county": "Monterrey",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "65042",
+   "placeName": "Chapultepec",
+   "county": "Anáhuac",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "65515",
+   "placeName": "Bosques de los Nogales",
+   "county": "Salinas Victoria",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "65530",
+   "placeName": "La Agonía (El Hormiguero)",
+   "county": "Salinas Victoria",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "65533",
+   "placeName": "San Jorge",
+   "county": "Salinas Victoria",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "65533",
+   "placeName": "El Ancón (Avícola)",
+   "county": "Salinas Victoria",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "65558",
+   "placeName": "Lomas de Ciénega",
+   "county": "Ciénega de Flores",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "65814",
+   "placeName": "Los Olmos",
+   "county": "Agualeguas",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "66072",
+   "placeName": "Renacimiento",
+   "county": "General Escobedo",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "66073",
+   "placeName": "San Genaro 3er Sector",
+   "county": "General Escobedo",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "66216",
+   "placeName": "Vista Montaña 2 Sector",
+   "county": "San Pedro Garza García",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "66278",
+   "placeName": "Privanzas Burdeos",
+   "county": "San Pedro Garza García",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "66286",
+   "placeName": "Colonial La Sierra",
+   "county": "San Pedro Garza García",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "66367",
+   "placeName": "Huasteca del Valle I",
+   "county": "Santa Catarina",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "66437",
+   "placeName": "Villas Santo Domingo",
+   "county": "San Nicolás de los Garza",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "66449",
+   "placeName": "Hacienda de Santo Domingo",
+   "county": "San Nicolás de los Garza",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "66465",
+   "placeName": "Residencial Las Palmas Sector 3",
+   "county": "San Nicolás de los Garza",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "66478",
+   "placeName": "Los Pinos",
+   "county": "San Nicolás de los Garza",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "66605",
+   "placeName": "Nova Apodaca",
+   "county": "Apodaca",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "66606",
+   "placeName": "Rinconada Colonial 9 Urb",
+   "county": "Apodaca",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "66636",
+   "placeName": "Arboledas Del Virrey",
+   "county": "Apodaca",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "66647",
+   "placeName": "Acanto Residencial",
+   "county": "Apodaca",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "67120",
+   "placeName": "Nueva Libertad",
+   "county": "Guadalupe",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "67189",
+   "placeName": "Solidaridad",
+   "county": "Guadalupe",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "67363",
+   "placeName": "Los Terreros",
+   "county": "Allende",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "67465",
+   "placeName": "La Esperanza",
+   "county": "Cadereyta Jiménez",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "67824",
+   "placeName": "Loma Alta",
+   "county": "Linares",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "67849",
+   "placeName": "San Francisco de las Adjuntas",
+   "county": "Iturbide",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "67875",
+   "placeName": "Texas",
+   "county": "Galeana",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "67943",
+   "placeName": "El Rosario",
+   "county": "Aramberri",
+   "state": "Nuevo León",
+   "stateCode": "19"
+  },
+  {
+   "postalCode": "68026",
+   "placeName": "La Chigulera",
+   "county": "Oaxaca de Juárez",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "68220",
+   "placeName": "Barrio del Coquito de la Segunda Sección",
+   "county": "San Pablo Huitzo",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "68228",
+   "placeName": "Fraccionamiento Ex Hacienda Catano",
+   "county": "Magdalena Apasco",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "68238",
+   "placeName": "Ejidi Hacienda Vieja (Zompantle)",
+   "county": "Reyes Etla",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "68258",
+   "placeName": "La Ocotera",
+   "county": "San Pablo Etla",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "68259",
+   "placeName": "Residencial Hacienda Blanca",
+   "county": "San Pablo Etla",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "68375",
+   "placeName": "El Diamante",
+   "county": "San Juan Bautista Tuxtepec",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "68455",
+   "placeName": "Cerro Camarón",
+   "county": "San Pedro Ixcatlán",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "68511",
+   "placeName": "Río Sapo",
+   "county": "Santa María Chilchotla",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "68604",
+   "placeName": "Santa Catarina Tlaxila",
+   "county": "San Juan Bautista Cuicatlán",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "68618",
+   "placeName": "Loma de Silla",
+   "county": "Chiquihuitlán de Benito Juárez",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "68635",
+   "placeName": "San Alejo El Progreso",
+   "county": "San Francisco Chapulapa",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "68995",
+   "placeName": "San Isidro Tres Arroyos",
+   "county": "San Juan Comaltepec",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "69008",
+   "placeName": "Magdalena Tetaltepec",
+   "county": "Heroica Ciudad de Huajuapan de León",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "69400",
+   "placeName": "Silacayoapam",
+   "county": "Silacayoápam",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "69502",
+   "placeName": "San Miguel Tixa",
+   "county": "San Pedro y San Pablo Teposcolula",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "69509",
+   "placeName": "El Encinal",
+   "county": "La Trinidad Vista Hermosa",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "69546",
+   "placeName": "San Antonino Monte Verde",
+   "county": "San Antonino Monte Verde",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "69561",
+   "placeName": "San Miguel Marcos Pérez",
+   "county": "San Juan Teposcolula",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "70157",
+   "placeName": "Benito Juárez (El Trébol)",
+   "county": "San Miguel Chimalapa",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "70163",
+   "placeName": "General Pascual Fuentes (Jícaro)",
+   "county": "Santo Domingo Zanatepec",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "70289",
+   "placeName": "Santa Cruz Condoy",
+   "county": "San Miguel Quetzaltepec",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "70516",
+   "placeName": "Ojo de Caballo",
+   "county": "San Carlos Yautepec",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "70600",
+   "placeName": "Salina Cruz Centro",
+   "county": "Salina Cruz",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "70650",
+   "placeName": "San Pablo Norte",
+   "county": "Salina Cruz",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "70738",
+   "placeName": "Cerro Totopo",
+   "county": "Santa María Guienagati",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "70905",
+   "placeName": "Santa María Limón",
+   "county": "San Pedro Pochutla",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "70934",
+   "placeName": "Santa Maria",
+   "county": "Santa María Colotepec",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "70949",
+   "placeName": "La Laguna del Palmar",
+   "county": "Santa María Tonameca",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "71031",
+   "placeName": "Santa María Pueblo Nuevo",
+   "county": "Constancia del Rosario",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "71106",
+   "placeName": "Guerrero",
+   "county": "Chalcatongo de Hidalgo",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "71166",
+   "placeName": "San José el Porvenir",
+   "county": "Santa Lucía Monteverde",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "71175",
+   "placeName": "Santiago el Mesón",
+   "county": "San Andrés Cabecera Nueva",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "71233",
+   "placeName": "El Sol",
+   "county": "Santa Cruz Xoxocotlán",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "71274",
+   "placeName": "Paraje la Tortuga",
+   "county": "Ánimas Trujano",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "71334",
+   "placeName": "La Cumbre Clavellinas",
+   "county": "San Pablo Cuatro Venados",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "71340",
+   "placeName": "La Noria",
+   "county": "Santa Gertrudis",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "71366",
+   "placeName": "San José",
+   "county": "Santa Cruz Zenzontepec",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "71376",
+   "placeName": "Pueblo Viejo",
+   "county": "San Mateo Yucutindoo",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "71399",
+   "placeName": "La Mesa",
+   "county": "Santo Domingo Teojomulco",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "71553",
+   "placeName": "El Porvenir",
+   "county": "San José del Progreso",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "71560",
+   "placeName": "San Martin de los Cansecos",
+   "county": "San Martín de los Cansecos",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "71567",
+   "placeName": "Agua Blanca",
+   "county": "La Compañía",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "71605",
+   "placeName": "La Banda",
+   "county": "Santiago Pinotepa Nacional",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "71943",
+   "placeName": "San José",
+   "county": "San Juan Lachao",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "71967",
+   "placeName": "El Carrizal",
+   "county": "Santos Reyes Nopala",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "71985",
+   "placeName": "Benito Juárez",
+   "county": "San Pedro Mixtepec -Dto. 22 -",
+   "state": "Oaxaca",
+   "stateCode": "20"
+  },
+  {
+   "postalCode": "72040",
+   "placeName": "Fuentes la Pradera",
+   "county": "Puebla",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "72176",
+   "placeName": "Villa Génesis",
+   "county": "Puebla",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "72200",
+   "placeName": "INFONAVIT San Pedro",
+   "county": "Puebla",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "72370",
+   "placeName": "Miguel Negrete",
+   "county": "Puebla",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "72498",
+   "placeName": "Santa Isabel Castillotla",
+   "county": "Puebla",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "72501",
+   "placeName": "Rancho Azcarate",
+   "county": "Puebla",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "72583",
+   "placeName": "San Rafael Xilotzingo",
+   "county": "Puebla",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "72735",
+   "placeName": "Villas Quetzalcoatl",
+   "county": "Cuautlancingo",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "72762",
+   "placeName": "Eccehomo",
+   "county": "San Pedro Cholula",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "72768",
+   "placeName": "Cañada de Santiago",
+   "county": "San Pedro Cholula",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "72777",
+   "placeName": "Jardines de la Carcaña",
+   "county": "San Pedro Cholula",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "72840",
+   "placeName": "La Misión",
+   "county": "San Andrés Cholula",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "72960",
+   "placeName": "San Andrés Azumiatla",
+   "county": "Puebla",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "73088",
+   "placeName": "Tlapehuala",
+   "county": "Xicotepec",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "73233",
+   "placeName": "La Gallera",
+   "county": "Tlaola",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "73275",
+   "placeName": "Ocopetatal",
+   "county": "Jopala",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "73284",
+   "placeName": "Tlamaya Grande",
+   "county": "Tlapacoya",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "73355",
+   "placeName": "Calapana",
+   "county": "San Felipe Tepatlán",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "73453",
+   "placeName": "Segunda Sección",
+   "county": "Huitzilan de Serdán",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "73637",
+   "placeName": "Coayuca",
+   "county": "Aquixtla",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "73870",
+   "placeName": "Xoloco",
+   "county": "Teziutlán",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "73902",
+   "placeName": "Yoloctzin",
+   "county": "Tlatlauquitepec",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "73940",
+   "placeName": "Cala Sur",
+   "county": "Atempan",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "73972",
+   "placeName": "Xaltipan",
+   "county": "Xiutetelco",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "74169",
+   "placeName": "Santa Ana Xalmimilulco",
+   "county": "Huejotzingo",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "74215",
+   "placeName": "Villa Helena",
+   "county": "Atlixco",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "74230",
+   "placeName": "Rancho Gamboa",
+   "county": "Atlixco",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "74348",
+   "placeName": "Tlapala",
+   "county": "Tianguismanalco",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "74568",
+   "placeName": "Derramadero",
+   "county": "Tilapa",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "74859",
+   "placeName": "Guadalupe Alchipini",
+   "county": "Ahuehuetitla",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "74942",
+   "placeName": "San Cristóbal",
+   "county": "Acatlán",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "74993",
+   "placeName": "Estancia Blanca (Rancho la Estancia Blanca)",
+   "county": "Chila",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "74995",
+   "placeName": "La Virgen",
+   "county": "Chila",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "75112",
+   "placeName": "San Bartolo Pinal",
+   "county": "Acajete",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "75140",
+   "placeName": "Cruz Verde",
+   "county": "Soltepec",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "75960",
+   "placeName": "Guadalupe Zedillo",
+   "county": "Zinacatepec",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "75960",
+   "placeName": "Sector Guadalupe",
+   "county": "Zinacatepec",
+   "state": "Puebla",
+   "stateCode": "21"
+  },
+  {
+   "postalCode": "76060",
+   "placeName": "Vista Dorada",
+   "county": "Querétaro",
+   "state": "Querétaro",
+   "stateCode": "22"
+  },
+  {
+   "postalCode": "76087",
+   "placeName": "Manantiales del Cimatario",
+   "county": "Querétaro",
+   "state": "Querétaro",
+   "stateCode": "22"
+  },
+  {
+   "postalCode": "76116",
+   "placeName": "Chula Vista I",
+   "county": "Querétaro",
+   "state": "Querétaro",
+   "stateCode": "22"
+  },
+  {
+   "postalCode": "76150",
+   "placeName": "Parque Industrial la Montaña",
+   "county": "Querétaro",
+   "state": "Querétaro",
+   "stateCode": "22"
+  },
+  {
+   "postalCode": "76225",
+   "placeName": "La Guadalupana",
+   "county": "Querétaro",
+   "state": "Querétaro",
+   "stateCode": "22"
+  },
+  {
+   "postalCode": "76226",
+   "placeName": "Campestre Juriquilla",
+   "county": "Querétaro",
+   "state": "Querétaro",
+   "stateCode": "22"
+  },
+  {
+   "postalCode": "76246",
+   "placeName": "San Cristobal (El Colorado)",
+   "county": "El Marqués",
+   "state": "Querétaro",
+   "stateCode": "22"
+  },
+  {
+   "postalCode": "76261",
+   "placeName": "Alfajayucan",
+   "county": "El Marqués",
+   "state": "Querétaro",
+   "stateCode": "22"
+  },
+  {
+   "postalCode": "76300",
+   "placeName": "Curva Colorada",
+   "county": "Pinal de Amoles",
+   "state": "Querétaro",
+   "stateCode": "22"
+  },
+  {
+   "postalCode": "76346",
+   "placeName": "La Cabaña",
+   "county": "Jalpan de Serra",
+   "state": "Querétaro",
+   "stateCode": "22"
+  },
+  {
+   "postalCode": "76393",
+   "placeName": "Puerto de San Agustín",
+   "county": "Landa de Matamoros",
+   "state": "Querétaro",
+   "stateCode": "22"
+  },
+  {
+   "postalCode": "76555",
+   "placeName": "Los Pozos",
+   "county": "San Joaquín",
+   "state": "Querétaro",
+   "stateCode": "22"
+  },
+  {
+   "postalCode": "76627",
+   "placeName": "Zapote de los Uribe (El Zapote)",
+   "county": "Tolimán",
+   "state": "Querétaro",
+   "stateCode": "22"
+  },
+  {
+   "postalCode": "76667",
+   "placeName": "Los Sánchez",
+   "county": "Ezequiel Montes",
+   "state": "Querétaro",
+   "stateCode": "22"
+  },
+  {
+   "postalCode": "76756",
+   "placeName": "Manantiales del Prado",
+   "county": "Tequisquiapan",
+   "state": "Querétaro",
+   "stateCode": "22"
+  },
+  {
+   "postalCode": "76804",
+   "placeName": "INFONAVIT la Paz",
+   "county": "San Juan del Río",
+   "state": "Querétaro",
+   "stateCode": "22"
+  },
+  {
+   "postalCode": "76884",
+   "placeName": "La Paloma (San Bartolo)",
+   "county": "Amealco de Bonfil",
+   "state": "Querétaro",
+   "stateCode": "22"
+  },
+  {
+   "postalCode": "76893",
+   "placeName": "La Venta (Santiago Mexquititlán Barrio 6o.)",
+   "county": "Amealco de Bonfil",
+   "state": "Querétaro",
+   "stateCode": "22"
+  },
+  {
+   "postalCode": "76896",
+   "placeName": "El Varal",
+   "county": "Amealco de Bonfil",
+   "state": "Querétaro",
+   "stateCode": "22"
+  },
+  {
+   "postalCode": "76965",
+   "placeName": "Guadalupe Segundo Fracción Primera",
+   "county": "Huimilpan",
+   "state": "Querétaro",
+   "stateCode": "22"
+  },
+  {
+   "postalCode": "77400",
+   "placeName": "Isla Mujeres",
+   "county": "Isla Mujeres",
+   "state": "Quintana Roo",
+   "stateCode": "23"
+  },
+  {
+   "postalCode": "77505",
+   "placeName": "Supermanzana 15a",
+   "county": "Benito Juárez",
+   "state": "Quintana Roo",
+   "stateCode": "23"
+  },
+  {
+   "postalCode": "77517",
+   "placeName": "Región 219",
+   "county": "Benito Juárez",
+   "state": "Quintana Roo",
+   "stateCode": "23"
+  },
+  {
+   "postalCode": "77536",
+   "placeName": "Supermanzana 550",
+   "county": "Benito Juárez",
+   "state": "Quintana Roo",
+   "stateCode": "23"
+  },
+  {
+   "postalCode": "77875",
+   "placeName": "San Felipe Primero",
+   "county": "José María Morelos",
+   "state": "Quintana Roo",
+   "stateCode": "23"
+  },
+  {
+   "postalCode": "78300",
+   "placeName": "Constitución",
+   "county": "San Luis Potosí",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "78390",
+   "placeName": "Rastro",
+   "county": "San Luis Potosí",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "78397",
+   "placeName": "Gran Morada",
+   "county": "San Luis Potosí",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "78426",
+   "placeName": "Fracción el Aguaje",
+   "county": "San Luis Potosí",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "78439",
+   "placeName": "Hacienda de Pozo de Luna",
+   "county": "Soledad de Graciano Sánchez",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "78439",
+   "placeName": "Rancho las Cuatas (Santa Fe)",
+   "county": "Soledad de Graciano Sánchez",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "78455",
+   "placeName": "Cañón de Yerbabuena",
+   "county": "Ahualulco",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "78465",
+   "placeName": "Los Coronado",
+   "county": "Mexquitic de Carmona",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "78477",
+   "placeName": "Iglesia del Desierto",
+   "county": "Mexquitic de Carmona",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "78583",
+   "placeName": "La Quinta (La Hacienda)",
+   "county": "Charcas",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "78585",
+   "placeName": "Las Atravesadas",
+   "county": "Charcas",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "78634",
+   "placeName": "Nicolás Mata",
+   "county": "Santo Domingo",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "78635",
+   "placeName": "San Miguel",
+   "county": "Santo Domingo",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "78824",
+   "placeName": "San José de los Guajes",
+   "county": "Matehuala",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "78900",
+   "placeName": "San José",
+   "county": "Moctezuma",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "78909",
+   "placeName": "Juache",
+   "county": "Moctezuma",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "78950",
+   "placeName": "San Fernando",
+   "county": "Villa de Arista",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "78964",
+   "placeName": "El Picacho",
+   "county": "Villa Hidalgo",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "78983",
+   "placeName": "La Escondida",
+   "county": "Armadillo de los Infante",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "78987",
+   "placeName": "Lagunita de San Juan",
+   "county": "Armadillo de los Infante",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "79043",
+   "placeName": "Tetuán",
+   "county": "Ciudad Valles",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "79050",
+   "placeName": "Lomas del Mirador",
+   "county": "Ciudad Valles",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "79068",
+   "placeName": "Palma Sola",
+   "county": "Ciudad Valles",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "79093",
+   "placeName": "Oxitipa",
+   "county": "Ciudad Valles",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "79183",
+   "placeName": "Campamento SARH",
+   "county": "Ebano",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "79206",
+   "placeName": "Juárez",
+   "county": "Tamuín",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "79230",
+   "placeName": "Campo Negro (Rogelio Contreras Espinoza)",
+   "county": "Ciudad Valles",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "79293",
+   "placeName": "Auza",
+   "county": "Ebano",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "79316",
+   "placeName": "El Ojital",
+   "county": "El Naranjo",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "79333",
+   "placeName": "El Fuereño",
+   "county": "Ciudad del Maíz",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "79431",
+   "placeName": "El Tepozán",
+   "county": "Cerritos",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "79557",
+   "placeName": "Puerto del Taray",
+   "county": "Zaragoza",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "79604",
+   "placeName": "San Diego",
+   "county": "Rioverde",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "79644",
+   "placeName": "Manuel Pérez",
+   "county": "Rioverde",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "79696",
+   "placeName": "El Sótano (Los Sótanos)",
+   "county": "San Ciro de Acosta",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "79740",
+   "placeName": "El Aguacate",
+   "county": "Rayón",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "79785",
+   "placeName": "El Epazote",
+   "county": "Lagunillas",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "79796",
+   "placeName": "Calabazas (San Francisco del Sauce)",
+   "county": "Santa Catarina",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "79938",
+   "placeName": "Matlalapa",
+   "county": "Axtla de Terrazas",
+   "state": "San Luis Potosí",
+   "stateCode": "24"
+  },
+  {
+   "postalCode": "80050",
+   "placeName": "Hermanos Flores Magón",
+   "county": "Culiacán",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "80135",
+   "placeName": "Santa Rocio",
+   "county": "Culiacán",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "80184",
+   "placeName": "Balcones Del Valle",
+   "county": "Culiacán",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "80194",
+   "placeName": "Ferrocarrilera",
+   "county": "Culiacán",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "80220",
+   "placeName": "Guadalupe",
+   "county": "Culiacán",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "80338",
+   "placeName": "Iraguato",
+   "county": "Navolato",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "80419",
+   "placeName": "Libertad (Piramo)",
+   "county": "Culiacán",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "80433",
+   "placeName": "Nuevo",
+   "county": "Culiacán",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "80434",
+   "placeName": "Las Isabeles",
+   "county": "Culiacán",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "80610",
+   "placeName": "Palmarito de San Javier",
+   "county": "Badiraguato",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "80856",
+   "placeName": "Loma Redonda",
+   "county": "Mocorito",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "81049",
+   "placeName": "Doctores",
+   "county": "Guasave",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "81102",
+   "placeName": "Gambino",
+   "county": "Guasave",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "81360",
+   "placeName": "18 de Marzo",
+   "county": "Ahome",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "81367",
+   "placeName": "Santa Bárbara (Cabaihunaca)",
+   "county": "Ahome",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "81478",
+   "placeName": "Unidad Nacional",
+   "county": "Salvador Alvarado",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "81649",
+   "placeName": "Agustina Ramirez",
+   "county": "Angostura",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "81803",
+   "placeName": "Sección 29",
+   "county": "El Fuerte",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "82007",
+   "placeName": "Loma Linda",
+   "county": "Mazatlán",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "82139",
+   "placeName": "Francisco Labastida Ochoa",
+   "county": "Mazatlán",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "82143",
+   "placeName": "Casa Blanca",
+   "county": "Mazatlán",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "82196",
+   "placeName": "Petrolero",
+   "county": "Mazatlán",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "82273",
+   "placeName": "El Chilillo",
+   "county": "Mazatlán",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "82590",
+   "placeName": "La Concha (La Concepción)",
+   "county": "Escuinapa",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "82663",
+   "placeName": "Corte Alto",
+   "county": "Concordia",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "82704",
+   "placeName": "Pedregal",
+   "county": "Elota",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "82797",
+   "placeName": "Rosendo Nieblas",
+   "county": "Elota",
+   "state": "Sinaloa",
+   "stateCode": "25"
+  },
+  {
+   "postalCode": "83010",
+   "placeName": "5 de Mayo",
+   "county": "Hermosillo",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "83145",
+   "placeName": "Zona Militar Cuartel XV",
+   "county": "Hermosillo",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "83175",
+   "placeName": "Los Arroyos",
+   "county": "Hermosillo",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "83240",
+   "placeName": "Alcalá Residencial",
+   "county": "Hermosillo",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "83288",
+   "placeName": "Villa Lourdes",
+   "county": "Hermosillo",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "83296",
+   "placeName": "Mallorca Residencial",
+   "county": "Hermosillo",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "83300",
+   "placeName": "Las Bolsas",
+   "county": "Hermosillo",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "83300",
+   "placeName": "Granja San Judas",
+   "county": "Hermosillo",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "83315",
+   "placeName": "San Juanico",
+   "county": "Hermosillo",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "83323",
+   "placeName": "Santa Eduwiges",
+   "county": "Hermosillo",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "83324",
+   "placeName": "Loma Prieta",
+   "county": "Hermosillo",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "83324",
+   "placeName": "Los Alamitos",
+   "county": "Hermosillo",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "83327",
+   "placeName": "El Socorro",
+   "county": "Hermosillo",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "83333",
+   "placeName": "Semillas del Pacífico",
+   "county": "Hermosillo",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "83334",
+   "placeName": "Sonora Sinaloa",
+   "county": "Hermosillo",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "83498",
+   "placeName": "Nuevo San Luis",
+   "county": "San Luis Río Colorado",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "83556",
+   "placeName": "Mariposa Residencial",
+   "county": "Puerto Peñasco",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "83634",
+   "placeName": "Palma Dorada",
+   "county": "Caborca",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "83715",
+   "placeName": "Santa Eduwiges ( La Cachorra)",
+   "county": "Caborca",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "83917",
+   "placeName": "El Picacho",
+   "county": "Benjamín Hill",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "84040",
+   "placeName": "Los Sauces",
+   "county": "Nogales",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "84094",
+   "placeName": "Palermo",
+   "county": "Nogales",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "84105",
+   "placeName": "Rancho San Francisco (Ramón Duarte)",
+   "county": "Nogales",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "84116",
+   "placeName": "Borbón",
+   "county": "Nogales",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "84116",
+   "placeName": "La Santa Cruz [Fraccionamiento]",
+   "county": "Nogales",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "84170",
+   "placeName": "Cañada del Corral",
+   "county": "Magdalena",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "84173",
+   "placeName": "Las Caborqueñas",
+   "county": "Magdalena",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "84175",
+   "placeName": "La Pasadita",
+   "county": "Magdalena",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "84195",
+   "placeName": "José Arrizón",
+   "county": "Naco",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "84300",
+   "placeName": "Los Azogues",
+   "county": "Agua Prieta",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "84315",
+   "placeName": "Los Embudos",
+   "county": "Agua Prieta",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "84326",
+   "placeName": "Los Atolillos",
+   "county": "Fronteras",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "84328",
+   "placeName": "Proaños (Los Morales)",
+   "county": "Fronteras",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "84395",
+   "placeName": "El Porvenir",
+   "county": "Bacerac",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "84395",
+   "placeName": "El Saucito",
+   "county": "Bacerac",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "84415",
+   "placeName": "Juribana",
+   "county": "Huachinera",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "84510",
+   "placeName": "Kilómetro Cinco (Álvaro Obregón)",
+   "county": "Cumpas",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "84633",
+   "placeName": "Tordillo",
+   "county": "Cananea",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "84928",
+   "placeName": "San Pablo (San Pablo de Aconchi)",
+   "county": "Aconchi",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "84987",
+   "placeName": "La Galera",
+   "county": "Rayón",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "85000",
+   "placeName": "Urbanizable 3",
+   "county": "Cajeme",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "85195",
+   "placeName": "Maximiliano Rubio López",
+   "county": "Cajeme",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "85200",
+   "placeName": "Rafael Ruiz",
+   "county": "Cajeme",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "85203",
+   "placeName": "La Armonía",
+   "county": "Cajeme",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "85203",
+   "placeName": "Club Aéreo del Yaqui",
+   "county": "Cajeme",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "85206",
+   "placeName": "Pablo Bórquez Almada",
+   "county": "Cajeme",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "85208",
+   "placeName": "Miguel Denguel",
+   "county": "Cajeme",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "85209",
+   "placeName": "Campo Parada (Bloque 2114)",
+   "county": "Cajeme",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "85213",
+   "placeName": "Chimbampo",
+   "county": "Cajeme",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "85213",
+   "placeName": "La Bicoca",
+   "county": "Cajeme",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "85218",
+   "placeName": "El Sauz",
+   "county": "Cajeme",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "85218",
+   "placeName": "Eduardo Macías",
+   "county": "Cajeme",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "85218",
+   "placeName": "Rancho Gallo Giro",
+   "county": "Cajeme",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "85218",
+   "placeName": "Flores Valenzuela (Charco Hondo)",
+   "county": "Cajeme",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "85220",
+   "placeName": "Guacaporo (Bacaporo)",
+   "county": "Navojoa",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "85222",
+   "placeName": "La Aguja",
+   "county": "Navojoa",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "85233",
+   "placeName": "San Francisco",
+   "county": "Navojoa",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "85234",
+   "placeName": "GenioKowi",
+   "county": "Navojoa",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "85238",
+   "placeName": "Los Limones",
+   "county": "Navojoa",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "85249",
+   "placeName": "La Choya",
+   "county": "Huatabampo",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "85286",
+   "placeName": "Las Playitas",
+   "county": "Etchojoa",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "85423",
+   "placeName": "Monte Bello",
+   "county": "Guaymas",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "85770",
+   "placeName": "Vado Cuate",
+   "county": "Alamos",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "85773",
+   "placeName": "Santa Amalia (El Toro)",
+   "county": "Alamos",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "85984",
+   "placeName": "Nueva Creación",
+   "county": "Huatabampo",
+   "state": "Sonora",
+   "stateCode": "26"
+  },
+  {
+   "postalCode": "86019",
+   "placeName": "Insurgentes",
+   "county": "Centro",
+   "state": "Tabasco",
+   "stateCode": "27"
+  },
+  {
+   "postalCode": "86120",
+   "placeName": "Guadalupe Borja",
+   "county": "Centro",
+   "state": "Tabasco",
+   "stateCode": "27"
+  },
+  {
+   "postalCode": "86215",
+   "placeName": "Nicolás Bravo",
+   "county": "Jalpa de Méndez",
+   "state": "Tabasco",
+   "stateCode": "27"
+  },
+  {
+   "postalCode": "86220",
+   "placeName": "Nacaxuxuca 1a Secc",
+   "county": "Nacajuca",
+   "state": "Tabasco",
+   "stateCode": "27"
+  },
+  {
+   "postalCode": "86244",
+   "placeName": "Samarcanda",
+   "county": "Nacajuca",
+   "state": "Tabasco",
+   "stateCode": "27"
+  },
+  {
+   "postalCode": "86247",
+   "placeName": "Guayacan",
+   "county": "Nacajuca",
+   "state": "Tabasco",
+   "stateCode": "27"
+  },
+  {
+   "postalCode": "86296",
+   "placeName": "Coronel Traconis 2a (El Zapote)",
+   "county": "Centro",
+   "state": "Tabasco",
+   "stateCode": "27"
+  },
+  {
+   "postalCode": "86446",
+   "placeName": "Chimalapa 2da. Sección",
+   "county": "Huimanguillo",
+   "state": "Tabasco",
+   "stateCode": "27"
+  },
+  {
+   "postalCode": "86617",
+   "placeName": "Nicolás Bravo",
+   "county": "Paraíso",
+   "state": "Tabasco",
+   "stateCode": "27"
+  },
+  {
+   "postalCode": "86690",
+   "placeName": "Manuel Sanchez Mármol",
+   "county": "Cunduacán",
+   "state": "Tabasco",
+   "stateCode": "27"
+  },
+  {
+   "postalCode": "86737",
+   "placeName": "Barrial",
+   "county": "Macuspana",
+   "state": "Tabasco",
+   "stateCode": "27"
+  },
+  {
+   "postalCode": "86750",
+   "placeName": "Siglo XXI",
+   "county": "Centla",
+   "state": "Tabasco",
+   "stateCode": "27"
+  },
+  {
+   "postalCode": "86752",
+   "placeName": "El Bosque",
+   "county": "Centla",
+   "state": "Tabasco",
+   "stateCode": "27"
+  },
+  {
+   "postalCode": "86753",
+   "placeName": "Libertad de Allende",
+   "county": "Centla",
+   "state": "Tabasco",
+   "stateCode": "27"
+  },
+  {
+   "postalCode": "86768",
+   "placeName": "La Pimienta",
+   "county": "Centla",
+   "state": "Tabasco",
+   "stateCode": "27"
+  },
+  {
+   "postalCode": "86783",
+   "placeName": "San Cristóbal",
+   "county": "Jonuta",
+   "state": "Tabasco",
+   "stateCode": "27"
+  },
+  {
+   "postalCode": "86826",
+   "placeName": "Las Gardenias",
+   "county": "Teapa",
+   "state": "Tabasco",
+   "stateCode": "27"
+  },
+  {
+   "postalCode": "86853",
+   "placeName": "Chipilinar 1a Sección (Guayacar)",
+   "county": "Jalapa",
+   "state": "Tabasco",
+   "stateCode": "27"
+  },
+  {
+   "postalCode": "86973",
+   "placeName": "San Antonio",
+   "county": "Balancán",
+   "state": "Tabasco",
+   "stateCode": "27"
+  },
+  {
+   "postalCode": "87014",
+   "placeName": "Luis Donaldo Colosio",
+   "county": "Victoria",
+   "state": "Tamaulipas",
+   "stateCode": "28"
+  },
+  {
+   "postalCode": "87015",
+   "placeName": "Las Enfermeras",
+   "county": "Victoria",
+   "state": "Tamaulipas",
+   "stateCode": "28"
+  },
+  {
+   "postalCode": "87170",
+   "placeName": "Manuel A. Ravize",
+   "county": "Victoria",
+   "state": "Tamaulipas",
+   "stateCode": "28"
+  },
+  {
+   "postalCode": "87344",
+   "placeName": "Paseo Del Magisterio",
+   "county": "Matamoros",
+   "state": "Tamaulipas",
+   "stateCode": "28"
+  },
+  {
+   "postalCode": "87348",
+   "placeName": "José López Portillo",
+   "county": "Matamoros",
+   "state": "Tamaulipas",
+   "stateCode": "28"
+  },
+  {
+   "postalCode": "87394",
+   "placeName": "Sindicato de Trabajadores al Servicio del Municipi",
+   "county": "Matamoros",
+   "state": "Tamaulipas",
+   "stateCode": "28"
+  },
+  {
+   "postalCode": "87457",
+   "placeName": "Tampico",
+   "county": "Matamoros",
+   "state": "Tamaulipas",
+   "stateCode": "28"
+  },
+  {
+   "postalCode": "87477",
+   "placeName": "Tierra y Libertad",
+   "county": "Matamoros",
+   "state": "Tamaulipas",
+   "stateCode": "28"
+  },
+  {
+   "postalCode": "88123",
+   "placeName": "Pavorreales",
+   "county": "Nuevo Laredo",
+   "state": "Tamaulipas",
+   "stateCode": "28"
+  },
+  {
+   "postalCode": "88598",
+   "placeName": "Ferrocarril Oriente",
+   "county": "Reynosa",
+   "state": "Tamaulipas",
+   "stateCode": "28"
+  },
+  {
+   "postalCode": "88920",
+   "placeName": "Paraíso Norte",
+   "county": "Río Bravo",
+   "state": "Tamaulipas",
+   "stateCode": "28"
+  },
+  {
+   "postalCode": "88934",
+   "placeName": "Vamos Tamaulipas",
+   "county": "Río Bravo",
+   "state": "Tamaulipas",
+   "stateCode": "28"
+  },
+  {
+   "postalCode": "88935",
+   "placeName": "Del Carmen",
+   "county": "Río Bravo",
+   "state": "Tamaulipas",
+   "stateCode": "28"
+  },
+  {
+   "postalCode": "89605",
+   "placeName": "Central de Abastos",
+   "county": "Altamira",
+   "state": "Tamaulipas",
+   "stateCode": "28"
+  },
+  {
+   "postalCode": "89607",
+   "placeName": "Alameda",
+   "county": "Altamira",
+   "state": "Tamaulipas",
+   "stateCode": "28"
+  },
+  {
+   "postalCode": "89673",
+   "placeName": "El Carrizal 2",
+   "county": "Aldama",
+   "state": "Tamaulipas",
+   "stateCode": "28"
+  },
+  {
+   "postalCode": "89810",
+   "placeName": "Morelos",
+   "county": "El Mante",
+   "state": "Tamaulipas",
+   "stateCode": "28"
+  },
+  {
+   "postalCode": "90014",
+   "placeName": "Cuarto Señorío",
+   "county": "Tlaxcala",
+   "state": "Tlaxcala",
+   "stateCode": "29"
+  },
+  {
+   "postalCode": "90133",
+   "placeName": "La Loma (Las Cuevas)",
+   "county": "Ixtacuixtla de Mariano Matamoros",
+   "state": "Tlaxcala",
+   "stateCode": "29"
+  },
+  {
+   "postalCode": "90205",
+   "placeName": "San Antonio Calpulalpan",
+   "county": "Calpulalpan",
+   "state": "Tlaxcala",
+   "stateCode": "29"
+  },
+  {
+   "postalCode": "90207",
+   "placeName": "Santa Cecilia",
+   "county": "Calpulalpan",
+   "state": "Tlaxcala",
+   "stateCode": "29"
+  },
+  {
+   "postalCode": "90247",
+   "placeName": "Hacienda San Fernando",
+   "county": "Hueyotlipan",
+   "state": "Tlaxcala",
+   "stateCode": "29"
+  },
+  {
+   "postalCode": "90438",
+   "placeName": "De Apizaquito",
+   "county": "Tetla de la Solidaridad",
+   "state": "Tlaxcala",
+   "stateCode": "29"
+  },
+  {
+   "postalCode": "90542",
+   "placeName": "El Capulín",
+   "county": "Terrenate",
+   "state": "Tlaxcala",
+   "stateCode": "29"
+  },
+  {
+   "postalCode": "90547",
+   "placeName": "Guadalupe",
+   "county": "Emiliano Zapata",
+   "state": "Tlaxcala",
+   "stateCode": "29"
+  },
+  {
+   "postalCode": "90548",
+   "placeName": "El Salto",
+   "county": "Emiliano Zapata",
+   "state": "Tlaxcala",
+   "stateCode": "29"
+  },
+  {
+   "postalCode": "90780",
+   "placeName": "Xicohtzingo",
+   "county": "Xicohtzinco",
+   "state": "Tlaxcala",
+   "stateCode": "29"
+  },
+  {
+   "postalCode": "91050",
+   "placeName": "Unidad Veracruzana",
+   "county": "Xalapa",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "91095",
+   "placeName": "Lomas las Margaritas",
+   "county": "Xalapa",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "91154",
+   "placeName": "Sumidero",
+   "county": "Xalapa",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "91340",
+   "placeName": "Villa Aldama",
+   "county": "Villa Aldama",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "91490",
+   "placeName": "Viejón de Abajo",
+   "county": "Actopan",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "91645",
+   "placeName": "Tigrillos",
+   "county": "Apazapan",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "91808",
+   "placeName": "Renacimiento",
+   "county": "Veracruz",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "92143",
+   "placeName": "La Colmena",
+   "county": "Platón Sánchez",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "92523",
+   "placeName": "El Urbalejo",
+   "county": "Cerro Azul",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "92600",
+   "placeName": "La Unión",
+   "county": "Huayacocotla",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "92775",
+   "placeName": "Salto de La Reforma",
+   "county": "Tuxpan",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "92850",
+   "placeName": "Emiliano Zapata",
+   "county": "Tuxpan",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "92880",
+   "placeName": "Del Puerto",
+   "county": "Tuxpan",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "93199",
+   "placeName": "Poza Larga Miradores",
+   "county": "Espinal",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "93350",
+   "placeName": "División de Oriente",
+   "county": "Poza Rica de Hidalgo",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "93557",
+   "placeName": "Cerro de La Cruz",
+   "county": "Gutiérrez Zamora",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "93557",
+   "placeName": "Los Pinos",
+   "county": "Gutiérrez Zamora",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "93568",
+   "placeName": "Coronado",
+   "county": "Gutiérrez Zamora",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "93653",
+   "placeName": "Hidalgo",
+   "county": "Tlapacoyan",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "93670",
+   "placeName": "Orilla del Monte",
+   "county": "Jalacingo",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "93696",
+   "placeName": "Zapotal",
+   "county": "Atzalan",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "94140",
+   "placeName": "Xocotla",
+   "county": "Coscomatepec",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "94180",
+   "placeName": "San José de Los Naranjos",
+   "county": "Ixhuatlán del Café",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "94285",
+   "placeName": "La Pinagoga",
+   "county": "Boca del Río",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "94294",
+   "placeName": "Jardines de Virginia",
+   "county": "Boca del Río",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "94410",
+   "placeName": "Tzoncolco",
+   "county": "Rafael Delgado",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "94463",
+   "placeName": "Buenavista",
+   "county": "Ixtaczoquitlán",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "94540",
+   "placeName": "San Nicolás",
+   "county": "Córdoba",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "94734",
+   "placeName": "Barrio Nuevo",
+   "county": "Río Blanco",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "94774",
+   "placeName": "Tlalpan",
+   "county": "Soledad Atzompa",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "94880",
+   "placeName": "Naranjal",
+   "county": "Naranjal",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "94943",
+   "placeName": "Ojo de Agua Chico",
+   "county": "Amatlán de los Reyes",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "95017",
+   "placeName": "Tlacuiloltécatl Chico (Nogales)",
+   "county": "Zongolica",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "95083",
+   "placeName": "Galera Chica",
+   "county": "Tezonapa",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "95086",
+   "placeName": "Villa Nueva (Primera Manzana)",
+   "county": "Tezonapa",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "95179",
+   "placeName": "Palma Sola",
+   "county": "Tierra Blanca",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "95230",
+   "placeName": "El Paraíso",
+   "county": "Tlalixcoyan",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "95236",
+   "placeName": "La Ermita",
+   "county": "Tlalixcoyan",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "95264",
+   "placeName": "Lomas Residencial",
+   "county": "Alvarado",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "95285",
+   "placeName": "Nueva Lerdo",
+   "county": "Lerdo de Tejada",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "95420",
+   "placeName": "Lázaro Cárdenas (Tierra Alta)",
+   "county": "Cosamaloapan de Carpio",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "95443",
+   "placeName": "Vista Hermosa",
+   "county": "Acula",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "95603",
+   "placeName": "La Victoria",
+   "county": "Playa Vicente",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "95607",
+   "placeName": "Arenal Santa Ana",
+   "county": "Playa Vicente",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "95628",
+   "placeName": "Nuevo Ixcatlan",
+   "county": "Playa Vicente",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "95836",
+   "placeName": "El Nanchital",
+   "county": "Santiago Tuxtla",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "95848",
+   "placeName": "El Saltillo Caracolar",
+   "county": "Angel R. Cabada",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "95856",
+   "placeName": "Campo Burgoa",
+   "county": "Hueyapan de Ocampo",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "95857",
+   "placeName": "La Esperanza",
+   "county": "Hueyapan de Ocampo",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "95870",
+   "placeName": "Las Araucarias",
+   "county": "Catemaco",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "95870",
+   "placeName": "San Miguel",
+   "county": "Catemaco",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "96135",
+   "placeName": "San Isidro",
+   "county": "San Juan Evangelista",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "96347",
+   "placeName": "Minatitlán (Minatitlán)",
+   "county": "Cosoleacaque",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "96735",
+   "placeName": "Nueva Tacoteno",
+   "county": "Minatitlán",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "96770",
+   "placeName": "Liberación",
+   "county": "Minatitlán",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "96879",
+   "placeName": "Eduardo Soto Inés",
+   "county": "Minatitlán",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "96987",
+   "placeName": "Elena Gutiérrez Martínez",
+   "county": "Las Choapas",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "96988",
+   "placeName": "Salsipuedes",
+   "county": "Las Choapas",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "96997",
+   "placeName": "Plan de Arroyo",
+   "county": "Uxpanapa",
+   "state": "Veracruz de Ignacio de la Llave",
+   "stateCode": "30"
+  },
+  {
+   "postalCode": "97133",
+   "placeName": "Residencial Camara de Comercio Norte",
+   "county": "Mérida",
+   "state": "Yucatán",
+   "stateCode": "31"
+  },
+  {
+   "postalCode": "97174",
+   "placeName": "Morelos Oriente",
+   "county": "Mérida",
+   "state": "Yucatán",
+   "stateCode": "31"
+  },
+  {
+   "postalCode": "97203",
+   "placeName": "Francisco de Montejo V",
+   "county": "Mérida",
+   "state": "Yucatán",
+   "stateCode": "31"
+  },
+  {
+   "postalCode": "97203",
+   "placeName": "Privada Chuburna Plus",
+   "county": "Mérida",
+   "state": "Yucatán",
+   "stateCode": "31"
+  },
+  {
+   "postalCode": "97226",
+   "placeName": "El Porvenir",
+   "county": "Mérida",
+   "state": "Yucatán",
+   "stateCode": "31"
+  },
+  {
+   "postalCode": "97246",
+   "placeName": "Juan Pablo II Secc. Mérida 2000",
+   "county": "Mérida",
+   "state": "Yucatán",
+   "stateCode": "31"
+  },
+  {
+   "postalCode": "97269",
+   "placeName": "Meliton Salazar",
+   "county": "Mérida",
+   "state": "Yucatán",
+   "stateCode": "31"
+  },
+  {
+   "postalCode": "97305",
+   "placeName": "San Luis Cholul",
+   "county": "Mérida",
+   "state": "Yucatán",
+   "stateCode": "31"
+  },
+  {
+   "postalCode": "97315",
+   "placeName": "Santa Cruz Palomeque",
+   "county": "Mérida",
+   "state": "Yucatán",
+   "stateCode": "31"
+  },
+  {
+   "postalCode": "97320",
+   "placeName": "Fovissste Brisas",
+   "county": "Progreso",
+   "state": "Yucatán",
+   "stateCode": "31"
+  },
+  {
+   "postalCode": "97432",
+   "placeName": "Infonavit",
+   "county": "Motul",
+   "state": "Yucatán",
+   "stateCode": "31"
+  },
+  {
+   "postalCode": "97678",
+   "placeName": "San José",
+   "county": "Sudzal",
+   "state": "Yucatán",
+   "stateCode": "31"
+  },
+  {
+   "postalCode": "97702",
+   "placeName": "Cruz Roja",
+   "county": "Tizimín",
+   "state": "Yucatán",
+   "stateCode": "31"
+  },
+  {
+   "postalCode": "97715",
+   "placeName": "Santa Elena",
+   "county": "Tizimín",
+   "state": "Yucatán",
+   "stateCode": "31"
+  },
+  {
+   "postalCode": "97748",
+   "placeName": "Tekom Cenote",
+   "county": "Calotmul",
+   "state": "Yucatán",
+   "stateCode": "31"
+  },
+  {
+   "postalCode": "97805",
+   "placeName": "El Naranjo",
+   "county": "Maxcanú",
+   "state": "Yucatán",
+   "stateCode": "31"
+  },
+  {
+   "postalCode": "97835",
+   "placeName": "Guadalupe",
+   "county": "Halachó",
+   "state": "Yucatán",
+   "stateCode": "31"
+  },
+  {
+   "postalCode": "97836",
+   "placeName": "San Mateo",
+   "county": "Halachó",
+   "state": "Yucatán",
+   "stateCode": "31"
+  },
+  {
+   "postalCode": "97933",
+   "placeName": "U.A. Bachilleres",
+   "county": "Peto",
+   "state": "Yucatán",
+   "stateCode": "31"
+  },
+  {
+   "postalCode": "98018",
+   "placeName": "Garcia Salinas",
+   "county": "Zacatecas",
+   "state": "Zacatecas",
+   "stateCode": "32"
+  },
+  {
+   "postalCode": "98090",
+   "placeName": "Alma Obrera",
+   "county": "Zacatecas",
+   "state": "Zacatecas",
+   "stateCode": "32"
+  },
+  {
+   "postalCode": "98239",
+   "placeName": "Bonanza",
+   "county": "Mazapil",
+   "state": "Zacatecas",
+   "stateCode": "32"
+  },
+  {
+   "postalCode": "98514",
+   "placeName": "La Dientona (Los Cuates)",
+   "county": "Calera",
+   "state": "Zacatecas",
+   "stateCode": "32"
+  },
+  {
+   "postalCode": "98612",
+   "placeName": "Quinta San Jerónimo",
+   "county": "Guadalupe",
+   "state": "Zacatecas",
+   "stateCode": "32"
+  },
+  {
+   "postalCode": "98615",
+   "placeName": "Ampliación 2da Sección Tierra y Libertad",
+   "county": "Guadalupe",
+   "state": "Zacatecas",
+   "stateCode": "32"
+  },
+  {
+   "postalCode": "98680",
+   "placeName": "San Pedro Piedra Gorda",
+   "county": "Cuauhtémoc",
+   "state": "Zacatecas",
+   "stateCode": "32"
+  },
+  {
+   "postalCode": "98994",
+   "placeName": "Francisco E. García",
+   "county": "Villa Hidalgo",
+   "state": "Zacatecas",
+   "stateCode": "32"
+  },
+  {
+   "postalCode": "99030",
+   "placeName": "El Parque",
+   "county": "Fresnillo",
+   "state": "Zacatecas",
+   "stateCode": "32"
+  },
+  {
+   "postalCode": "99089",
+   "placeName": "Minera",
+   "county": "Fresnillo",
+   "state": "Zacatecas",
+   "stateCode": "32"
+  },
+  {
+   "postalCode": "99230",
+   "placeName": "Lobatos",
+   "county": "Valparaíso",
+   "state": "Zacatecas",
+   "stateCode": "32"
+  },
+  {
+   "postalCode": "99312",
+   "placeName": "El Durazno",
+   "county": "Jerez",
+   "state": "Zacatecas",
+   "stateCode": "32"
+  },
+  {
+   "postalCode": "99323",
+   "placeName": "Deportivo II",
+   "county": "Jerez",
+   "state": "Zacatecas",
+   "stateCode": "32"
+  },
+  {
+   "postalCode": "99606",
+   "placeName": "Jacarandas",
+   "county": "Jalpa",
+   "state": "Zacatecas",
+   "stateCode": "32"
+  },
+  {
+   "postalCode": "99630",
+   "placeName": "El Refugio",
+   "county": "Tabasco",
+   "state": "Zacatecas",
+   "stateCode": "32"
+  },
+  {
+   "postalCode": "99700",
+   "placeName": "Hidráulica",
+   "county": "Tlaltenango de Sánchez Román",
+   "state": "Zacatecas",
+   "stateCode": "32"
+  },
+  {
+   "postalCode": "99750",
+   "placeName": "Magisterial",
+   "county": "Tepechitlán",
+   "state": "Zacatecas",
+   "stateCode": "32"
+  },
+  {
+   "postalCode": "99794",
+   "placeName": "Los Cedros",
+   "county": "Benito Juárez",
+   "state": "Zacatecas",
+   "stateCode": "32"
+  }
+ ],
+ "streetNames": [
+  {
+   "name": "Benito Juárez",
+   "municipalities": 1792
+  },
+  {
+   "name": "5 de Mayo",
+   "municipalities": 1772
+  },
+  {
+   "name": "Emiliano Zapata",
+   "municipalities": 1724
+  },
+  {
+   "name": "Vicente Guerrero",
+   "municipalities": 1648
+  },
+  {
+   "name": "Francisco I. Madero",
+   "municipalities": 1643
+  },
+  {
+   "name": "Independencia",
+   "municipalities": 1637
+  },
+  {
+   "name": "Morelos",
+   "municipalities": 1635
+  },
+  {
+   "name": "Hidalgo",
+   "municipalities": 1528
+  },
+  {
+   "name": "16 de Septiembre",
+   "municipalities": 1516
+  },
+  {
+   "name": "20 de Noviembre",
+   "municipalities": 1425
+  },
+  {
+   "name": "Niños Héroes",
+   "municipalities": 1402
+  },
+  {
+   "name": "Cuauhtémoc",
+   "municipalities": 1346
+  },
+  {
+   "name": "Venustiano Carranza",
+   "municipalities": 1339
+  },
+  {
+   "name": "Lázaro Cárdenas",
+   "municipalities": 1320
+  },
+  {
+   "name": "Miguel Hidalgo",
+   "municipalities": 1319
+  },
+  {
+   "name": "Francisco Villa",
+   "municipalities": 1289
+  },
+  {
+   "name": "Reforma",
+   "municipalities": 1269
+  },
+  {
+   "name": "Ignacio Zaragoza",
+   "municipalities": 1268
+  },
+  {
+   "name": "Nicolás Bravo",
+   "municipalities": 1169
+  },
+  {
+   "name": "Allende",
+   "municipalities": 1150
+  },
+  {
+   "name": "Guadalupe Victoria",
+   "municipalities": 1144
+  },
+  {
+   "name": "Aldama",
+   "municipalities": 1132
+  },
+  {
+   "name": "Josefa Ortiz de Domínguez",
+   "municipalities": 1105
+  },
+  {
+   "name": "Zaragoza",
+   "municipalities": 1098
+  },
+  {
+   "name": "Revolución",
+   "municipalities": 1086
+  },
+  {
+   "name": "Libertad",
+   "municipalities": 1073
+  },
+  {
+   "name": "Ignacio Allende",
+   "municipalities": 1053
+  },
+  {
+   "name": "Álvaro Obregón",
+   "municipalities": 1012
+  },
+  {
+   "name": "Constitución",
+   "municipalities": 991
+  },
+  {
+   "name": "5 de Febrero",
+   "municipalities": 990
+  },
+  {
+   "name": "Melchor Ocampo",
+   "municipalities": 972
+  },
+  {
+   "name": "Adolfo López Mateos",
+   "municipalities": 960
+  },
+  {
+   "name": "Juárez",
+   "municipalities": 955
+  },
+  {
+   "name": "Guerrero",
+   "municipalities": 923
+  },
+  {
+   "name": "Abasolo",
+   "municipalities": 879
+  },
+  {
+   "name": "Matamoros",
+   "municipalities": 878
+  },
+  {
+   "name": "Porfirio Díaz",
+   "municipalities": 857
+  },
+  {
+   "name": "José María Morelos",
+   "municipalities": 838
+  },
+  {
+   "name": "Insurgentes",
+   "municipalities": 818
+  },
+  {
+   "name": "Galeana",
+   "municipalities": 780
+  },
+  {
+   "name": "Juan Escutia",
+   "municipalities": 770
+  },
+  {
+   "name": "Aquiles Serdán",
+   "municipalities": 751
+  },
+  {
+   "name": "Primero de Mayo",
+   "municipalities": 750
+  },
+  {
+   "name": "Leona Vicario",
+   "municipalities": 738
+  },
+  {
+   "name": "Corregidora",
+   "municipalities": 730
+  },
+  {
+   "name": "Luis Donaldo Colosio",
+   "municipalities": 713
+  },
+  {
+   "name": "Los Pinos",
+   "municipalities": 696
+  },
+  {
+   "name": "Pino Suárez",
+   "municipalities": 693
+  },
+  {
+   "name": "Moctezuma",
+   "municipalities": 686
+  },
+  {
+   "name": "Bugambilias",
+   "municipalities": 677
+  },
+  {
+   "name": "21 de Marzo",
+   "municipalities": 670
+  },
+  {
+   "name": "Progreso",
+   "municipalities": 660
+  },
+  {
+   "name": "Mariano Matamoros",
+   "municipalities": 638
+  },
+  {
+   "name": "Justo Sierra",
+   "municipalities": 630
+  },
+  {
+   "name": "Agustín Melgar",
+   "municipalities": 628
+  },
+  {
+   "name": "Juan de la Barrera",
+   "municipalities": 624
+  },
+  {
+   "name": "Iturbide",
+   "municipalities": 624
+  },
+  {
+   "name": "Francisco Javier Mina",
+   "municipalities": 612
+  },
+  {
+   "name": "José María Morelos y Pavón",
+   "municipalities": 596
+  },
+  {
+   "name": "México",
+   "municipalities": 593
+  },
+  {
+   "name": "Veracruz",
+   "municipalities": 588
+  },
+  {
+   "name": "18 de Marzo",
+   "municipalities": 575
+  },
+  {
+   "name": "Principal",
+   "municipalities": 561
+  },
+  {
+   "name": "24 de Febrero",
+   "municipalities": 543
+  },
+  {
+   "name": "Jazmín",
+   "municipalities": 542
+  },
+  {
+   "name": "Camino Real",
+   "municipalities": 539
+  },
+  {
+   "name": "Guillermo Prieto",
+   "municipalities": 538
+  },
+  {
+   "name": "San José",
+   "municipalities": 537
+  },
+  {
+   "name": "Las Flores",
+   "municipalities": 532
+  },
+  {
+   "name": "2 de Abril",
+   "municipalities": 529
+  },
+  {
+   "name": "Tulipanes",
+   "municipalities": 526
+  },
+  {
+   "name": "Hermenegildo Galeana",
+   "municipalities": 525
+  },
+  {
+   "name": "12 de Octubre",
+   "municipalities": 517
+  },
+  {
+   "name": "Ricardo Flores Magón",
+   "municipalities": 514
+  },
+  {
+   "name": "Pípila",
+   "municipalities": 513
+  },
+  {
+   "name": "Belisario Domínguez",
+   "municipalities": 507
+  },
+  {
+   "name": "Sor Juana Inés de la Cruz",
+   "municipalities": 502
+  },
+  {
+   "name": "Fresno",
+   "municipalities": 498
+  },
+  {
+   "name": "Agustín de Iturbide",
+   "municipalities": 493
+  },
+  {
+   "name": "Oaxaca",
+   "municipalities": 493
+  },
+  {
+   "name": "Puebla",
+   "municipalities": 491
+  },
+  {
+   "name": "Guadalupe",
+   "municipalities": 487
+  },
+  {
+   "name": "10 de Mayo",
+   "municipalities": 485
+  },
+  {
+   "name": "Cedro",
+   "municipalities": 483
+  },
+  {
+   "name": "Vicente Suárez",
+   "municipalities": 483
+  },
+  {
+   "name": "Amado Nervo",
+   "municipalities": 481
+  },
+  {
+   "name": "Jalisco",
+   "municipalities": 479
+  },
+  {
+   "name": "Cristóbal Colón",
+   "municipalities": 477
+  },
+  {
+   "name": "Jacarandas",
+   "municipalities": 477
+  },
+  {
+   "name": "Felipe Ángeles",
+   "municipalities": 470
+  },
+  {
+   "name": "Miguel Hidalgo y Costilla",
+   "municipalities": 467
+  },
+  {
+   "name": "Gardenias",
+   "municipalities": 465
+  },
+  {
+   "name": "Sonora",
+   "municipalities": 464
+  },
+  {
+   "name": "Las Palmas",
+   "municipalities": 457
+  },
+  {
+   "name": "Narciso Mendoza",
+   "municipalities": 456
+  },
+  {
+   "name": "San Antonio",
+   "municipalities": 455
+  },
+  {
+   "name": "San Francisco",
+   "municipalities": 451
+  },
+  {
+   "name": "Durango",
+   "municipalities": 449
+  },
+  {
+   "name": "San Juan",
+   "municipalities": 448
+  },
+  {
+   "name": "Roble",
+   "municipalities": 445
+  }
+ ],
+ "streetTypes": [
+  {
+   "type": "CALLE",
+   "namedStreets": 586805
+  },
+  {
+   "type": "PRIVADA",
+   "namedStreets": 136198
+  },
+  {
+   "type": "AVENIDA",
+   "namedStreets": 49845
+  },
+  {
+   "type": "CERRADA",
+   "namedStreets": 34375
+  },
+  {
+   "type": "ANDADOR",
+   "namedStreets": 18305
+  },
+  {
+   "type": "CALLEJÓN",
+   "namedStreets": 13733
+  },
+  {
+   "type": "CIRCUITO",
+   "namedStreets": 9841
+  },
+  {
+   "type": "PROLONGACIÓN",
+   "namedStreets": 7821
+  },
+  {
+   "type": "BOULEVARD",
+   "namedStreets": 4298
+  },
+  {
+   "type": "RETORNO",
+   "namedStreets": 3281
+  },
+  {
+   "type": "CALZADA",
+   "namedStreets": 1844
+  },
+  {
+   "type": "PEATONAL",
+   "namedStreets": 1169
+  },
+  {
+   "type": "CONTINUACIÓN",
+   "namedStreets": 323
+  },
+  {
+   "type": "AMPLIACIÓN",
+   "namedStreets": 293
+  },
+  {
+   "type": "PASAJE",
+   "namedStreets": 173
+  },
+  {
+   "type": "NINGUNO",
+   "namedStreets": 3525
+  }
+ ],
+ "detail": {
+  "streetRules": "Ninguno and Sin nombre, one-letter names and names with a digit are dropped, except dates such as 20 de Noviembre.",
+  "streetAreasCounted": "2478 of 2478 municipalities",
+  "postalRandomSeed": 20261211,
+  "postalRowsInSourceFile": 144655,
+  "changesFromSource": "Mexico City state name changed from Distrito Federal, as GeoNames lists it, to Ciudad de México.",
+  "streetTypeNumbers": "The number next to a street type is how many different street names use that type, counted in each area and added together. Main Rd in two counties counts twice. Two roads named Main Rd in one county count once. Streets with no type aren't counted."
+ }
+}

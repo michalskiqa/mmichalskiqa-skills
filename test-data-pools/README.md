@@ -1,0 +1,113 @@
+# test-data-pools
+
+Realistic names and addresses for test data, taken from public lists instead of made up.
+
+When you ask an AI tool for test data, it tends to make up the same values every time, like "John Smith" at "123 Main St". This skill gives Claude lists of common real names, streets, cities and postal codes to pick from instead. Your test data looks like real data, and it doesn't repeat from one project to the next.
+
+## What you get
+
+| List | What's in it | Sample entries |
+|:---|:---|:---|
+| U.S. people names | 569 common first names and 119 common last names, in plain letters | Raymond Mitchell, Russell Walker |
+| Spanish people names | 200 first names and 150 last names, every one with a Spanish letter (á, é, í, ó, ú, ü or ñ) | Ramón Lomelí, José Alejandro Munguía, Germán Dueñas |
+| Business names | 1,000 Michigan and 1,000 national nonprofit-style names, scrambled so none is a real organization | THE UNYVERSAL CHRIST TEMPLE, JOST CETS INC |
+| U.S. and Canada streets | The 100 most common street names and 15 most common street types for each country | Franklin, Anderson; Rd, St, Ave |
+| U.S. and Canada postal codes | 1,000 real postal codes for each country, each with its town and state or province | 55016 Cottage Grove MN; L3J 0N6 Beamsville ON |
+| Mexico streets and postal codes | 100 street names, 16 street types and 1,000 postal codes, in a Spanish-letters version and a plain-letters version | Hermenegildo Galeana; 88598 Ferrocarril Oriente, Tamaulipas |
+| Michigan addresses | 10 common Michigan street names, USPS street suffixes and 20 Michigan cities with their ZIP codes | Lansing 48906 |
+
+Names are picked at random and paired at random, so no pair is a real person.
+
+## Install it
+
+You need [Claude Code](https://claude.com/claude-code). In Claude Code, type these two commands, one at a time:
+
+```
+/plugin marketplace add michalskiqa/mmichalskiqa-skills
+```
+
+```
+/plugin install test-data-pools@mmichalskiqa-skills
+```
+
+The first command adds this collection of skills. The second installs the test data skill from it. If Claude Code says to run `/reload-plugins`, type that too.
+
+To get a newer version later, type `/plugin`, open the **Installed** tab, choose test-data-pools and choose **Update now**.
+
+## Your first request
+
+Mention the skill by name and say what you need in plain words. For example:
+
+- "Using test-data-pools, make 20 test customers with U.S. addresses."
+- "Using test-data-pools, make 10 people with Spanish names and Mexico addresses with Spanish letters."
+- "Using test-data-pools, give me 15 Michigan business payers with Lansing-area addresses."
+- "Using test-data-pools, make 50 customers across the U.S., Canada and Mexico, as a CSV file."
+
+Claude takes the values from the lists instead of making them up.
+
+## Your options
+
+- **U.S. names:** the default. Common U.S. first and last names in plain letters.
+- **Spanish names:** ask for Spanish names or names with Spanish letters. Every name in this list has an accent, ñ or ü, so it's a good test of whether a system accepts, stores, searches and prints those letters.
+- **A mix:** ask for a mix of U.S. and Spanish names, and Claude draws from both lists.
+- **Plain letters only:** ask for names and addresses with plain U.S. English letters, for systems that can't take accents. The Mexico data has a plain-letters version for this.
+- **Two-part first names:** many Spanish first names have two parts, like María José. They test whether a system accepts a space in a first name.
+- **Addresses:** ask for U.S., Canada, Mexico or Michigan addresses. Each address uses a real postal code with its matching town and state or province.
+
+## Without Claude
+
+The skill comes with a small script, `pick.py`, that prints random entries. It needs Python 3. Run it from the `skills/test-data-pools` folder.
+
+| Command | What it prints | Sample |
+|:---|:---|:---|
+| `python3 pick.py people --count 3` | U.S. names | Raymond Mitchell |
+| `python3 pick.py people --count 3 --spanish` | Spanish names | Ramón Lomelí |
+| `python3 pick.py people --count 4 --mix` | Both lists together | María Isabel Sanchez |
+| `python3 pick.py business --list michigan --count 3` | Business names, Michigan or national | JOST CETS INC |
+| `python3 pick.py street --country us --count 3` | Street names for `us`, `ca` or `mx` | Franklin |
+| `python3 pick.py postal --country ca --count 3` | Postal code, town and province or state | L3J 0N6 Beamsville ON |
+| `python3 pick.py postal --country mx --count 3 --english-only` | Mexico rows in plain letters | 55604 Unidad Familiar C.T.C. de Jaltenco Mexico |
+
+Add `--seed` and a number, such as `--seed 42`, to get the same entries again on a later run.
+
+You can also copy entries straight from the files in `skills/test-data-pools/data/`.
+
+## Known limits
+
+- **Postal codes:** the codes and towns are real, but nobody promises they're current. Don't use them to send real mail.
+- **Military codes:** 9 of the U.S. postal codes are military (APO or FPO) codes with no state.
+- **Business names:** they come from nonprofits, so there are no company names like "Smith Plumbing LLC". Some read like a person's name, such as a memorial fund; skip those if that matters for your test.
+- **Spanish name spellings:** the source lists write names without accents. The accents, ñ and ü in this list were added using standard Spanish spelling. Some people spell their names differently, for example Nevarez instead of Nevárez, or Alex instead of Álex. The Census list writes De León and De Jesús as one word; this list writes them as two.
+- **Spanish first names:** they come from Spain's name statistics, so they're common names in Spain. Names with "del" or "de los", like María del Carmen, aren't included.
+- **Mexico addresses:** `county` holds the municipality, and `placeName` is the neighborhood (colonia).
+- **Michigan ZIP codes:** they came from ZIP code websites, not from USPS.
+
+## How the lists were made
+
+**U.S. people names:** the top 100 boys' and girls' names for each birth year from 1976 through 2025, merged, and the top 100 surnames from the 1990, 2000 and 2010 Census lists, merged.
+
+**Spanish people names:**
+- First names: the most common first names in Spain, one-part and two-part, that have a Spanish letter in standard Spanish spelling, 100 women's names and 100 men's names. Two-part names that normally have "del" or "de los" and names spelled the Catalan way were left out.
+- Last names: the most common surnames that at least half the people who have them reported as Hispanic in the 2000 Census, and that have a Spanish letter in standard Spanish spelling, until 150 were found.
+
+**Business names:** real nonprofit names from the IRS, with one letter swap in the less common words, so they no longer match any real name in the IRS files. For example, BOBBY TELFER MEMORIAL SCHOLARSHIP FUND became BUBBY TALFER MEMORIAL SCHOLARSHIP FUND.
+
+**Street names:** each country's street names were counted once per local area (U.S. counties, Canadian census subdivisions and Mexican municipalities), and the 100 names found in the most areas were kept. Street types were counted separately.
+
+**Postal codes:** 1,000 rows picked at random from each country's GeoNames file.
+
+**Michigan addresses:** the 10 most common Michigan street names from a news article, USPS suffix abbreviations, and cities with ZIP codes in Ingham, Barry and Gogebic counties.
+
+Each data file has `purpose`, `howToUse` and `sources` fields with the full details.
+
+## Sources and credits
+
+- **U.S. people names:** Social Security Administration, [Popular Baby Names](https://www.ssa.gov/oact/babynames/), read 2026-10-30. U.S. Census Bureau, [Frequently Occurring Surnames](https://www.census.gov/topics/population/genealogy/data.html), 1990, 2000 and 2010, read 2026-10-30.
+- **Spanish first names:** Fuente: Sitio web del INE: [www.ine.es](https://www.ine.es/daco/daco42/nombyapel/nombyapel2.htm). Instituto Nacional de Estadística (Spain), names held by 20 or more people as of 1 January 2022, downloaded 2026-12-21, used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Accents were added, and names were selected as described above. This list is not an INE product, and INE doesn't endorse it.
+- **Spanish last names:** U.S. Census Bureau, [Frequently Occurring Surnames from the Census 2000](https://www.census.gov/topics/population/genealogy/data/2000_surnames.html), downloaded 2026-12-21.
+- **Business names:** Internal Revenue Service, [Exempt Organizations Business Master File Extract](https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf), downloaded 2026-12-08.
+- **U.S. street names:** U.S. Census Bureau, 2026 TIGER/Line® Feature Names files, downloaded 2026-12-11. TIGER/Line® is a registered trademark of the U.S. Census Bureau. This plugin isn't a Census Bureau product, and the trademark refers only to the source of the data.
+- **Canada street names:** Adapted from Statistics Canada, Road Network File, 2021. This does not constitute an endorsement by Statistics Canada of this product. Used under the [Statistics Canada Open Licence](https://www.statcan.gc.ca/en/terms-conditions/open-licence).
+- **Mexico street names:** Fuente: INEGI, Catálogo Único de Claves Geoestadísticas (vialidades), consulted 2026-12-11. The names were counted and filtered as described above; the result is not an INEGI product. Used under [INEGI's terms of free use](https://www.inegi.org.mx/inegi/terminos.html).
+- **Postal codes:** [GeoNames](https://www.geonames.org) postal code files US, CA_full and MX, downloaded 2026-12-11, licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Michigan addresses:** WGRD radio, "These Are the 10 Most Common Street Names in Michigan"; USPS Publication 28, Appendix C1; and ZIP code sites, all read 2026-11-16. The full list of sites is in the file's `sources` field.

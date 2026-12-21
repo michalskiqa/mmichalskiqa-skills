@@ -1,0 +1,241 @@
+{
+ "title": "Address pool for made-up test data",
+ "builtOn": "2026-11-16",
+ "purpose": "A shared pool of common Michigan street names, USPS street suffixes and real Michigan city and ZIP code pairs to draw from when test or seed data needs a mailing address. The cities come from three Michigan counties: Ingham, Barry and Gogebic. Combine a made-up house number with a street name, a suffix and a city and ZIP pair; the combined addresses are not real addresses from any source.",
+ "howToUse": [
+  "Pick a house number at random, a street name from streetNames, a suffix from streetSuffixes and a city with one of its ZIP codes from cities.",
+  "streetSuffixes gives the USPS standard abbreviation in capitals (ST). Convert the case to the target system's form, such as St.",
+  "An apartment or suite line, such as Apt 2B or Suite 200, goes between the street line and the city line and makes a 3-line address.",
+  "Use a ZIP code only with the city it is listed under. Lansing ZIP codes also reach into Eaton County."
+ ],
+ "sources": {
+  "streetNames": "WGRD radio, 'These Are the 10 Most Common Street Names in Michigan' (https://wgrd.com/ixp/694/p/common-michigan-street-names/), read 2026-11-16 through a web search summary. The article reports a national street-name analysis; the original dataset and its date were not checked, so treat the counts as approximate.",
+  "streetSuffixes": "USPS Publication 28, Appendix C1, Street Suffix Abbreviations (https://pe.usps.com/text/pub28/28apc_002.htm), read 2026-11-16. Each value is the table's Postal Service Standard Suffix Abbreviation.",
+  "cities": "ZIP code aggregator sites read 2026-11-16 through web search summaries: NameCensus Lansing list (https://namecensus.com/zip-codes/michigan/city/lansing/), zipcode.org Michigan (https://zipcode.org/state/Michigan), zip-codes.com Ingham County (https://zip-codes.com/county/mi-ingham.asp), uszipcodes.org Gogebic County (https://www.uszipcodes.org/usa/Michigan/Gogebic), zipdataportal Gogebic County (https://zipdataportal.com/rankings/smallest-zip-codes-gogebic-county-mi) and zip-codes.com Barry County (https://www.zip-codes.com/county/mi-barry.asp). These are not USPS sources; check the USPS ZIP Code Lookup before relying on a ZIP code for mail."
+ },
+ "counts": {
+  "streetNames": 10,
+  "streetSuffixes": 12,
+  "cities": 20,
+  "zipCodes": 26,
+  "citiesByCounty": {
+   "Ingham": 10,
+   "Barry": 4,
+   "Gogebic": 6
+  }
+ },
+ "streetNames": [
+  "Maple",
+  "Park",
+  "Lake",
+  "Pine",
+  "Oak",
+  "Cedar",
+  "Second",
+  "Lakeview",
+  "First",
+  "Birch"
+ ],
+ "streetSuffixes": {
+  "Street": "ST",
+  "Avenue": "AVE",
+  "Road": "RD",
+  "Drive": "DR",
+  "Lane": "LN",
+  "Court": "CT",
+  "Boulevard": "BLVD",
+  "Trail": "TRL",
+  "Circle": "CIR",
+  "Way": "WAY",
+  "Place": "PL",
+  "Highway": "HWY"
+ },
+ "cities": [
+  {
+   "city": "Lansing",
+   "county": "Ingham",
+   "state": "MI",
+   "zipCodes": [
+    "48906",
+    "48910",
+    "48911",
+    "48912",
+    "48915",
+    "48917",
+    "48933"
+   ]
+  },
+  {
+   "city": "East Lansing",
+   "county": "Ingham",
+   "state": "MI",
+   "zipCodes": [
+    "48823"
+   ]
+  },
+  {
+   "city": "Okemos",
+   "county": "Ingham",
+   "state": "MI",
+   "zipCodes": [
+    "48864"
+   ]
+  },
+  {
+   "city": "Mason",
+   "county": "Ingham",
+   "state": "MI",
+   "zipCodes": [
+    "48854"
+   ]
+  },
+  {
+   "city": "Holt",
+   "county": "Ingham",
+   "state": "MI",
+   "zipCodes": [
+    "48842"
+   ]
+  },
+  {
+   "city": "Dansville",
+   "county": "Ingham",
+   "state": "MI",
+   "zipCodes": [
+    "48819"
+   ]
+  },
+  {
+   "city": "Williamston",
+   "county": "Ingham",
+   "state": "MI",
+   "zipCodes": [
+    "48895"
+   ]
+  },
+  {
+   "city": "Stockbridge",
+   "county": "Ingham",
+   "state": "MI",
+   "zipCodes": [
+    "49285"
+   ]
+  },
+  {
+   "city": "Onondaga",
+   "county": "Ingham",
+   "state": "MI",
+   "zipCodes": [
+    "49264"
+   ]
+  },
+  {
+   "city": "Dimondale",
+   "county": "Ingham",
+   "state": "MI",
+   "zipCodes": [
+    "48821"
+   ]
+  },
+  {
+   "city": "Hastings",
+   "county": "Barry",
+   "state": "MI",
+   "zipCodes": [
+    "49058"
+   ]
+  },
+  {
+   "city": "Middleville",
+   "county": "Barry",
+   "state": "MI",
+   "zipCodes": [
+    "49333"
+   ]
+  },
+  {
+   "city": "Nashville",
+   "county": "Barry",
+   "state": "MI",
+   "zipCodes": [
+    "49073"
+   ]
+  },
+  {
+   "city": "Delton",
+   "county": "Barry",
+   "state": "MI",
+   "zipCodes": [
+    "49046"
+   ]
+  },
+  {
+   "city": "Ironwood",
+   "county": "Gogebic",
+   "state": "MI",
+   "zipCodes": [
+    "49938"
+   ]
+  },
+  {
+   "city": "Bessemer",
+   "county": "Gogebic",
+   "state": "MI",
+   "zipCodes": [
+    "49911"
+   ]
+  },
+  {
+   "city": "Wakefield",
+   "county": "Gogebic",
+   "state": "MI",
+   "zipCodes": [
+    "49968"
+   ]
+  },
+  {
+   "city": "Watersmeet",
+   "county": "Gogebic",
+   "state": "MI",
+   "zipCodes": [
+    "49969"
+   ]
+  },
+  {
+   "city": "Marenisco",
+   "county": "Gogebic",
+   "state": "MI",
+   "zipCodes": [
+    "49947"
+   ]
+  },
+  {
+   "city": "Ramsay",
+   "county": "Gogebic",
+   "state": "MI",
+   "zipCodes": [
+    "49959"
+   ]
+  }
+ ],
+ "detail": {
+  "streetNameCounts": {
+   "Maple": 424,
+   "Park": 375,
+   "Lake": 333,
+   "Pine": 330,
+   "Oak": 328,
+   "Cedar": 283,
+   "Second": 266,
+   "Lakeview": 265,
+   "First": 263,
+   "Birch": 242
+  },
+  "notes": [
+   "Holt (48842) appeared in one ZIP source only.",
+   "Marenisco ZIP 49947 extends into Ontonagon County.",
+   "Barry County results also named Hickory Corners, Freeport, Dowling, Woodland, Shelbyville and Cloverdale; they are left out because the sources did not agree on them.",
+   "Ingham County results also named Haslett, Leslie and Webberville without a ZIP code in the summaries read; they are left out."
+  ]
+ }
+}

@@ -1,0 +1,959 @@
+{
+ "title": "Street name pool for made-up test data, U.S. and Canada",
+ "builtOn": "2026-12-11",
+ "purpose": "The 100 most common street names and the 15 most common street types in the U.S. and Canada, to combine with a made-up house number and a row from postal-codes.json when test or seed data needs an address. Mexico street names are in mexico-english-only.json and mexico-spanish-characters.json.",
+ "howToUse": [
+  "Pick a name from the country's names list and a type from its types list, then add a made-up house number.",
+  "Each name was counted once per local area: U.S. counties and Canadian census subdivisions. The number next to each name is how many areas have it.",
+  "Types are written the way each source writes them: U.S. abbreviations (St, Rd) and Canadian codes in capitals (ST, RUE, CH). Convert them to the target system's form.",
+  "Canadian names include French names with their article, such as de l'Église or des Érables, which go after the type: Rue des Érables."
+ ],
+ "sources": {
+  "us": "U.S. Census Bureau, 2026 TIGER/Line Feature Names files, https://www2.census.gov/geo/tiger/TIGER2026/FEATNAMES/, downloaded 2026-12-11. TIGER/Line is a registered trademark of the U.S. Census Bureau.",
+  "ca": "Adapted from Statistics Canada, Road Network File, 2021. This does not constitute an endorsement by Statistics Canada of this product."
+ },
+ "us": {
+  "names": [
+   {
+    "name": "Main",
+    "counties": 2826
+   },
+   {
+    "name": "2nd",
+    "counties": 2779
+   },
+   {
+    "name": "3rd",
+    "counties": 2729
+   },
+   {
+    "name": "1st",
+    "counties": 2715
+   },
+   {
+    "name": "Oak",
+    "counties": 2660
+   },
+   {
+    "name": "Park",
+    "counties": 2646
+   },
+   {
+    "name": "4th",
+    "counties": 2625
+   },
+   {
+    "name": "Maple",
+    "counties": 2597
+   },
+   {
+    "name": "5th",
+    "counties": 2517
+   },
+   {
+    "name": "Pine",
+    "counties": 2513
+   },
+   {
+    "name": "Elm",
+    "counties": 2499
+   },
+   {
+    "name": "Cedar",
+    "counties": 2477
+   },
+   {
+    "name": "Walnut",
+    "counties": 2343
+   },
+   {
+    "name": "6th",
+    "counties": 2336
+   },
+   {
+    "name": "Washington",
+    "counties": 2284
+   },
+   {
+    "name": "Sunset",
+    "counties": 2250
+   },
+   {
+    "name": "Church",
+    "counties": 2206
+   },
+   {
+    "name": "7th",
+    "counties": 2193
+   },
+   {
+    "name": "Railroad",
+    "counties": 2138
+   },
+   {
+    "name": "Jackson",
+    "counties": 2104
+   },
+   {
+    "name": "Willow",
+    "counties": 2099
+   },
+   {
+    "name": "8th",
+    "counties": 2040
+   },
+   {
+    "name": "Cherry",
+    "counties": 2037
+   },
+   {
+    "name": "Lincoln",
+    "counties": 1983
+   },
+   {
+    "name": "Hickory",
+    "counties": 1972
+   },
+   {
+    "name": "Johnson",
+    "counties": 1970
+   },
+   {
+    "name": "River",
+    "counties": 1954
+   },
+   {
+    "name": "Smith",
+    "counties": 1942
+   },
+   {
+    "name": "Wilson",
+    "counties": 1925
+   },
+   {
+    "name": "Jefferson",
+    "counties": 1907
+   },
+   {
+    "name": "Lake",
+    "counties": 1906
+   },
+   {
+    "name": "Adams",
+    "counties": 1899
+   },
+   {
+    "name": "North",
+    "counties": 1895
+   },
+   {
+    "name": "9th",
+    "counties": 1893
+   },
+   {
+    "name": "Hill",
+    "counties": 1872
+   },
+   {
+    "name": "Chestnut",
+    "counties": 1871
+   },
+   {
+    "name": "Poplar",
+    "counties": 1861
+   },
+   {
+    "name": "Ridge",
+    "counties": 1859
+   },
+   {
+    "name": "Center",
+    "counties": 1858
+   },
+   {
+    "name": "Lakeview",
+    "counties": 1855
+   },
+   {
+    "name": "Spruce",
+    "counties": 1852
+   },
+   {
+    "name": "West",
+    "counties": 1840
+   },
+   {
+    "name": "Dogwood",
+    "counties": 1834
+   },
+   {
+    "name": "Taylor",
+    "counties": 1822
+   },
+   {
+    "name": "Highland",
+    "counties": 1815
+   },
+   {
+    "name": "Meadow",
+    "counties": 1814
+   },
+   {
+    "name": "Davis",
+    "counties": 1792
+   },
+   {
+    "name": "Williams",
+    "counties": 1778
+   },
+   {
+    "name": "Ash",
+    "counties": 1777
+   },
+   {
+    "name": "South",
+    "counties": 1765
+   },
+   {
+    "name": "10th",
+    "counties": 1752
+   },
+   {
+    "name": "Miller",
+    "counties": 1748
+   },
+   {
+    "name": "Spring",
+    "counties": 1737
+   },
+   {
+    "name": "Mill",
+    "counties": 1732
+   },
+   {
+    "name": "Birch",
+    "counties": 1727
+   },
+   {
+    "name": "Woodland",
+    "counties": 1724
+   },
+   {
+    "name": "Hillcrest",
+    "counties": 1723
+   },
+   {
+    "name": "Franklin",
+    "counties": 1719
+   },
+   {
+    "name": "Madison",
+    "counties": 1716
+   },
+   {
+    "name": "Sycamore",
+    "counties": 1707
+   },
+   {
+    "name": "Airport",
+    "counties": 1697
+   },
+   {
+    "name": "Clark",
+    "counties": 1682
+   },
+   {
+    "name": "Lee",
+    "counties": 1681
+   },
+   {
+    "name": "East",
+    "counties": 1666
+   },
+   {
+    "name": "Forest",
+    "counties": 1643
+   },
+   {
+    "name": "Brown",
+    "counties": 1641
+   },
+   {
+    "name": "Short",
+    "counties": 1640
+   },
+   {
+    "name": "11th",
+    "counties": 1620
+   },
+   {
+    "name": "Evergreen",
+    "counties": 1619
+   },
+   {
+    "name": "Thomas",
+    "counties": 1613
+   },
+   {
+    "name": "Jones",
+    "counties": 1608
+   },
+   {
+    "name": "Circle",
+    "counties": 1607
+   },
+   {
+    "name": "Locust",
+    "counties": 1605
+   },
+   {
+    "name": "Valley",
+    "counties": 1604
+   },
+   {
+    "name": "Martin",
+    "counties": 1600
+   },
+   {
+    "name": "Magnolia",
+    "counties": 1579
+   },
+   {
+    "name": "Grant",
+    "counties": 1572
+   },
+   {
+    "name": "James",
+    "counties": 1555
+   },
+   {
+    "name": "School",
+    "counties": 1548
+   },
+   {
+    "name": "College",
+    "counties": 1531
+   },
+   {
+    "name": "Rose",
+    "counties": 1518
+   },
+   {
+    "name": "N Main",
+    "counties": 1518
+   },
+   {
+    "name": "Liberty",
+    "counties": 1507
+   },
+   {
+    "name": "High",
+    "counties": 1505
+   },
+   {
+    "name": "Monroe",
+    "counties": 1501
+   },
+   {
+    "name": "12th",
+    "counties": 1501
+   },
+   {
+    "name": "Green",
+    "counties": 1497
+   },
+   {
+    "name": "S Main",
+    "counties": 1497
+   },
+   {
+    "name": "Orchard",
+    "counties": 1495
+   },
+   {
+    "name": "Holly",
+    "counties": 1492
+   },
+   {
+    "name": "Scott",
+    "counties": 1490
+   },
+   {
+    "name": "Allen",
+    "counties": 1490
+   },
+   {
+    "name": "King",
+    "counties": 1484
+   },
+   {
+    "name": "Eagle",
+    "counties": 1484
+   },
+   {
+    "name": "Cardinal",
+    "counties": 1477
+   },
+   {
+    "name": "Mulberry",
+    "counties": 1458
+   },
+   {
+    "name": "Hillside",
+    "counties": 1456
+   },
+   {
+    "name": "Industrial",
+    "counties": 1454
+   },
+   {
+    "name": "Hilltop",
+    "counties": 1451
+   },
+   {
+    "name": "Anderson",
+    "counties": 1446
+   }
+  ],
+  "types": [
+   {
+    "type": "Rd",
+    "namedStreets": 1056238
+   },
+   {
+    "type": "Dr",
+    "namedStreets": 939379
+   },
+   {
+    "type": "St",
+    "namedStreets": 701597
+   },
+   {
+    "type": "Ln",
+    "namedStreets": 673455
+   },
+   {
+    "type": "Ct",
+    "namedStreets": 501890
+   },
+   {
+    "type": "Ave",
+    "namedStreets": 387756
+   },
+   {
+    "type": "Way",
+    "namedStreets": 173958
+   },
+   {
+    "type": "Cir",
+    "namedStreets": 161572
+   },
+   {
+    "type": "Pl",
+    "namedStreets": 148048
+   },
+   {
+    "type": "Trl",
+    "namedStreets": 75349
+   },
+   {
+    "type": "Blvd",
+    "namedStreets": 44153
+   },
+   {
+    "type": "Ter",
+    "namedStreets": 33682
+   },
+   {
+    "type": "Cv",
+    "namedStreets": 23728
+   },
+   {
+    "type": "Loop",
+    "namedStreets": 20771
+   },
+   {
+    "type": "Pkwy",
+    "namedStreets": 13231
+   }
+  ]
+ },
+ "ca": {
+  "names": [
+   {
+    "name": "Main",
+    "subdivisions": 1133
+   },
+   {
+    "name": "Railway",
+    "subdivisions": 749
+   },
+   {
+    "name": "Park",
+    "subdivisions": 621
+   },
+   {
+    "name": "Maple",
+    "subdivisions": 618
+   },
+   {
+    "name": "Church",
+    "subdivisions": 564
+   },
+   {
+    "name": "Principale",
+    "subdivisions": 505
+   },
+   {
+    "name": "Birch",
+    "subdivisions": 496
+   },
+   {
+    "name": "Pine",
+    "subdivisions": 496
+   },
+   {
+    "name": "Spruce",
+    "subdivisions": 488
+   },
+   {
+    "name": "First",
+    "subdivisions": 483
+   },
+   {
+    "name": "Second",
+    "subdivisions": 467
+   },
+   {
+    "name": "King",
+    "subdivisions": 454
+   },
+   {
+    "name": "Cedar",
+    "subdivisions": 445
+   },
+   {
+    "name": "Victoria",
+    "subdivisions": 423
+   },
+   {
+    "name": "Willow",
+    "subdivisions": 419
+   },
+   {
+    "name": "River",
+    "subdivisions": 411
+   },
+   {
+    "name": "Poplar",
+    "subdivisions": 406
+   },
+   {
+    "name": "Sunset",
+    "subdivisions": 402
+   },
+   {
+    "name": "de l'Église",
+    "subdivisions": 397
+   },
+   {
+    "name": "Mill",
+    "subdivisions": 383
+   },
+   {
+    "name": "des Érables",
+    "subdivisions": 382
+   },
+   {
+    "name": "Elm",
+    "subdivisions": 369
+   },
+   {
+    "name": "Queen",
+    "subdivisions": 361
+   },
+   {
+    "name": "Centre",
+    "subdivisions": 353
+   },
+   {
+    "name": "Third",
+    "subdivisions": 346
+   },
+   {
+    "name": "des Pins",
+    "subdivisions": 340
+   },
+   {
+    "name": "Oak",
+    "subdivisions": 340
+   },
+   {
+    "name": "Lakeview",
+    "subdivisions": 337
+   },
+   {
+    "name": "George",
+    "subdivisions": 324
+   },
+   {
+    "name": "Smith",
+    "subdivisions": 320
+   },
+   {
+    "name": "James",
+    "subdivisions": 319
+   },
+   {
+    "name": "du Parc",
+    "subdivisions": 309
+   },
+   {
+    "name": "Albert",
+    "subdivisions": 302
+   },
+   {
+    "name": "Martin",
+    "subdivisions": 299
+   },
+   {
+    "name": "des Bouleaux",
+    "subdivisions": 285
+   },
+   {
+    "name": "des Cèdres",
+    "subdivisions": 284
+   },
+   {
+    "name": "William",
+    "subdivisions": 282
+   },
+   {
+    "name": "Fourth",
+    "subdivisions": 277
+   },
+   {
+    "name": "Wilson",
+    "subdivisions": 275
+   },
+   {
+    "name": "Campbell",
+    "subdivisions": 273
+   },
+   {
+    "name": "Aspen",
+    "subdivisions": 271
+   },
+   {
+    "name": "Bellevue",
+    "subdivisions": 269
+   },
+   {
+    "name": "Beach",
+    "subdivisions": 269
+   },
+   {
+    "name": "North",
+    "subdivisions": 268
+   },
+   {
+    "name": "Saint-Joseph",
+    "subdivisions": 262
+   },
+   {
+    "name": "Elizabeth",
+    "subdivisions": 261
+   },
+   {
+    "name": "John",
+    "subdivisions": 257
+   },
+   {
+    "name": "Riverside",
+    "subdivisions": 250
+   },
+   {
+    "name": "Scott",
+    "subdivisions": 246
+   },
+   {
+    "name": "Lake",
+    "subdivisions": 246
+   },
+   {
+    "name": "Charles",
+    "subdivisions": 241
+   },
+   {
+    "name": "Bayview",
+    "subdivisions": 239
+   },
+   {
+    "name": "Nelson",
+    "subdivisions": 237
+   },
+   {
+    "name": "Roy",
+    "subdivisions": 236
+   },
+   {
+    "name": "Water",
+    "subdivisions": 236
+   },
+   {
+    "name": "Taylor",
+    "subdivisions": 236
+   },
+   {
+    "name": "Ross",
+    "subdivisions": 235
+   },
+   {
+    "name": "Forest",
+    "subdivisions": 229
+   },
+   {
+    "name": "Thompson",
+    "subdivisions": 228
+   },
+   {
+    "name": "Hillside",
+    "subdivisions": 226
+   },
+   {
+    "name": "du Moulin",
+    "subdivisions": 226
+   },
+   {
+    "name": "Fraser",
+    "subdivisions": 224
+   },
+   {
+    "name": "Centennial",
+    "subdivisions": 222
+   },
+   {
+    "name": "Hillcrest",
+    "subdivisions": 220
+   },
+   {
+    "name": "de la Montagne",
+    "subdivisions": 220
+   },
+   {
+    "name": "Thomas",
+    "subdivisions": 219
+   },
+   {
+    "name": "Station",
+    "subdivisions": 218
+   },
+   {
+    "name": "Evergreen",
+    "subdivisions": 218
+   },
+   {
+    "name": "Wellington",
+    "subdivisions": 216
+   },
+   {
+    "name": "Hill",
+    "subdivisions": 215
+   },
+   {
+    "name": "Robert",
+    "subdivisions": 213
+   },
+   {
+    "name": "Cameron",
+    "subdivisions": 212
+   },
+   {
+    "name": "Airport",
+    "subdivisions": 212
+   },
+   {
+    "name": "Riverview",
+    "subdivisions": 209
+   },
+   {
+    "name": "Ash",
+    "subdivisions": 209
+   },
+   {
+    "name": "West",
+    "subdivisions": 209
+   },
+   {
+    "name": "de la Rivière",
+    "subdivisions": 207
+   },
+   {
+    "name": "Douglas",
+    "subdivisions": 207
+   },
+   {
+    "name": "Richard",
+    "subdivisions": 207
+   },
+   {
+    "name": "Fifth",
+    "subdivisions": 206
+   },
+   {
+    "name": "Murray",
+    "subdivisions": 203
+   },
+   {
+    "name": "School",
+    "subdivisions": 202
+   },
+   {
+    "name": "Anderson",
+    "subdivisions": 201
+   },
+   {
+    "name": "Lakeshore",
+    "subdivisions": 200
+   },
+   {
+    "name": "Johnson",
+    "subdivisions": 192
+   },
+   {
+    "name": "Miller",
+    "subdivisions": 192
+   },
+   {
+    "name": "Highland",
+    "subdivisions": 191
+   },
+   {
+    "name": "Brown",
+    "subdivisions": 190
+   },
+   {
+    "name": "Saint-Pierre",
+    "subdivisions": 190
+   },
+   {
+    "name": "du Lac",
+    "subdivisions": 189
+   },
+   {
+    "name": "Robinson",
+    "subdivisions": 189
+   },
+   {
+    "name": "Alexander",
+    "subdivisions": 187
+   },
+   {
+    "name": "Hamilton",
+    "subdivisions": 184
+   },
+   {
+    "name": "Eagle",
+    "subdivisions": 182
+   },
+   {
+    "name": "Mary",
+    "subdivisions": 181
+   },
+   {
+    "name": "Arthur",
+    "subdivisions": 180
+   },
+   {
+    "name": "Meadow",
+    "subdivisions": 180
+   },
+   {
+    "name": "du Ruisseau",
+    "subdivisions": 179
+   },
+   {
+    "name": "Stewart",
+    "subdivisions": 179
+   },
+   {
+    "name": "Gordon",
+    "subdivisions": 178
+   }
+  ],
+  "types": [
+   {
+    "type": "RD",
+    "namedStreets": 78801
+   },
+   {
+    "type": "RUE",
+    "namedStreets": 68897
+   },
+   {
+    "type": "ST",
+    "namedStreets": 50834
+   },
+   {
+    "type": "DR",
+    "namedStreets": 34986
+   },
+   {
+    "type": "AVE",
+    "namedStreets": 28667
+   },
+   {
+    "type": "LANE",
+    "namedStreets": 22011
+   },
+   {
+    "type": "CH",
+    "namedStreets": 21304
+   },
+   {
+    "type": "CRES",
+    "namedStreets": 19865
+   },
+   {
+    "type": "CRT",
+    "namedStreets": 16755
+   },
+   {
+    "type": "PL",
+    "namedStreets": 16226
+   },
+   {
+    "type": "AV",
+    "namedStreets": 6578
+   },
+   {
+    "type": "WAY",
+    "namedStreets": 6023
+   },
+   {
+    "type": "BLVD",
+    "namedStreets": 3288
+   },
+   {
+    "type": "ROUTE",
+    "namedStreets": 2658
+   },
+   {
+    "type": "BAY",
+    "namedStreets": 2439
+   }
+  ]
+ },
+ "detail": {
+  "areasCounted": {
+   "us": "3227 of 3235 county files; the Census server rejected 8",
+   "ca": "4715 census subdivisions with at least one kept name"
+  },
+  "rules": {
+   "all": "A name counts once per local area. The street type is counted separately, so Main St and Main Ave both count as Main. Blank names are dropped.",
+   "us": "Only Census road codes S1400 (local street) and S1200 (secondary road), main names only. Names with a type in front (Co Rd 40, Hwy 12) and names that are only a number are dropped.",
+   "ca": "Every road class. One-letter names and names with a digit are dropped."
+  },
+  "streetTypeNumbers": "The number next to a street type is how many different street names use that type, counted in each area and added together. Main Rd in two counties counts twice. Two roads named Main Rd in one county count once. Streets with no type aren't counted."
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "mmichalskiqa-skills",
+  "version": "1.0.0",
+  "description": "Skills for software quality work.",
+  "owner": {
+    "name": "Miranda Michalski"
+  },
+  "plugins": [
+    {
+      "name": "test-data-pools",
+      "source": "./test-data-pools"
+    }
+  ]
+}
