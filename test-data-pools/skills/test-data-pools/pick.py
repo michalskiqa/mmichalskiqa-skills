@@ -18,6 +18,9 @@ Mexico data comes in two versions. By default the picker reads the version with
 Spanish letters (Ciudad de México). Add --english-only for plain letters
 (Distrito Federal).
 
+Postal code lines end with the country: United States, Canada, or México
+(Mexico with --english-only).
+
 Each run picks different entries. Give the same --seed to get the same entries again.
 A single run never picks the same entry twice.
 """
@@ -105,9 +108,11 @@ def main():
         if not a.country:
             sys.exit("postal needs --country us, ca or mx.")
         rows = mexico()["postalCodes"] if a.country == "mx" else load("postal-codes.json")[a.country]
+        country = {"us": "United States", "ca": "Canada",
+                   "mx": "Mexico" if a.english_only else "México"}[a.country]
         for r in sample(rows, a.count, rng, a.country + " postal code"):
             state = r["state"] if a.country == "mx" else (r["stateCode"] or r["state"])
-            parts = [r["postalCode"], r["placeName"], state]
+            parts = [r["postalCode"], r["placeName"], state, country]
             if r.get("military"):
                 parts.append("(military)")
             print("\t".join(x for x in parts if x))

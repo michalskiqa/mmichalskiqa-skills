@@ -12,8 +12,8 @@ When you ask an AI tool for test data, it tends to make up the same values every
 | Spanish people names | 200 first names and 150 last names, every one with a Spanish letter (á, é, í, ó, ú, ü or ñ) | Ramón Lomelí, José Alejandro Munguía, Germán Dueñas |
 | Business names | 1,000 Michigan and 1,000 national nonprofit-style names, scrambled so none is a real organization | THE UNYVERSAL CHRIST TEMPLE, JOST CETS INC |
 | U.S. and Canada streets | The 100 most common street names and 15 most common street types for each country | Franklin, Anderson; Rd, St, Ave |
-| U.S. and Canada postal codes | 1,000 real postal codes for each country, each with its town and state or province | 55016 Cottage Grove MN; L3J 0N6 Beamsville ON |
-| Mexico streets and postal codes | 100 street names, 16 street types and 1,000 postal codes, in a Spanish-letters version and a plain-letters version | Hermenegildo Galeana; 88598 Ferrocarril Oriente, Tamaulipas |
+| U.S. and Canada postal codes | 1,000 real postal codes for each country, each with its town and state or province | 55016 Cottage Grove MN United States; L3J 0N6 Beamsville ON Canada |
+| Mexico streets and postal codes | 100 street names, 16 street types and 1,000 postal codes, in a Spanish-letters version and a plain-letters version | Hermenegildo Galeana; 88598 Ferrocarril Oriente, Tamaulipas, México |
 | Michigan addresses | 10 common Michigan street names, USPS street suffixes and 20 Michigan cities with their ZIP codes | Lansing 48906 |
 
 Names are picked at random and paired at random, so no pair is a real person.
@@ -45,6 +45,8 @@ Mention the skill by name and say what you need in plain words. For example:
 
 Claude takes the values from the lists instead of making them up.
 
+Say where you want the data: in the chat, or saved as a file (and what kind, such as CSV). If you don't say, Claude asks.
+
 ## Your options
 
 - **U.S. names:** the default. Common U.S. first and last names in plain letters.
@@ -52,7 +54,7 @@ Claude takes the values from the lists instead of making them up.
 - **A mix:** ask for a mix of U.S. and Spanish names, and Claude draws from both lists.
 - **Plain letters only:** ask for names and addresses with plain U.S. English letters, for systems that can't take accents. The Mexico data has a plain-letters version for this.
 - **Two-part first names:** many Spanish first names have two parts, like María José. They test whether a system accepts a space in a first name.
-- **Addresses:** ask for U.S., Canada, Mexico or Michigan addresses. Each address uses a real postal code with its matching town and state or province.
+- **Addresses:** ask for U.S., Canada, Mexico or Michigan addresses. Each address uses a real postal code with its matching town and state or province, and includes the country.
 
 ## Without Claude
 
@@ -65,8 +67,8 @@ The skill comes with a small script, `pick.py`, that prints random entries. It n
 | `python3 pick.py people --count 4 --mix` | Both lists together | María Isabel Sanchez |
 | `python3 pick.py business --list michigan --count 3` | Business names, Michigan or national | JOST CETS INC |
 | `python3 pick.py street --country us --count 3` | Street names for `us`, `ca` or `mx` | Franklin |
-| `python3 pick.py postal --country ca --count 3` | Postal code, town and province or state | L3J 0N6 Beamsville ON |
-| `python3 pick.py postal --country mx --count 3 --english-only` | Mexico rows in plain letters | 55604 Unidad Familiar C.T.C. de Jaltenco Mexico |
+| `python3 pick.py postal --country ca --count 3` | Postal code, town and province or state, plus the country | L3J 0N6 Beamsville ON Canada |
+| `python3 pick.py postal --country mx --count 3 --english-only` | Mexico rows in plain letters | 40815 La Barranca de Marmolejo Guerrero Mexico |
 
 Add `--seed` and a number, such as `--seed 42`, to get the same entries again on a later run.
 

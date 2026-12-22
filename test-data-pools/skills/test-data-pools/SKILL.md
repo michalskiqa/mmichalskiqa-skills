@@ -24,9 +24,11 @@ Each file also has `purpose`, `howToUse` and `sources` fields. Read `howToUse` b
 
 ## Rules
 
+- When the request doesn't say where the data goes, ask before making it: in the chat, or saved as a file. For a file, also ask what kind (such as CSV, JSON or SQL) and which folder. When the request already says, such as "as a CSV file," don't ask.
 - Pick values at random. Don't take the first entries of a list.
 - Pair a random first name with a random last name. Don't reuse the same pairs across data sets for different clients.
 - Build an address from a made-up house number, a street name, a street type and one postal code row. Keep the postal code, place name and state or province from the same row, so they go together.
+- Every address includes a Country field with the full country name: United States, Canada, or México in the Spanish-characters version and Mexico in the English-only version. The rows in the lists don't carry a country; it comes from which country's list the row is in.
 - People names: use `test-data-names.json` for common U.S. names in plain letters. Use `test-data-names-spanish-characters.json` alone when the data should have Spanish letters, such as to test that a system accepts, stores and prints accents and ñ. For a mix, draw from both files.
 - Many Spanish first names have two parts, such as María José and José Luis. Keep both parts together in the first name field.
 - Mexico data comes in two versions. Use `mexico-spanish-characters.json` to test Spanish letters. Use `mexico-english-only.json` when the system only takes plain U.S. English letters, or when accents aren't what you're testing.
