@@ -45,7 +45,7 @@ Mention the skill by name and say what you need in plain words. For example:
 
 Claude takes the values from the lists instead of making them up.
 
-Say where you want the data: in the chat, or saved as a file (and what kind, such as CSV). If you don't say, Claude asks.
+Claude shows the data in the chat unless you ask for a file, such as a CSV.
 
 ## Your options
 

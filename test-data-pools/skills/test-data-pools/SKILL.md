@@ -24,7 +24,7 @@ Each file also has `purpose`, `howToUse` and `sources` fields. Read `howToUse` b
 
 ## Rules
 
-- When the request doesn't say where the data goes, ask before making it: in the chat, or saved as a file. For a file, also ask what kind (such as CSV, JSON or SQL) and which folder. When the request already says, such as "as a CSV file," don't ask.
+- Show the data in the chat unless the request asks for a file. When it asks for a file but doesn't say what kind (such as CSV, JSON or SQL) or which folder, ask about those before making it.
 - Pick values at random. Don't take the first entries of a list.
 - Pair a random first name with a random last name. Don't reuse the same pairs across data sets for different clients.
 - Build an address from a made-up house number, a street name, a street type and one postal code row. Keep the postal code, place name and state or province from the same row, so they go together.
