@@ -20,7 +20,9 @@ Names are picked at random and paired at random, so no pair is a real person.
 
 ## Install it
 
-You need [Claude Code](https://claude.com/claude-code). In Claude Code, type these two commands, one at a time:
+You need [Claude Code](https://claude.com/claude-code). On Windows, install [Git for Windows](https://git-scm.com/downloads/win) first, or the first command below fails with "git not found." You don't need Python to use the skill in Claude; it's only for running the picker yourself (see "Without Claude").
+
+In Claude Code, type these two commands, one at a time:
 
 ```
 /plugin marketplace add michalskiqa/mmichalskiqa-skills

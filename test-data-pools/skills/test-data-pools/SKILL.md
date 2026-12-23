@@ -54,3 +54,5 @@ python3 pick.py postal --country mx --count 5 --english-only
 For people, the picker reads the U.S. names unless you add `--spanish` (Spanish names only) or `--mix` (both). For Mexico, it reads the Spanish-characters file unless you add `--english-only`.
 
 The same `--seed` gives the same entries again. A single run never repeats an entry.
+
+If `python3` isn't available, such as on a Windows machine without Python, pick at random from the same files in the `data` folder another way, such as with PowerShell. Follow the same rules, and never make up a value that isn't in the files.
