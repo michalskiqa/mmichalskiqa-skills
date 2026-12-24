@@ -6,7 +6,7 @@ argument-hint: <story numbers...> [question about impact]
 
 # Story QA notes
 
-Written by Valerie Nelson and Miranda Michalski, pairing.
+Written by Valerie Nielson and Miranda Michalski, pairing.
 
 Turn one or more stories into short notes a tester can work from right away: what a person can now do, what they can no longer do, and what behaves differently, compared with how the app worked before the story.
 
