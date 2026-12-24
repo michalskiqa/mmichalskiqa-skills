@@ -1,0 +1,2390 @@
+{
+  "title": "Quebec address pool for test data, French characters",
+  "builtOn": "2026-12-24",
+  "purpose": "Quebec postal codes with the town and province spelled as Quebec writes them, and common Quebec street names that each have a French letter, for testing that a system accepts, stores, searches and prints French letters in addresses. For Canadian addresses in plain letters, use postal-codes.json and street-names.json.",
+  "howToUse": [
+    "Pick a postal row from postalCodes and a street from streetNames at random, and add a made-up house number.",
+    "Write the street line the way Quebec does: the number, a comma, then the street, with the street type in lower case before the name. For example: 1234, rue des Érables.",
+    "The province is Québec (code QC), and the country is Canada.",
+    "The town, province and postal code in a row go together. The street does not belong to that town; it is common across Quebec.",
+    "Two town names use an en dash (–), not a hyphen: Métabetchouan–Lac-à-la-Croix and Saint-Lin–Laurentides. That is the official spelling, and it tests whether a system keeps the dash.",
+    "Not every town name has a French letter (Gatineau, Laval). Every street name does."
+  ],
+  "sources": {
+    "postalCodes": "GeoNames postal code file CA_full.csv.zip, https://download.geonames.org/export/zip/, downloaded 2026-12-11. Licensed under Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/). Credit: GeoNames, www.geonames.org. These are the Quebec rows of postal-codes.json.",
+    "placeNames": "Commission de toponymie du Québec, 'Toponymes officiels', Données Québec, https://www.donneesquebec.ca/recherche/dataset/toponymes-officiels, downloaded 2026-12-24. Source: Commission de toponymie du Québec. Licensed under CC BY 4.0 (https://www.donneesquebec.ca/licence/). Used to spell each GeoNames town name the official way, such as Montreal as Montréal.",
+    "streetNames": "Commission de toponymie du Québec, 'Odonymes officiels', Données Québec, https://www.donneesquebec.ca/recherche/dataset/odonymes-officiels, downloaded 2026-12-24. Source: Commission de toponymie du Québec. Licensed under CC BY 4.0 (https://www.donneesquebec.ca/licence/). Kept: the 200 street names with a French letter that the most Quebec municipalities use. Highways and service roads were left out."
+  },
+  "counts": {
+    "postalCodes": 260,
+    "postalCodesWithFrenchLetterInTown": 110,
+    "streetNames": 200
+  },
+  "postalCodes": [
+    {
+      "postalCode": "G0T 1P0",
+      "placeName": "Portneuf-sur-Mer",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G0W 1T0",
+      "placeName": "Hébertville-Station",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G1B 0E6",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G1C 1S4",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G1C 3A5",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G1C 3N7",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G1C 3W8",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G1C 7N6",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G1E 1E6",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G1E 5R7",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G1G 2C1",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G1G 2X2",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G1G 6K6",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G1H 2K7",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G1J 4V5",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G1K 0E2",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G1K 2E2",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G1K 5R4",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G1N 3V2",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G1S 2E5",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G1V 1V5",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G1V 2Y6",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G1W 1L6",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G1W 2C5",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G1X 2L8",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G1Y 3C2",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G2B 0J4",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G2B 4E6",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G2B 4Y2",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G2C 0L5",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G2L 1A3",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G2L 3L3",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G2N 1M9",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G3G 2C3",
+      "placeName": "Québec",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G3L 1C1",
+      "placeName": "Saint-Raymond",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G3S 1M8",
+      "placeName": "Shannon",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G3Z 1E5",
+      "placeName": "Baie-Saint-Paul",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G4R 1E8",
+      "placeName": "Sept-Îles",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G4V 2W1",
+      "placeName": "Sainte-Anne-des-Monts",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G4W 0L2",
+      "placeName": "Matane",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G4W 1Y7",
+      "placeName": "Matane",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G5B 1S9",
+      "placeName": "Port-Cartier",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G5H 1E2",
+      "placeName": "Mont-Joli",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G5M 1N1",
+      "placeName": "Rimouski",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G5R 6A6",
+      "placeName": "Rivière-du-Loup",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G5X 1T9",
+      "placeName": "Beauceville",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G6G 1G7",
+      "placeName": "Thetford Mines",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G6G 3V1",
+      "placeName": "Thetford Mines",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G6G 7Y6",
+      "placeName": "Thetford Mines",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G6H 1X3",
+      "placeName": "Thetford Mines",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G6H 3J7",
+      "placeName": "Thetford Mines",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G6T 0H4",
+      "placeName": "Victoriaville",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G6T 1M6",
+      "placeName": "Victoriaville",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G6V 5E3",
+      "placeName": "Lévis",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G6V 5E7",
+      "placeName": "Lévis",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G6V 5Z8",
+      "placeName": "Lévis",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G6V 6H1",
+      "placeName": "Lévis",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G6V 8C8",
+      "placeName": "Lévis",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G6X 1E6",
+      "placeName": "Lévis",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G6Y 9E2",
+      "placeName": "Lévis",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G6Z 1T7",
+      "placeName": "Lévis",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G7A 1H2",
+      "placeName": "Lévis",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G7A 2W3",
+      "placeName": "Lévis",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G7A 3A5",
+      "placeName": "Lévis",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G7A 4Z9",
+      "placeName": "Lévis",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G7H 1K4",
+      "placeName": "Chicoutimi",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G7H 6S7",
+      "placeName": "Chicoutimi",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G7H 7X8",
+      "placeName": "Chicoutimi",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G7J 0H7",
+      "placeName": "Chicoutimi",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G7J 3L2",
+      "placeName": "Chicoutimi",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G7S 5W7",
+      "placeName": "Jonquière",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G7X 2R8",
+      "placeName": "Jonquière",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G8B 3B8",
+      "placeName": "Alma",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G8B 6J4",
+      "placeName": "Alma",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G8G 1B6",
+      "placeName": "Métabetchouan–Lac-à-la-Croix",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G8G 1T6",
+      "placeName": "Métabetchouan–Lac-à-la-Croix",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G8K 1Z2",
+      "placeName": "Saint-Félicien",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G8L 1Y3",
+      "placeName": "Dolbeau-Mistassini",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G8T 4A2",
+      "placeName": "Trois-Rivières",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G8Y 0J5",
+      "placeName": "Trois-Rivières",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G8Y 2L9",
+      "placeName": "Trois-Rivières",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G8Y 2S6",
+      "placeName": "Trois-Rivières",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G8Y 3S6",
+      "placeName": "Trois-Rivières",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G8Y 5R9",
+      "placeName": "Trois-Rivières",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G9A 1E2",
+      "placeName": "Trois-Rivières",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G9A 1L7",
+      "placeName": "Trois-Rivières",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G9B 7A5",
+      "placeName": "Trois-Rivières",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G9H 3M7",
+      "placeName": "Bécancour",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G9H 4V8",
+      "placeName": "Bécancour",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G9N 1V7",
+      "placeName": "Shawinigan",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G9N 2E2",
+      "placeName": "Shawinigan",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G9N 5Z1",
+      "placeName": "Shawinigan",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G9P 2L3",
+      "placeName": "Shawinigan-Sud",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G9T 1C6",
+      "placeName": "Grand-Mère",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G9T 3V6",
+      "placeName": "Grand-Mère",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "G9X 3P2",
+      "placeName": "La Tuque",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H1B 4P5",
+      "placeName": "Pointe-aux-Trembles",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H1B 4R3",
+      "placeName": "Pointe-aux-Trembles",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H1L 5W2",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H1L 6M4",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H1M 2G8",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H1N 2G1",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H1T 3A3",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H1T 3K3",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H1W 3V8",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H1X 2N4",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H1Y 2M2",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H2A 1H7",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H2B 1E2",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H2B 1X1",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H2E 2H6",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H2G 1B6",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H2H 1B9",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H2K 2E7",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H2K 4E9",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H2L 1P9",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H2L 2M7",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H2V 3T2",
+      "placeName": "Outremont",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H2W 1W5",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H2W 1X1",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H2Y 1L3",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H2Y 2G4",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H2Z 1K8",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H3B 5A7",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H3C 1L4",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H3G 2M8",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H3J 2Y8",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H3L 3G5",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H3M 1S8",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H3P 3B3",
+      "placeName": "Mont-Royal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H3R 1X5",
+      "placeName": "Mont-Royal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H3S 1C5",
+      "placeName": "Mont-Royal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H3S 2M4",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H3W 1L6",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H3X 2Z8",
+      "placeName": "Hampstead",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H4E 1B5",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H4M 1Y1",
+      "placeName": "Saint-Laurent",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H4P 1Y5",
+      "placeName": "Mont-Royal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H4V 2A1",
+      "placeName": "Montréal",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H4X 1W4",
+      "placeName": "Montréal-Ouest",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H7E 1S4",
+      "placeName": "Laval",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H7G 2L5",
+      "placeName": "Laval",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H7L 1V7",
+      "placeName": "Laval",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H7L 4T6",
+      "placeName": "Laval",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H7L 5J6",
+      "placeName": "Laval",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H7M 2X4",
+      "placeName": "Laval",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H7M 5K9",
+      "placeName": "Laval",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H7P 4X4",
+      "placeName": "Laval",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H7X 3V7",
+      "placeName": "Laval",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H8N 1R7",
+      "placeName": "LaSalle",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H8N 1W5",
+      "placeName": "LaSalle",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H8T 3R7",
+      "placeName": "Lachine",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H8Y 3L9",
+      "placeName": "Pierrefonds",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H8Z 2W3",
+      "placeName": "Pierrefonds",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H9H 1J4",
+      "placeName": "Pierrefonds",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H9P 1B3",
+      "placeName": "Dorval",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H9P 1C1",
+      "placeName": "Dorval",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "H9S 4A3",
+      "placeName": "Pointe-Claire",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J0X 1S0",
+      "placeName": "Duclos",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J1G 1X6",
+      "placeName": "Sherbrooke",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J1H 2Y9",
+      "placeName": "Sherbrooke",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J1J 1T1",
+      "placeName": "Sherbrooke",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J1N 1R6",
+      "placeName": "Sherbrooke",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J1R 0L4",
+      "placeName": "Sherbrooke",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J1S 3A3",
+      "placeName": "Windsor",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J1X 3A9",
+      "placeName": "Magog",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J1X 3C4",
+      "placeName": "Magog",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J1X 3E9",
+      "placeName": "Magog",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J2B 0X2",
+      "placeName": "Drummondville",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J2C 1S7",
+      "placeName": "Drummondville",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J2C 6S1",
+      "placeName": "Drummondville",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J2G 4K5",
+      "placeName": "Granby",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J2G 4P8",
+      "placeName": "Granby",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J2G 5E3",
+      "placeName": "Granby",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J2G 9N5",
+      "placeName": "Granby",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J2L 0A1",
+      "placeName": "Bromont",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J2L 3A1",
+      "placeName": "Bromont",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J2N 0G5",
+      "placeName": "Farnham",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J3B 4N7",
+      "placeName": "Saint-Jean-sur-Richelieu",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J3B 5S5",
+      "placeName": "Saint-Jean-sur-Richelieu",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J3B 7E6",
+      "placeName": "Saint-Jean-sur-Richelieu",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J3H 0B6",
+      "placeName": "Mont-Saint-Hilaire",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J3H 3V2",
+      "placeName": "Mont-Saint-Hilaire",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J3H 4B2",
+      "placeName": "Otterburn Park",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J3H 4L5",
+      "placeName": "Otterburn Park",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J3L 1M6",
+      "placeName": "Chambly",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J3L 6M7",
+      "placeName": "Richelieu",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J3L 7Y3",
+      "placeName": "Carignan",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J3P 0H1",
+      "placeName": "Sorel-Tracy",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J3R 2B8",
+      "placeName": "Sorel-Tracy",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J3R 4R4",
+      "placeName": "Sorel-Tracy",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J3R 5M8",
+      "placeName": "Sorel-Tracy",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J3V 4R8",
+      "placeName": "Saint-Bruno",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J3V 4W6",
+      "placeName": "Saint-Bruno",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J3X 7Y6",
+      "placeName": "Varennes",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J3Y 7L5",
+      "placeName": "Saint-Hubert",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J4B 8N9",
+      "placeName": "Boucherville",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J4J 4E2",
+      "placeName": "Longueuil",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J4K 4B7",
+      "placeName": "Longueuil",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J4R 1W5",
+      "placeName": "Saint-Lambert",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J4V 3K7",
+      "placeName": "Greenfield Park",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J4W 3C3",
+      "placeName": "Brossard",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J5A 0A7",
+      "placeName": "Saint-Constant",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J5C 0C3",
+      "placeName": "Sainte-Catherine",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J5K 0A1",
+      "placeName": "Saint-Colomban",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J5M 0T7",
+      "placeName": "Saint-Lin–Laurentides",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J5W 0M8",
+      "placeName": "L'Assomption",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J5X 3P9",
+      "placeName": "L'Épiphanie",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J5Y 4C5",
+      "placeName": "Repentigny",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J6A 3G5",
+      "placeName": "Repentigny",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J6A 5W1",
+      "placeName": "Repentigny",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J6E 5R6",
+      "placeName": "Joliette",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J6E 7S5",
+      "placeName": "Saint-Charles-Borromée",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J6K 3H3",
+      "placeName": "Châteauguay",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J6N 2W1",
+      "placeName": "Beauharnois",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J6R 2A4",
+      "placeName": "Mercier",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J6S 0M3",
+      "placeName": "Salaberry-de-Valleyfield",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J6T 4P5",
+      "placeName": "Salaberry-de-Valleyfield",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J6T 5A7",
+      "placeName": "Salaberry-de-Valleyfield",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J6T 5T7",
+      "placeName": "Salaberry-de-Valleyfield",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J6T 6G3",
+      "placeName": "Salaberry-de-Valleyfield",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J6W 1T2",
+      "placeName": "Terrebonne",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J6W 1T4",
+      "placeName": "Terrebonne",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J6W 2E7",
+      "placeName": "Terrebonne",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J6Z 3S4",
+      "placeName": "Bois-des-Filion",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J7C 4H4",
+      "placeName": "Blainville",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J7E 3Z2",
+      "placeName": "Sainte-Thérèse",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J7E 4G7",
+      "placeName": "Sainte-Thérèse",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J7K 1X2",
+      "placeName": "Mascouche",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J7K 1X4",
+      "placeName": "Mascouche",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J7M 2G9",
+      "placeName": "Terrebonne",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J7P 0C4",
+      "placeName": "Saint-Eustache",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J7R 3S3",
+      "placeName": "Deux-Montagnes",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J7R 5K6",
+      "placeName": "Saint-Eustache",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J7R 5T4",
+      "placeName": "Deux-Montagnes",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J7T 0L1",
+      "placeName": "Saint-Lazare",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J7V 1S4",
+      "placeName": "Vaudreuil-Dorion",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J7V 2M3",
+      "placeName": "Vaudreuil-Dorion",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J7V 4B3",
+      "placeName": "Pincourt",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J7V 6S5",
+      "placeName": "Notre-Dame-de-l'Île-Perrot",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J7V 8T2",
+      "placeName": "L'Île-Perrot",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J7Z 1S9",
+      "placeName": "Saint-Jérôme",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J8C 1K8",
+      "placeName": "Sainte-Agathe-des-Monts",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J8P 0G1",
+      "placeName": "Gatineau",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J8P 1W7",
+      "placeName": "Gatineau",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J8T 0B8",
+      "placeName": "Gatineau",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J8T 1C3",
+      "placeName": "Gatineau",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J8T 3L7",
+      "placeName": "Gatineau",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J8V 2P5",
+      "placeName": "Gatineau",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J8V 3P3",
+      "placeName": "Gatineau",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J8X 2W7",
+      "placeName": "Gatineau",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J8Y 2H8",
+      "placeName": "Gatineau",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J8Y 3Z8",
+      "placeName": "Gatineau",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J8Z 1G7",
+      "placeName": "Gatineau",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J9A 2R1",
+      "placeName": "Gatineau",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J9E 2X5",
+      "placeName": "Déléage",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J9H 1E1",
+      "placeName": "Gatineau",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J9H 1R1",
+      "placeName": "Gatineau",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J9H 3L9",
+      "placeName": "Gatineau",
+      "state": "Québec",
+      "stateCode": "QC"
+    },
+    {
+      "postalCode": "J9H 4C9",
+      "placeName": "Gatineau",
+      "state": "Québec",
+      "stateCode": "QC"
+    }
+  ],
+  "streetNames": [
+    {
+      "name": "rue des Érables",
+      "municipalities": 248
+    },
+    {
+      "name": "rue de l'Église",
+      "municipalities": 237
+    },
+    {
+      "name": "rue des Cèdres",
+      "municipalities": 189
+    },
+    {
+      "name": "rue des Mélèzes",
+      "municipalities": 100
+    },
+    {
+      "name": "rue des Épinettes",
+      "municipalities": 91
+    },
+    {
+      "name": "rue des Chênes",
+      "municipalities": 90
+    },
+    {
+      "name": "chemin de la Rivière",
+      "municipalities": 86
+    },
+    {
+      "name": "rue du Boisé",
+      "municipalities": 84
+    },
+    {
+      "name": "rue de la Rivière",
+      "municipalities": 80
+    },
+    {
+      "name": "rue Bélanger",
+      "municipalities": 79
+    },
+    {
+      "name": "rue des Mésanges",
+      "municipalities": 76
+    },
+    {
+      "name": "chemin des Érables",
+      "municipalities": 75
+    },
+    {
+      "name": "rue Côté",
+      "municipalities": 74
+    },
+    {
+      "name": "rue des Frênes",
+      "municipalities": 68
+    },
+    {
+      "name": "rue du Collège",
+      "municipalities": 67
+    },
+    {
+      "name": "rue Saint-André",
+      "municipalities": 64
+    },
+    {
+      "name": "rue des Prés",
+      "municipalities": 59
+    },
+    {
+      "name": "rue Gagné",
+      "municipalities": 57
+    },
+    {
+      "name": "rue Saint-François",
+      "municipalities": 55
+    },
+    {
+      "name": "rue Hébert",
+      "municipalities": 54
+    },
+    {
+      "name": "rue des Cyprès",
+      "municipalities": 52
+    },
+    {
+      "name": "rue André",
+      "municipalities": 51
+    },
+    {
+      "name": "rue de l'Hôtel-de-Ville",
+      "municipalities": 49
+    },
+    {
+      "name": "route de l'Église",
+      "municipalities": 48
+    },
+    {
+      "name": "chemin des Cèdres",
+      "municipalities": 47
+    },
+    {
+      "name": "rue Ménard",
+      "municipalities": 46
+    },
+    {
+      "name": "chemin du Boisé",
+      "municipalities": 45
+    },
+    {
+      "name": "chemin des Épinettes",
+      "municipalities": 43
+    },
+    {
+      "name": "rue Lévesque",
+      "municipalities": 42
+    },
+    {
+      "name": "rue Dubé",
+      "municipalities": 40
+    },
+    {
+      "name": "rue de l'École",
+      "municipalities": 40
+    },
+    {
+      "name": "rue des Hêtres",
+      "municipalities": 39
+    },
+    {
+      "name": "chemin de la Presqu'île",
+      "municipalities": 37
+    },
+    {
+      "name": "rue Giguère",
+      "municipalities": 37
+    },
+    {
+      "name": "rue Sainte-Thérèse",
+      "municipalities": 36
+    },
+    {
+      "name": "rue Bédard",
+      "municipalities": 35
+    },
+    {
+      "name": "rue Clément",
+      "municipalities": 35
+    },
+    {
+      "name": "rue Paré",
+      "municipalities": 35
+    },
+    {
+      "name": "chemin des Mésanges",
+      "municipalities": 34
+    },
+    {
+      "name": "rue Grégoire",
+      "municipalities": 34
+    },
+    {
+      "name": "rue René",
+      "municipalities": 34
+    },
+    {
+      "name": "rue de l'Étang",
+      "municipalities": 34
+    },
+    {
+      "name": "rue des Hérons",
+      "municipalities": 34
+    },
+    {
+      "name": "rue Beauséjour",
+      "municipalities": 33
+    },
+    {
+      "name": "rue Lavallée",
+      "municipalities": 33
+    },
+    {
+      "name": "rue Fréchette",
+      "municipalities": 32
+    },
+    {
+      "name": "rue Napoléon",
+      "municipalities": 32
+    },
+    {
+      "name": "rue de l'Érablière",
+      "municipalities": 32
+    },
+    {
+      "name": "rue de la Sapinière",
+      "municipalities": 31
+    },
+    {
+      "name": "rue des Fougères",
+      "municipalities": 31
+    },
+    {
+      "name": "chemin de l'Aéroport",
+      "municipalities": 30
+    },
+    {
+      "name": "chemin des Mélèzes",
+      "municipalities": 30
+    },
+    {
+      "name": "rue Noël",
+      "municipalities": 30
+    },
+    {
+      "name": "rue du Belvédère",
+      "municipalities": 30
+    },
+    {
+      "name": "rue de la Clairière",
+      "municipalities": 29
+    },
+    {
+      "name": "rue des Œillets",
+      "municipalities": 29
+    },
+    {
+      "name": "chemin de l'Érablière",
+      "municipalities": 28
+    },
+    {
+      "name": "rue Bérubé",
+      "municipalities": 28
+    },
+    {
+      "name": "rue Labonté",
+      "municipalities": 28
+    },
+    {
+      "name": "rue Sauvé",
+      "municipalities": 28
+    },
+    {
+      "name": "rue Félix-Leclerc",
+      "municipalities": 27
+    },
+    {
+      "name": "rue Saint-Édouard",
+      "municipalities": 27
+    },
+    {
+      "name": "rue Vézina",
+      "municipalities": 27
+    },
+    {
+      "name": "rue des Goélands",
+      "municipalities": 27
+    },
+    {
+      "name": "rue des Orchidées",
+      "municipalities": 27
+    },
+    {
+      "name": "rue Beaupré",
+      "municipalities": 26
+    },
+    {
+      "name": "rue des Écureuils",
+      "municipalities": 26
+    },
+    {
+      "name": "rue des Pensées",
+      "municipalities": 25
+    },
+    {
+      "name": "avenue des Érables",
+      "municipalities": 24
+    },
+    {
+      "name": "chemin de l'Église",
+      "municipalities": 24
+    },
+    {
+      "name": "rang Saint-François",
+      "municipalities": 24
+    },
+    {
+      "name": "rue Bégin",
+      "municipalities": 24
+    },
+    {
+      "name": "rue Chénier",
+      "municipalities": 24
+    },
+    {
+      "name": "rue Hélène",
+      "municipalities": 24
+    },
+    {
+      "name": "rue Josée",
+      "municipalities": 24
+    },
+    {
+      "name": "rue Léonard",
+      "municipalities": 24
+    },
+    {
+      "name": "rue Vallée",
+      "municipalities": 24
+    },
+    {
+      "name": "chemin Bélanger",
+      "municipalities": 23
+    },
+    {
+      "name": "chemin du Cimetière",
+      "municipalities": 23
+    },
+    {
+      "name": "rue Cécile",
+      "municipalities": 23
+    },
+    {
+      "name": "rue Prévost",
+      "municipalities": 23
+    },
+    {
+      "name": "rue Saint-Gérard",
+      "municipalities": 23
+    },
+    {
+      "name": "rue des Éperviers",
+      "municipalities": 23
+    },
+    {
+      "name": "chemin de l'Étang",
+      "municipalities": 22
+    },
+    {
+      "name": "chemin du Lac-à-la-Truite",
+      "municipalities": 22
+    },
+    {
+      "name": "rue Champêtre",
+      "municipalities": 22
+    },
+    {
+      "name": "rue Léger",
+      "municipalities": 22
+    },
+    {
+      "name": "rue Létourneau",
+      "municipalities": 22
+    },
+    {
+      "name": "rue Lévis",
+      "municipalities": 22
+    },
+    {
+      "name": "rue Trépanier",
+      "municipalities": 22
+    },
+    {
+      "name": "rue de la Vallée",
+      "municipalities": 22
+    },
+    {
+      "name": "rue des Genévriers",
+      "municipalities": 22
+    },
+    {
+      "name": "avenue de l'Église",
+      "municipalities": 21
+    },
+    {
+      "name": "chemin des Chênes",
+      "municipalities": 21
+    },
+    {
+      "name": "rue Benoît",
+      "municipalities": 21
+    },
+    {
+      "name": "rue Brébeuf",
+      "municipalities": 21
+    },
+    {
+      "name": "rue Bélair",
+      "municipalities": 21
+    },
+    {
+      "name": "rue Deschênes",
+      "municipalities": 21
+    },
+    {
+      "name": "rue Pépin",
+      "municipalities": 21
+    },
+    {
+      "name": "rue de la Sablière",
+      "municipalities": 21
+    },
+    {
+      "name": "rue des Étangs",
+      "municipalities": 21
+    },
+    {
+      "name": "rue Émile",
+      "municipalities": 21
+    },
+    {
+      "name": "rue Brière",
+      "municipalities": 20
+    },
+    {
+      "name": "rue Labbé",
+      "municipalities": 20
+    },
+    {
+      "name": "rue Laliberté",
+      "municipalities": 20
+    },
+    {
+      "name": "rue Légaré",
+      "municipalities": 20
+    },
+    {
+      "name": "rue Piché",
+      "municipalities": 20
+    },
+    {
+      "name": "rue Saint-Étienne",
+      "municipalities": 20
+    },
+    {
+      "name": "rue Séguin",
+      "municipalities": 20
+    },
+    {
+      "name": "rue d'Orléans",
+      "municipalities": 20
+    },
+    {
+      "name": "rue de la Forêt",
+      "municipalities": 20
+    },
+    {
+      "name": "rue des Glaïeuls",
+      "municipalities": 20
+    },
+    {
+      "name": "rue du Cimetière",
+      "municipalities": 20
+    },
+    {
+      "name": "rue Émile-Nelligan",
+      "municipalities": 20
+    },
+    {
+      "name": "chemin Côté",
+      "municipalities": 19
+    },
+    {
+      "name": "chemin des Cyprès",
+      "municipalities": 19
+    },
+    {
+      "name": "chemin du Belvédère",
+      "municipalities": 19
+    },
+    {
+      "name": "rue Gélinas",
+      "municipalities": 19
+    },
+    {
+      "name": "rue Gérard",
+      "municipalities": 19
+    },
+    {
+      "name": "rue Jolicœur",
+      "municipalities": 19
+    },
+    {
+      "name": "rue des Conifères",
+      "municipalities": 19
+    },
+    {
+      "name": "rue des Géraniums",
+      "municipalities": 19
+    },
+    {
+      "name": "rue Édouard",
+      "municipalities": 19
+    },
+    {
+      "name": "place de l'Église",
+      "municipalities": 18
+    },
+    {
+      "name": "rue Béliveau",
+      "municipalities": 18
+    },
+    {
+      "name": "rue François",
+      "municipalities": 18
+    },
+    {
+      "name": "rue Gariépy",
+      "municipalities": 18
+    },
+    {
+      "name": "rue Jetté",
+      "municipalities": 18
+    },
+    {
+      "name": "rue Léo",
+      "municipalities": 18
+    },
+    {
+      "name": "rue Pagé",
+      "municipalities": 18
+    },
+    {
+      "name": "rue Sainte-Hélène",
+      "municipalities": 18
+    },
+    {
+      "name": "rue Vallières",
+      "municipalities": 18
+    },
+    {
+      "name": "rue de la Coulée",
+      "municipalities": 18
+    },
+    {
+      "name": "rue des Ancêtres",
+      "municipalities": 18
+    },
+    {
+      "name": "rue des Bâtisseurs",
+      "municipalities": 18
+    },
+    {
+      "name": "rue des Bégonias",
+      "municipalities": 18
+    },
+    {
+      "name": "chemin de l'Île",
+      "municipalities": 17
+    },
+    {
+      "name": "chemin de la Forêt",
+      "municipalities": 17
+    },
+    {
+      "name": "chemin de la Vallée",
+      "municipalities": 17
+    },
+    {
+      "name": "rang Saint-André",
+      "municipalities": 17
+    },
+    {
+      "name": "rue Lépine",
+      "municipalities": 17
+    },
+    {
+      "name": "rue Saint-François-Xavier",
+      "municipalities": 17
+    },
+    {
+      "name": "rue Sainte-Cécile",
+      "municipalities": 17
+    },
+    {
+      "name": "rue de l'Aréna",
+      "municipalities": 17
+    },
+    {
+      "name": "rue des Châtaigniers",
+      "municipalities": 17
+    },
+    {
+      "name": "rue Éric",
+      "municipalities": 17
+    },
+    {
+      "name": "rue Crémazie",
+      "municipalities": 16
+    },
+    {
+      "name": "rue Gaétan",
+      "municipalities": 16
+    },
+    {
+      "name": "rue Louis-Hébert",
+      "municipalities": 16
+    },
+    {
+      "name": "rue Réjean",
+      "municipalities": 16
+    },
+    {
+      "name": "rue Thériault",
+      "municipalities": 16
+    },
+    {
+      "name": "rue des Vétérans",
+      "municipalities": 16
+    },
+    {
+      "name": "rue Éthier",
+      "municipalities": 16
+    },
+    {
+      "name": "rue Évangéline",
+      "municipalities": 16
+    },
+    {
+      "name": "avenue des Cèdres",
+      "municipalities": 15
+    },
+    {
+      "name": "chemin des Frênes",
+      "municipalities": 15
+    },
+    {
+      "name": "chemin des Hêtres",
+      "municipalities": 15
+    },
+    {
+      "name": "chemin des Étangs",
+      "municipalities": 15
+    },
+    {
+      "name": "rue Carrière",
+      "municipalities": 15
+    },
+    {
+      "name": "rue Guérin",
+      "municipalities": 15
+    },
+    {
+      "name": "rue Prévert",
+      "municipalities": 15
+    },
+    {
+      "name": "rue Réal",
+      "municipalities": 15
+    },
+    {
+      "name": "rue Sébastien",
+      "municipalities": 15
+    },
+    {
+      "name": "rue de la Cédrière",
+      "municipalities": 15
+    },
+    {
+      "name": "rue des Boisés",
+      "municipalities": 15
+    },
+    {
+      "name": "rue des Camélias",
+      "municipalities": 15
+    },
+    {
+      "name": "rue du Château",
+      "municipalities": 15
+    },
+    {
+      "name": "rue Émond",
+      "municipalities": 15
+    },
+    {
+      "name": "rang Saint-Édouard",
+      "municipalities": 14
+    },
+    {
+      "name": "route des Érables",
+      "municipalities": 14
+    },
+    {
+      "name": "rue Béland",
+      "municipalities": 14
+    },
+    {
+      "name": "rue Calixa-Lavallée",
+      "municipalities": 14
+    },
+    {
+      "name": "rue Larivière",
+      "municipalities": 14
+    },
+    {
+      "name": "rue Léveillé",
+      "municipalities": 14
+    },
+    {
+      "name": "rue Massé",
+      "municipalities": 14
+    },
+    {
+      "name": "rue Molière",
+      "municipalities": 14
+    },
+    {
+      "name": "rue Saint-Léon",
+      "municipalities": 14
+    },
+    {
+      "name": "rue Stéphane",
+      "municipalities": 14
+    },
+    {
+      "name": "rue Suzor-Coté",
+      "municipalities": 14
+    },
+    {
+      "name": "rue Thérèse",
+      "municipalities": 14
+    },
+    {
+      "name": "rue des Anémones",
+      "municipalities": 14
+    },
+    {
+      "name": "rue des Pétunias",
+      "municipalities": 14
+    },
+    {
+      "name": "chemin Lafrenière",
+      "municipalities": 13
+    },
+    {
+      "name": "chemin de la Carrière",
+      "municipalities": 13
+    },
+    {
+      "name": "chemin de la Sablière",
+      "municipalities": 13
+    },
+    {
+      "name": "chemin du Héron",
+      "municipalities": 13
+    },
+    {
+      "name": "route de la Rivière",
+      "municipalities": 13
+    },
+    {
+      "name": "rue Anne-Hébert",
+      "municipalities": 13
+    },
+    {
+      "name": "rue Bérard",
+      "municipalities": 13
+    },
+    {
+      "name": "rue Doré",
+      "municipalities": 13
+    },
+    {
+      "name": "rue Félix",
+      "municipalities": 13
+    },
+    {
+      "name": "rue Gisèle",
+      "municipalities": 13
+    },
+    {
+      "name": "rue La Vérendrye",
+      "municipalities": 13
+    },
+    {
+      "name": "rue Lafrenière",
+      "municipalities": 13
+    },
+    {
+      "name": "rue Longpré",
+      "municipalities": 13
+    },
+    {
+      "name": "rue Léopold",
+      "municipalities": 13
+    },
+    {
+      "name": "rue Marc-Aurèle-Fortin",
+      "municipalities": 13
+    },
+    {
+      "name": "rue Préfontaine",
+      "municipalities": 13
+    },
+    {
+      "name": "rue Saint-Eugène",
+      "municipalities": 13
+    },
+    {
+      "name": "rue Saint-Félix",
+      "municipalities": 13
+    }
+  ],
+  "detail": {
+    "streetNamesRankedBy": "how many Quebec municipalities have a street with that name and type"
+  }
+}

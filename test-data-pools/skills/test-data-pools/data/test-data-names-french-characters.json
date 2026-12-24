@@ -1,0 +1,1765 @@
+{
+  "title": "Name pool for made-up test data, French characters",
+  "builtOn": "2026-12-24",
+  "purpose": "Common Quebec French first and last names for test or seed data, every one with at least one French letter (à, â, ç, é, è, ê, ë, î, ï, ô, ù, û, ü or œ), for testing that a system accepts, stores, searches and prints those letters. Combine a random first name with a random last name; the pairs are not real people's names from any source. For names in plain U.S. English letters, use test-data-names.json; for Spanish letters, test-data-names-spanish-characters.json. For a mix, draw from more than one file.",
+  "howToUse": [
+    "Pick first names from firstNames and last names from lastNames at random.",
+    "Some first names have two parts joined by a hyphen, such as Marie-Ève and Jean-François. Keep both parts and the hyphen together as the first name; they test whether a system accepts a hyphen in a first name.",
+    "detail.womenFirstNames and detail.menFirstNames keep the first names by sex, with how many babies in Quebec got each one from 1980 to 2025.",
+    "The first-name source writes names in capitals with no accents. The accents were added using standard French spelling. Some people spell these names without them, for example Eric instead of Éric.",
+    "The last names are as the Commission de toponymie du Québec writes them in official place names."
+  ],
+  "sources": {
+    "firstNames": "Retraite Québec, 'Banque de prénoms - Filles' and 'Banque de prénoms - Garçons' (1980-2025), Données Québec, https://www.donneesquebec.ca/recherche/dataset/banque-de-prenoms-filles and https://www.donneesquebec.ca/recherche/dataset/banque-de-prenoms-garcons, downloaded 2026-12-24. Source: Retraite Québec. Licensed under CC BY 4.0 (https://www.donneesquebec.ca/licence/). Retraite Québec writes names without accents; the accents here were added. This list is not a Retraite Québec product.",
+    "lastNames": "Commission de toponymie du Québec, 'Toponymes officiels', Données Québec, https://www.donneesquebec.ca/recherche/dataset/toponymes-officiels, downloaded 2026-12-24. Source: Commission de toponymie du Québec. Licensed under CC BY 4.0 (https://www.donneesquebec.ca/licence/). Kept: the last name in official place names that honor a person by first and last name, such as Parc Henri-Fréchette, when the last name has a French letter. First names and words that are not family names were removed. This list is not a Commission de toponymie product."
+  },
+  "counts": {
+    "firstNames": 189,
+    "womenFirstNames": 100,
+    "menFirstNames": 89,
+    "twoPartFirstNames": 29,
+    "lastNames": 156
+  },
+  "firstNames": [
+    "Stéphanie",
+    "Félix",
+    "Sébastien",
+    "Émilie",
+    "Raphaël",
+    "Valérie",
+    "Mélissa",
+    "Marie-Ève",
+    "Mélanie",
+    "Léa",
+    "Geneviève",
+    "Éric",
+    "Jérémy",
+    "Émile",
+    "Amélie",
+    "Chloé",
+    "Véronique",
+    "Étienne",
+    "Marc-André",
+    "François",
+    "Frédéric",
+    "Noémie",
+    "Jean-François",
+    "Édouard",
+    "Léo",
+    "Zoé",
+    "Béatrice",
+    "Benoît",
+    "Loïc",
+    "Théo",
+    "Cédric",
+    "Jérémie",
+    "Élodie",
+    "Ève",
+    "Raphaëlle",
+    "Mégane",
+    "Jérôme",
+    "Frédérique",
+    "Maëva",
+    "Stéphane",
+    "Anaïs",
+    "Léonie",
+    "Mélodie",
+    "Océane",
+    "Andréanne",
+    "Rémi",
+    "Mikaël",
+    "Aurélie",
+    "Maïka",
+    "Éloïse",
+    "Mylène",
+    "Daphnée",
+    "Maélie",
+    "Éliane",
+    "Joël",
+    "Éloi",
+    "Léanne",
+    "Évelyne",
+    "Théodore",
+    "Adèle",
+    "Ophélie",
+    "Mélina",
+    "Mathéo",
+    "Daphné",
+    "Josée",
+    "Marie-Hélène",
+    "Léonard",
+    "Mickaël",
+    "Marie-Josée",
+    "Cédrick",
+    "Joëlle",
+    "Éléonore",
+    "Océanne",
+    "Élise",
+    "Élie",
+    "André",
+    "Pénélope",
+    "Élias",
+    "Clément",
+    "Loïk",
+    "Félix-Antoine",
+    "Clémence",
+    "Maël",
+    "Cloé",
+    "Léon",
+    "Hélène",
+    "Inès",
+    "Maëly",
+    "Jean-Sébastien",
+    "Rémy",
+    "Léane",
+    "Maëlle",
+    "Léa-Rose",
+    "Angélique",
+    "Marie-Michèle",
+    "Cédrik",
+    "Abigaëlle",
+    "Marie-Andrée",
+    "Félicia",
+    "Ismaël",
+    "Léandre",
+    "Céline",
+    "Élyse",
+    "Édith",
+    "Céleste",
+    "Michèle",
+    "Eugénie",
+    "Gaël",
+    "Jérémi",
+    "Camélia",
+    "Rafaëlle",
+    "Gaëlle",
+    "Anaëlle",
+    "Abygaëlle",
+    "Abigaël",
+    "Émerick",
+    "Charles-Étienne",
+    "Léana",
+    "Louis-Félix",
+    "Émie",
+    "Charlène",
+    "Grégoire",
+    "Audrée",
+    "Andréane",
+    "Noémy",
+    "Célia",
+    "Mahée",
+    "Charles-Édouard",
+    "Loïck",
+    "Sarah-Ève",
+    "Noélie",
+    "Aïcha",
+    "Théa",
+    "René",
+    "Mélia",
+    "Héloïse",
+    "Joséphine",
+    "Maïna",
+    "Émeric",
+    "Noé",
+    "Maïa",
+    "Élianne",
+    "Mélyna",
+    "Émilien",
+    "Nathanaël",
+    "Josué",
+    "Timothé",
+    "Alizée",
+    "Marie-Noëlle",
+    "Médérick",
+    "Jean-Félix",
+    "Andrée",
+    "Léopold",
+    "Jean-Benoît",
+    "Gisèle",
+    "Eugène",
+    "Charles-Émile",
+    "Naïma",
+    "Maëlys",
+    "Émeraude",
+    "Léa-Maude",
+    "Siméon",
+    "Irène",
+    "Marc-Étienne",
+    "Éléa",
+    "Gaétan",
+    "Jean-René",
+    "Pierre-André",
+    "Réjean",
+    "Ézéchiel",
+    "Félix-Olivier",
+    "Moïse",
+    "Gérald",
+    "Hervé",
+    "Éloan",
+    "Gérard",
+    "Pierre-Étienne",
+    "Gédéon",
+    "Louis-Étienne",
+    "Réal",
+    "André-Philippe",
+    "Isaïe",
+    "Aurélien",
+    "Noël",
+    "Aimé",
+    "Jean-Noël",
+    "Théophile",
+    "Louis-Édouard",
+    "Louis-Émile"
+  ],
+  "lastNames": [
+    "Côté",
+    "Lévesque",
+    "Hébert",
+    "Bédard",
+    "Bélanger",
+    "Dubé",
+    "Gagné",
+    "Vallée",
+    "Lavallée",
+    "Prévost",
+    "Sauvé",
+    "Bérubé",
+    "Deschênes",
+    "Léger",
+    "Paré",
+    "Pépin",
+    "Béliveau",
+    "Fréchette",
+    "Piché",
+    "Bégin",
+    "Gélinas",
+    "Laliberté",
+    "Massé",
+    "Ménard",
+    "Séguin",
+    "Thériault",
+    "Brière",
+    "Déry",
+    "Giguère",
+    "Guérin",
+    "Larivière",
+    "Lelièvre",
+    "Légaré",
+    "Léveillé",
+    "Pagé",
+    "Tétreault",
+    "Émond",
+    "Chaussé",
+    "Choinière",
+    "Dechêne",
+    "Doré",
+    "Hémon",
+    "Héroux",
+    "Labbé",
+    "Lagacé",
+    "Laramée",
+    "Lefrançois",
+    "Létourneau",
+    "Léveillée",
+    "Mélançon",
+    "Baillairgé",
+    "Bidégaré",
+    "Bossé",
+    "Boullé",
+    "Béchard",
+    "Béland",
+    "Bélisle",
+    "Crépeau",
+    "Dalpé",
+    "Dugré",
+    "Désourdy",
+    "Déziel",
+    "Guèvremont",
+    "Héon",
+    "Hétu",
+    "Jetté",
+    "Lacharité",
+    "Lacourcière",
+    "Lacoursière",
+    "Lainé",
+    "Laperrière",
+    "Senécal",
+    "Tassé",
+    "Théorêt",
+    "Théroux",
+    "Tétreau",
+    "Vézina",
+    "Augé",
+    "Barré",
+    "Beaupré",
+    "Bernêche",
+    "Bohémier",
+    "Boissé",
+    "Bouillé",
+    "Boulé",
+    "Béchamp",
+    "Bégon",
+    "Béique",
+    "Calvé",
+    "Chassé",
+    "Chéné",
+    "Coudé",
+    "Courchêne",
+    "Crémazie",
+    "Daraîche",
+    "Decœur",
+    "Desgagné",
+    "Després",
+    "Duchâteau",
+    "Dupré",
+    "Décarie",
+    "Déjean",
+    "Démaray",
+    "Désautels",
+    "Désilets",
+    "Désy",
+    "Franchère",
+    "Francœur",
+    "Frenière",
+    "Frégault",
+    "Gariépy",
+    "Grisé",
+    "Grothé",
+    "Guité",
+    "Guévin",
+    "Génier",
+    "Généreux",
+    "Hupé",
+    "Jolicœur",
+    "Labonté",
+    "Labrèche",
+    "Lachaîne",
+    "Lafrenière",
+    "Laguë",
+    "Larivée",
+    "Larrivée",
+    "Launière",
+    "Laverdière",
+    "Lépine",
+    "Malépart",
+    "Melançon",
+    "Mâsse",
+    "Méthé",
+    "Néron",
+    "Pauzé",
+    "Précourt",
+    "Préfontaine",
+    "Prégent",
+    "Ramacière",
+    "Ratté",
+    "Rhéault",
+    "Rhéaume",
+    "Réhel",
+    "Rémillard",
+    "Sabatté",
+    "Sénéchal",
+    "Sévigny",
+    "Taché",
+    "Thiéry",
+    "Théberge",
+    "Théoret",
+    "Thérien",
+    "Trépanier",
+    "Véronneau",
+    "Émard",
+    "Éthier"
+  ],
+  "detail": {
+    "womenFirstNames": [
+      {
+        "name": "Stéphanie",
+        "babiesInQuebec": 21420
+      },
+      {
+        "name": "Émilie",
+        "babiesInQuebec": 17433
+      },
+      {
+        "name": "Valérie",
+        "babiesInQuebec": 15539
+      },
+      {
+        "name": "Mélissa",
+        "babiesInQuebec": 14555
+      },
+      {
+        "name": "Marie-Ève",
+        "babiesInQuebec": 14034
+      },
+      {
+        "name": "Mélanie",
+        "babiesInQuebec": 13153
+      },
+      {
+        "name": "Léa",
+        "babiesInQuebec": 12978
+      },
+      {
+        "name": "Geneviève",
+        "babiesInQuebec": 12788
+      },
+      {
+        "name": "Amélie",
+        "babiesInQuebec": 12052
+      },
+      {
+        "name": "Chloé",
+        "babiesInQuebec": 10947
+      },
+      {
+        "name": "Véronique",
+        "babiesInQuebec": 10866
+      },
+      {
+        "name": "Noémie",
+        "babiesInQuebec": 9800
+      },
+      {
+        "name": "Zoé",
+        "babiesInQuebec": 8337
+      },
+      {
+        "name": "Béatrice",
+        "babiesInQuebec": 7316
+      },
+      {
+        "name": "Élodie",
+        "babiesInQuebec": 5806
+      },
+      {
+        "name": "Ève",
+        "babiesInQuebec": 5548
+      },
+      {
+        "name": "Raphaëlle",
+        "babiesInQuebec": 5298
+      },
+      {
+        "name": "Mégane",
+        "babiesInQuebec": 5172
+      },
+      {
+        "name": "Frédérique",
+        "babiesInQuebec": 4717
+      },
+      {
+        "name": "Maëva",
+        "babiesInQuebec": 4703
+      },
+      {
+        "name": "Anaïs",
+        "babiesInQuebec": 4617
+      },
+      {
+        "name": "Léonie",
+        "babiesInQuebec": 4552
+      },
+      {
+        "name": "Mélodie",
+        "babiesInQuebec": 4536
+      },
+      {
+        "name": "Océane",
+        "babiesInQuebec": 4398
+      },
+      {
+        "name": "Andréanne",
+        "babiesInQuebec": 4321
+      },
+      {
+        "name": "Aurélie",
+        "babiesInQuebec": 4113
+      },
+      {
+        "name": "Maïka",
+        "babiesInQuebec": 3873
+      },
+      {
+        "name": "Éloïse",
+        "babiesInQuebec": 3854
+      },
+      {
+        "name": "Mylène",
+        "babiesInQuebec": 3846
+      },
+      {
+        "name": "Daphnée",
+        "babiesInQuebec": 3822
+      },
+      {
+        "name": "Maélie",
+        "babiesInQuebec": 3765
+      },
+      {
+        "name": "Éliane",
+        "babiesInQuebec": 3708
+      },
+      {
+        "name": "Léanne",
+        "babiesInQuebec": 3069
+      },
+      {
+        "name": "Évelyne",
+        "babiesInQuebec": 3055
+      },
+      {
+        "name": "Adèle",
+        "babiesInQuebec": 2986
+      },
+      {
+        "name": "Ophélie",
+        "babiesInQuebec": 2948
+      },
+      {
+        "name": "Mélina",
+        "babiesInQuebec": 2856
+      },
+      {
+        "name": "Daphné",
+        "babiesInQuebec": 2650
+      },
+      {
+        "name": "Josée",
+        "babiesInQuebec": 2602
+      },
+      {
+        "name": "Marie-Hélène",
+        "babiesInQuebec": 2516
+      },
+      {
+        "name": "Marie-Josée",
+        "babiesInQuebec": 2338
+      },
+      {
+        "name": "Joëlle",
+        "babiesInQuebec": 2331
+      },
+      {
+        "name": "Éléonore",
+        "babiesInQuebec": 2314
+      },
+      {
+        "name": "Océanne",
+        "babiesInQuebec": 2308
+      },
+      {
+        "name": "Élise",
+        "babiesInQuebec": 2281
+      },
+      {
+        "name": "Pénélope",
+        "babiesInQuebec": 2001
+      },
+      {
+        "name": "Clémence",
+        "babiesInQuebec": 1777
+      },
+      {
+        "name": "Cloé",
+        "babiesInQuebec": 1737
+      },
+      {
+        "name": "Hélène",
+        "babiesInQuebec": 1677
+      },
+      {
+        "name": "Inès",
+        "babiesInQuebec": 1643
+      },
+      {
+        "name": "Maëly",
+        "babiesInQuebec": 1594
+      },
+      {
+        "name": "Léane",
+        "babiesInQuebec": 1466
+      },
+      {
+        "name": "Maëlle",
+        "babiesInQuebec": 1462
+      },
+      {
+        "name": "Léa-Rose",
+        "babiesInQuebec": 1456
+      },
+      {
+        "name": "Angélique",
+        "babiesInQuebec": 1422
+      },
+      {
+        "name": "Marie-Michèle",
+        "babiesInQuebec": 1398
+      },
+      {
+        "name": "Abigaëlle",
+        "babiesInQuebec": 1374
+      },
+      {
+        "name": "Marie-Andrée",
+        "babiesInQuebec": 1342
+      },
+      {
+        "name": "Félicia",
+        "babiesInQuebec": 1276
+      },
+      {
+        "name": "Céline",
+        "babiesInQuebec": 1124
+      },
+      {
+        "name": "Élyse",
+        "babiesInQuebec": 1024
+      },
+      {
+        "name": "Édith",
+        "babiesInQuebec": 1023
+      },
+      {
+        "name": "Céleste",
+        "babiesInQuebec": 1023
+      },
+      {
+        "name": "Michèle",
+        "babiesInQuebec": 977
+      },
+      {
+        "name": "Eugénie",
+        "babiesInQuebec": 938
+      },
+      {
+        "name": "Camélia",
+        "babiesInQuebec": 879
+      },
+      {
+        "name": "Rafaëlle",
+        "babiesInQuebec": 862
+      },
+      {
+        "name": "Gaëlle",
+        "babiesInQuebec": 854
+      },
+      {
+        "name": "Anaëlle",
+        "babiesInQuebec": 826
+      },
+      {
+        "name": "Abygaëlle",
+        "babiesInQuebec": 823
+      },
+      {
+        "name": "Abigaël",
+        "babiesInQuebec": 804
+      },
+      {
+        "name": "Léana",
+        "babiesInQuebec": 777
+      },
+      {
+        "name": "Émie",
+        "babiesInQuebec": 744
+      },
+      {
+        "name": "Charlène",
+        "babiesInQuebec": 733
+      },
+      {
+        "name": "Audrée",
+        "babiesInQuebec": 723
+      },
+      {
+        "name": "Andréane",
+        "babiesInQuebec": 722
+      },
+      {
+        "name": "Noémy",
+        "babiesInQuebec": 720
+      },
+      {
+        "name": "Célia",
+        "babiesInQuebec": 717
+      },
+      {
+        "name": "Mahée",
+        "babiesInQuebec": 707
+      },
+      {
+        "name": "Sarah-Ève",
+        "babiesInQuebec": 677
+      },
+      {
+        "name": "Noélie",
+        "babiesInQuebec": 669
+      },
+      {
+        "name": "Aïcha",
+        "babiesInQuebec": 660
+      },
+      {
+        "name": "Théa",
+        "babiesInQuebec": 636
+      },
+      {
+        "name": "Mélia",
+        "babiesInQuebec": 589
+      },
+      {
+        "name": "Héloïse",
+        "babiesInQuebec": 581
+      },
+      {
+        "name": "Joséphine",
+        "babiesInQuebec": 574
+      },
+      {
+        "name": "Maïna",
+        "babiesInQuebec": 558
+      },
+      {
+        "name": "Maïa",
+        "babiesInQuebec": 549
+      },
+      {
+        "name": "Élianne",
+        "babiesInQuebec": 539
+      },
+      {
+        "name": "Mélyna",
+        "babiesInQuebec": 527
+      },
+      {
+        "name": "Alizée",
+        "babiesInQuebec": 474
+      },
+      {
+        "name": "Marie-Noëlle",
+        "babiesInQuebec": 451
+      },
+      {
+        "name": "Andrée",
+        "babiesInQuebec": 389
+      },
+      {
+        "name": "Gisèle",
+        "babiesInQuebec": 357
+      },
+      {
+        "name": "Naïma",
+        "babiesInQuebec": 327
+      },
+      {
+        "name": "Maëlys",
+        "babiesInQuebec": 310
+      },
+      {
+        "name": "Émeraude",
+        "babiesInQuebec": 291
+      },
+      {
+        "name": "Léa-Maude",
+        "babiesInQuebec": 288
+      },
+      {
+        "name": "Irène",
+        "babiesInQuebec": 254
+      },
+      {
+        "name": "Éléa",
+        "babiesInQuebec": 227
+      }
+    ],
+    "menFirstNames": [
+      {
+        "name": "Félix",
+        "babiesInQuebec": 19618
+      },
+      {
+        "name": "Sébastien",
+        "babiesInQuebec": 18563
+      },
+      {
+        "name": "Raphaël",
+        "babiesInQuebec": 16593
+      },
+      {
+        "name": "Éric",
+        "babiesInQuebec": 12404
+      },
+      {
+        "name": "Jérémy",
+        "babiesInQuebec": 12385
+      },
+      {
+        "name": "Émile",
+        "babiesInQuebec": 12137
+      },
+      {
+        "name": "Étienne",
+        "babiesInQuebec": 10546
+      },
+      {
+        "name": "Marc-André",
+        "babiesInQuebec": 10363
+      },
+      {
+        "name": "François",
+        "babiesInQuebec": 10169
+      },
+      {
+        "name": "Frédéric",
+        "babiesInQuebec": 9974
+      },
+      {
+        "name": "Jean-François",
+        "babiesInQuebec": 9767
+      },
+      {
+        "name": "Édouard",
+        "babiesInQuebec": 9318
+      },
+      {
+        "name": "Léo",
+        "babiesInQuebec": 9216
+      },
+      {
+        "name": "Benoît",
+        "babiesInQuebec": 6953
+      },
+      {
+        "name": "Loïc",
+        "babiesInQuebec": 6382
+      },
+      {
+        "name": "Théo",
+        "babiesInQuebec": 6202
+      },
+      {
+        "name": "Cédric",
+        "babiesInQuebec": 6108
+      },
+      {
+        "name": "Jérémie",
+        "babiesInQuebec": 5884
+      },
+      {
+        "name": "Jérôme",
+        "babiesInQuebec": 4939
+      },
+      {
+        "name": "Stéphane",
+        "babiesInQuebec": 4659
+      },
+      {
+        "name": "Rémi",
+        "babiesInQuebec": 4244
+      },
+      {
+        "name": "Mikaël",
+        "babiesInQuebec": 4241
+      },
+      {
+        "name": "Joël",
+        "babiesInQuebec": 3683
+      },
+      {
+        "name": "Éloi",
+        "babiesInQuebec": 3440
+      },
+      {
+        "name": "Théodore",
+        "babiesInQuebec": 3022
+      },
+      {
+        "name": "Mathéo",
+        "babiesInQuebec": 2788
+      },
+      {
+        "name": "Léonard",
+        "babiesInQuebec": 2394
+      },
+      {
+        "name": "Mickaël",
+        "babiesInQuebec": 2364
+      },
+      {
+        "name": "Cédrick",
+        "babiesInQuebec": 2332
+      },
+      {
+        "name": "Élie",
+        "babiesInQuebec": 2086
+      },
+      {
+        "name": "André",
+        "babiesInQuebec": 2054
+      },
+      {
+        "name": "Élias",
+        "babiesInQuebec": 1985
+      },
+      {
+        "name": "Clément",
+        "babiesInQuebec": 1860
+      },
+      {
+        "name": "Loïk",
+        "babiesInQuebec": 1859
+      },
+      {
+        "name": "Félix-Antoine",
+        "babiesInQuebec": 1798
+      },
+      {
+        "name": "Maël",
+        "babiesInQuebec": 1745
+      },
+      {
+        "name": "Léon",
+        "babiesInQuebec": 1707
+      },
+      {
+        "name": "Jean-Sébastien",
+        "babiesInQuebec": 1560
+      },
+      {
+        "name": "Rémy",
+        "babiesInQuebec": 1507
+      },
+      {
+        "name": "Cédrik",
+        "babiesInQuebec": 1388
+      },
+      {
+        "name": "Ismaël",
+        "babiesInQuebec": 1216
+      },
+      {
+        "name": "Léandre",
+        "babiesInQuebec": 1129
+      },
+      {
+        "name": "Gaël",
+        "babiesInQuebec": 931
+      },
+      {
+        "name": "Jérémi",
+        "babiesInQuebec": 907
+      },
+      {
+        "name": "Émerick",
+        "babiesInQuebec": 802
+      },
+      {
+        "name": "Charles-Étienne",
+        "babiesInQuebec": 788
+      },
+      {
+        "name": "Louis-Félix",
+        "babiesInQuebec": 772
+      },
+      {
+        "name": "Grégoire",
+        "babiesInQuebec": 727
+      },
+      {
+        "name": "Charles-Édouard",
+        "babiesInQuebec": 707
+      },
+      {
+        "name": "Loïck",
+        "babiesInQuebec": 689
+      },
+      {
+        "name": "René",
+        "babiesInQuebec": 618
+      },
+      {
+        "name": "Émeric",
+        "babiesInQuebec": 553
+      },
+      {
+        "name": "Noé",
+        "babiesInQuebec": 550
+      },
+      {
+        "name": "Émilien",
+        "babiesInQuebec": 526
+      },
+      {
+        "name": "Nathanaël",
+        "babiesInQuebec": 512
+      },
+      {
+        "name": "Josué",
+        "babiesInQuebec": 510
+      },
+      {
+        "name": "Timothé",
+        "babiesInQuebec": 477
+      },
+      {
+        "name": "Médérick",
+        "babiesInQuebec": 441
+      },
+      {
+        "name": "Jean-Félix",
+        "babiesInQuebec": 414
+      },
+      {
+        "name": "Léopold",
+        "babiesInQuebec": 364
+      },
+      {
+        "name": "Jean-Benoît",
+        "babiesInQuebec": 360
+      },
+      {
+        "name": "Eugène",
+        "babiesInQuebec": 345
+      },
+      {
+        "name": "Charles-Émile",
+        "babiesInQuebec": 344
+      },
+      {
+        "name": "Siméon",
+        "babiesInQuebec": 276
+      },
+      {
+        "name": "Marc-Étienne",
+        "babiesInQuebec": 251
+      },
+      {
+        "name": "Gaétan",
+        "babiesInQuebec": 213
+      },
+      {
+        "name": "Jean-René",
+        "babiesInQuebec": 212
+      },
+      {
+        "name": "Pierre-André",
+        "babiesInQuebec": 211
+      },
+      {
+        "name": "Réjean",
+        "babiesInQuebec": 170
+      },
+      {
+        "name": "Ézéchiel",
+        "babiesInQuebec": 127
+      },
+      {
+        "name": "Félix-Olivier",
+        "babiesInQuebec": 125
+      },
+      {
+        "name": "Moïse",
+        "babiesInQuebec": 103
+      },
+      {
+        "name": "Gérald",
+        "babiesInQuebec": 77
+      },
+      {
+        "name": "Hervé",
+        "babiesInQuebec": 73
+      },
+      {
+        "name": "Éloan",
+        "babiesInQuebec": 70
+      },
+      {
+        "name": "Gérard",
+        "babiesInQuebec": 57
+      },
+      {
+        "name": "Pierre-Étienne",
+        "babiesInQuebec": 54
+      },
+      {
+        "name": "Gédéon",
+        "babiesInQuebec": 50
+      },
+      {
+        "name": "Louis-Étienne",
+        "babiesInQuebec": 49
+      },
+      {
+        "name": "Réal",
+        "babiesInQuebec": 48
+      },
+      {
+        "name": "André-Philippe",
+        "babiesInQuebec": 32
+      },
+      {
+        "name": "Isaïe",
+        "babiesInQuebec": 19
+      },
+      {
+        "name": "Aurélien",
+        "babiesInQuebec": 17
+      },
+      {
+        "name": "Noël",
+        "babiesInQuebec": 12
+      },
+      {
+        "name": "Aimé",
+        "babiesInQuebec": 11
+      },
+      {
+        "name": "Jean-Noël",
+        "babiesInQuebec": 7
+      },
+      {
+        "name": "Théophile",
+        "babiesInQuebec": 5
+      },
+      {
+        "name": "Louis-Édouard",
+        "babiesInQuebec": 5
+      },
+      {
+        "name": "Louis-Émile",
+        "babiesInQuebec": 5
+      }
+    ],
+    "lastNames": [
+      {
+        "name": "Côté",
+        "quebecPlaceNames": 36
+      },
+      {
+        "name": "Lévesque",
+        "quebecPlaceNames": 31
+      },
+      {
+        "name": "Hébert",
+        "quebecPlaceNames": 18
+      },
+      {
+        "name": "Bédard",
+        "quebecPlaceNames": 16
+      },
+      {
+        "name": "Bélanger",
+        "quebecPlaceNames": 16
+      },
+      {
+        "name": "Dubé",
+        "quebecPlaceNames": 13
+      },
+      {
+        "name": "Gagné",
+        "quebecPlaceNames": 11
+      },
+      {
+        "name": "Vallée",
+        "quebecPlaceNames": 11
+      },
+      {
+        "name": "Lavallée",
+        "quebecPlaceNames": 10
+      },
+      {
+        "name": "Prévost",
+        "quebecPlaceNames": 10
+      },
+      {
+        "name": "Sauvé",
+        "quebecPlaceNames": 9
+      },
+      {
+        "name": "Bérubé",
+        "quebecPlaceNames": 8
+      },
+      {
+        "name": "Deschênes",
+        "quebecPlaceNames": 8
+      },
+      {
+        "name": "Léger",
+        "quebecPlaceNames": 8
+      },
+      {
+        "name": "Paré",
+        "quebecPlaceNames": 8
+      },
+      {
+        "name": "Pépin",
+        "quebecPlaceNames": 8
+      },
+      {
+        "name": "Béliveau",
+        "quebecPlaceNames": 7
+      },
+      {
+        "name": "Fréchette",
+        "quebecPlaceNames": 7
+      },
+      {
+        "name": "Piché",
+        "quebecPlaceNames": 7
+      },
+      {
+        "name": "Bégin",
+        "quebecPlaceNames": 5
+      },
+      {
+        "name": "Gélinas",
+        "quebecPlaceNames": 5
+      },
+      {
+        "name": "Laliberté",
+        "quebecPlaceNames": 5
+      },
+      {
+        "name": "Massé",
+        "quebecPlaceNames": 5
+      },
+      {
+        "name": "Ménard",
+        "quebecPlaceNames": 5
+      },
+      {
+        "name": "Séguin",
+        "quebecPlaceNames": 5
+      },
+      {
+        "name": "Thériault",
+        "quebecPlaceNames": 5
+      },
+      {
+        "name": "Brière",
+        "quebecPlaceNames": 4
+      },
+      {
+        "name": "Déry",
+        "quebecPlaceNames": 4
+      },
+      {
+        "name": "Giguère",
+        "quebecPlaceNames": 4
+      },
+      {
+        "name": "Guérin",
+        "quebecPlaceNames": 4
+      },
+      {
+        "name": "Larivière",
+        "quebecPlaceNames": 4
+      },
+      {
+        "name": "Lelièvre",
+        "quebecPlaceNames": 4
+      },
+      {
+        "name": "Légaré",
+        "quebecPlaceNames": 4
+      },
+      {
+        "name": "Léveillé",
+        "quebecPlaceNames": 4
+      },
+      {
+        "name": "Pagé",
+        "quebecPlaceNames": 4
+      },
+      {
+        "name": "Tétreault",
+        "quebecPlaceNames": 4
+      },
+      {
+        "name": "Émond",
+        "quebecPlaceNames": 4
+      },
+      {
+        "name": "Chaussé",
+        "quebecPlaceNames": 3
+      },
+      {
+        "name": "Choinière",
+        "quebecPlaceNames": 3
+      },
+      {
+        "name": "Dechêne",
+        "quebecPlaceNames": 3
+      },
+      {
+        "name": "Doré",
+        "quebecPlaceNames": 3
+      },
+      {
+        "name": "Hémon",
+        "quebecPlaceNames": 3
+      },
+      {
+        "name": "Héroux",
+        "quebecPlaceNames": 3
+      },
+      {
+        "name": "Labbé",
+        "quebecPlaceNames": 3
+      },
+      {
+        "name": "Lagacé",
+        "quebecPlaceNames": 3
+      },
+      {
+        "name": "Laramée",
+        "quebecPlaceNames": 3
+      },
+      {
+        "name": "Lefrançois",
+        "quebecPlaceNames": 3
+      },
+      {
+        "name": "Létourneau",
+        "quebecPlaceNames": 3
+      },
+      {
+        "name": "Léveillée",
+        "quebecPlaceNames": 3
+      },
+      {
+        "name": "Mélançon",
+        "quebecPlaceNames": 3
+      },
+      {
+        "name": "Baillairgé",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Bidégaré",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Bossé",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Boullé",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Béchard",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Béland",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Bélisle",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Crépeau",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Dalpé",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Dugré",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Désourdy",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Déziel",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Guèvremont",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Héon",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Hétu",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Jetté",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Lacharité",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Lacourcière",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Lacoursière",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Lainé",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Laperrière",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Senécal",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Tassé",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Théorêt",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Théroux",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Tétreau",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Vézina",
+        "quebecPlaceNames": 2
+      },
+      {
+        "name": "Augé",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Barré",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Beaupré",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Bernêche",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Bohémier",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Boissé",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Bouillé",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Boulé",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Béchamp",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Bégon",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Béique",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Calvé",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Chassé",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Chéné",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Coudé",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Courchêne",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Crémazie",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Daraîche",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Decœur",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Desgagné",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Després",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Duchâteau",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Dupré",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Décarie",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Déjean",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Démaray",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Désautels",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Désilets",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Désy",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Franchère",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Francœur",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Frenière",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Frégault",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Gariépy",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Grisé",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Grothé",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Guité",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Guévin",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Génier",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Généreux",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Hupé",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Jolicœur",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Labonté",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Labrèche",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Lachaîne",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Lafrenière",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Laguë",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Larivée",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Larrivée",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Launière",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Laverdière",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Lépine",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Malépart",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Melançon",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Mâsse",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Méthé",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Néron",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Pauzé",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Précourt",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Préfontaine",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Prégent",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Ramacière",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Ratté",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Rhéault",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Rhéaume",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Réhel",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Rémillard",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Sabatté",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Sénéchal",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Sévigny",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Taché",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Thiéry",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Théberge",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Théoret",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Thérien",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Trépanier",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Véronneau",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Émard",
+        "quebecPlaceNames": 1
+      },
+      {
+        "name": "Éthier",
+        "quebecPlaceNames": 1
+      }
+    ],
+    "firstNamesLeftOut": "Names whose source spelling also reads as an English or Spanish name without accents, such as EVA and ANDREA, and a second spelling of a name already on the list, such as Zoë beside Zoé.",
+    "rankedBy": {
+      "firstNames": "babies in Quebec given the name, 1980-2025, both spellings with and without a hyphen counted together",
+      "lastNames": "how many official Quebec place names honor someone with that last name"
+    }
+  }
+}
