@@ -9,6 +9,10 @@
     {
       "name": "test-data-pools",
       "source": "./test-data-pools"
+    },
+    {
+      "name": "bug-bash",
+      "source": "./bug-bash"
     }
   ]
 }

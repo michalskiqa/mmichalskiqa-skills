@@ -1,0 +1,8 @@
+{
+  "name": "bug-bash",
+  "version": "0.1.0",
+  "description": "Builds a bug bash board: reads the stories under test, writes plain-language notes on what each story changed, and builds a shared board where testers find their setup and drop their findings.",
+  "author": {
+    "name": "Miranda Michalski"
+  }
+}

@@ -1,0 +1,36 @@
+<svg viewBox="0 0 3840 2160" xmlns="http://www.w3.org/2000/svg">
+<g id="start" transform="translate(0,0)" data-frame="Start here">
+<rect data-type="frame" x="0" y="0" width="1000" height="{{START_HEIGHT}}" fill="#ffffff" data-title="Start here" />
+<textArea id="start-text" x="64" y="64" width="872" fill="#595959" font-family="noto_sans" font-size="24" text-align="left">{{START_TEXT}}</textArea>
+</g>
+<g id="fill-in" transform="translate(0,{{FILL_IN_Y}})" data-frame="Testers fill in">
+<rect data-type="frame" x="0" y="0" width="1000" height="668" fill="#ffffff" data-title="Testers fill in" />
+<rect id="fill-in-who" x="64" y="64" width="872" height="260" data-content="&lt;b&gt;Who's testing with what&lt;/b&gt;&lt;br /&gt;Type your name and the accounts you're testing with." fill="#f7f7f7" data-text-color="#1a1a1a" data-font-family="noto_sans" data-font-size="24" data-text-align="left" data-text-align-vertical="top" stroke="#e7e7e7" />
+<rect id="fill-in-data" x="64" y="344" width="872" height="260" data-content="&lt;b&gt;Test data changes&lt;/b&gt;&lt;br /&gt;List any test data you changed, and how to put it back." fill="#f7f7f7" data-text-color="#1a1a1a" data-font-family="noto_sans" data-font-size="24" data-text-align="left" data-text-align-vertical="top" stroke="#e7e7e7" />
+</g>
+<g id="ambiguous" transform="translate(0,{{AMBIGUOUS_Y}})" data-frame="Ambiguous outcomes">
+<rect data-type="frame" x="0" y="0" width="1000" height="{{AMBIGUOUS_HEIGHT}}" fill="#ffffff" data-title="Ambiguous outcomes" />
+<textArea id="ambiguous-text" x="64" y="64" width="872" fill="#595959" font-family="noto_sans" font-size="24" text-align="left">{{AMBIGUOUS_TEXT}}</textArea>
+</g>
+<g id="feature-1" transform="translate({{FEATURE_X}},0)" data-frame="Feature {{FEATURE_NUMBER}}: {{FEATURE_NAME}}">
+<rect data-type="frame" x="0" y="0" width="1280" height="{{FEATURE_HEIGHT}}" fill="#ffffff" data-title="Feature {{FEATURE_NUMBER}}: {{FEATURE_NAME}}" />
+<textArea id="feature-1-text" x="64" y="64" width="1152" fill="#595959" font-family="noto_sans" font-size="24" text-align="left"><a href="{{FEATURE_LINK}}">{{FEATURE_NAME}}</a><br/><br/><b>Scope</b><br/>{{SCOPE}}<br/>- <b>In:</b> {{IN}}<br/>- <b>Out:</b> {{OUT}}<br/><br/><b>Risks</b><br/>{{RISKS_LINE}}<br/><br/><b>Workflows</b></textArea>
+<rect id="feature-1-workflow-1" x="64" y="{{ROW_1_Y}}" width="564" height="{{ROW_1_HEIGHT}}" data-content="&lt;b&gt;1. {{WORKFLOW_NAME}}&lt;/b&gt;&lt;br /&gt;a. {{STEP}}&lt;br /&gt;b. {{STEP}}&lt;br /&gt;c. {{STEP}}" fill="#f7f7f7" data-text-color="#1a1a1a" data-font-family="noto_sans" data-font-size="24" data-text-align="left" data-text-align-vertical="top" stroke="#e7e7e7" />
+<rect id="feature-1-workflow-2" x="652" y="{{ROW_1_Y}}" width="564" height="{{ROW_1_HEIGHT}}" data-content="&lt;b&gt;2. {{WORKFLOW_NAME}}&lt;/b&gt;&lt;br /&gt;a. {{STEP}}&lt;br /&gt;b. {{STEP}}&lt;br /&gt;c. {{STEP}}" fill="#f7f7f7" data-text-color="#1a1a1a" data-font-family="noto_sans" data-font-size="24" data-text-align="left" data-text-align-vertical="top" stroke="#e7e7e7" />
+<textArea id="feature-1-below" x="64" y="{{BELOW_Y}}" width="1152" fill="#595959" font-family="noto_sans" font-size="24" text-align="left"><b>Checklist</b><br/><b>{{STORY_NUMBER}} {{STORY_TITLE}}</b><br/>- {{WHAT_SHOULD_HAPPEN}}<br/>- {{WHAT_SHOULD_HAPPEN}}</textArea>
+</g>
+<g id="findings-1" transform="translate({{FEATURE_X}},{{FINDINGS_Y}})" data-frame="Findings: {{FEATURE_NAME}}">
+<rect data-type="frame" x="0" y="0" width="1280" height="1400" fill="#fff6b6" data-title="Findings: {{FEATURE_NAME}}" />
+<textArea id="findings-1-tags" x="32" y="32" width="896" fill="#1a1a1a" font-family="noto_sans" font-size="24" text-align="left"><b>Tags</b> (<a href="{{TAGS_LINK}}">what they mean</a>). Copy a tag's icon to the front of each sticky note, and add screenshots with URLs:</textArea>
+<textArea id="findings-1-tags-1" x="32" y="112" width="280" fill="#1a1a1a" font-family="noto_sans" font-size="24" text-align="left">- ✅ Verified<br/>- 🐛 Bug<br/>- ⛔ Blocked</textArea>
+<textArea id="findings-1-tags-2" x="332" y="112" width="280" fill="#1a1a1a" font-family="noto_sans" font-size="24" text-align="left">- ❓ Question<br/>- 💡 Suggestion</textArea>
+<textArea id="findings-1-tags-3" x="632" y="112" width="280" fill="#1a1a1a" font-family="noto_sans" font-size="24" text-align="left">- 🎨 Formatting<br/>- ✏️ Text Update</textArea>
+</g>
+<g id="catchall" transform="translate({{CATCHALL_X}},0)" data-frame="Findings: not tied to one story">
+<rect data-type="frame" x="0" y="0" width="2880" height="{{CATCHALL_HEIGHT}}" fill="#fff6b6" data-title="Findings: not tied to one story" />
+<textArea id="catchall-tags" x="32" y="32" width="896" fill="#1a1a1a" font-family="noto_sans" font-size="24" text-align="left"><b>Tags</b> (<a href="{{TAGS_LINK}}">what they mean</a>). Copy a tag's icon to the front of each sticky note, and add screenshots with URLs:</textArea>
+<textArea id="catchall-tags-1" x="32" y="112" width="280" fill="#1a1a1a" font-family="noto_sans" font-size="24" text-align="left">- ✅ Verified<br/>- 🐛 Bug<br/>- ⛔ Blocked</textArea>
+<textArea id="catchall-tags-2" x="332" y="112" width="280" fill="#1a1a1a" font-family="noto_sans" font-size="24" text-align="left">- ❓ Question<br/>- 💡 Suggestion</textArea>
+<textArea id="catchall-tags-3" x="632" y="112" width="280" fill="#1a1a1a" font-family="noto_sans" font-size="24" text-align="left">- 🎨 Formatting<br/>- ✏️ Text Update</textArea>
+</g>
+</svg>
