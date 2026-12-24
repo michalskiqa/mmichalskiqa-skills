@@ -1,6 +1,6 @@
 ---
 name: setup
-description: Setup for the bug-bash plugin. Looks at Claude's own list of connectors, asks which work tracking app, bug bash board app and log app the project uses, in one message, and checks only the picked apps, the code and the person's Claude Code safeguards after one yes. Then shows the whole setup as one draft, filled in from the checks and defaults, with blanks for what only the person knows, and writes the corrected draft to ~/.claude/bug-bash/setup.md, with a project name on each entry. Each bug bash board starts from the plugin's packaged layouts, unless the person names a template board of their own. Copies the plugin's risk list to ~/.claude/bug-bash/risk-list.md. One setup file holds all the person's projects. Its update step can add, change or archive entries, and the build-board skill runs it when saved details are out of date. Use when someone says "set up the bug bash plugin", runs the build-board skill for the first time, or wants to add a project or change a tool.
+description: Setup for the bug-bash plugin. Looks at Claude's own list of connectors, asks which work tracking app, bug bash board app and log app the project uses, in one message, and checks only the picked apps and the person's Claude Code safeguards after one yes. Then shows the whole setup as one draft, filled in from the checks and defaults, with blanks for what only the person knows, and writes the corrected draft to ~/.claude/bug-bash/setup.md, with a project name on each entry. Each bug bash board starts from the plugin's packaged layouts, unless the person names a template board of their own. Copies the plugin's risk list to ~/.claude/bug-bash/risk-list.md. One setup file holds all the person's projects. Its update step can add, change or archive entries, and the build-board skill runs it when saved details are out of date. Use when someone says "set up the bug bash plugin", runs the build-board skill for the first time, or wants to add a project or change a tool.
 ---
 
 # Bug bash setup
@@ -47,11 +47,11 @@ Show the person this summary first, before any check or question, in your own wo
 - **How to ask.** End each message with the question and its options, with nothing after them. Put everything the person needs to read first above the question, such as what you found, why you're asking and what happens next. Give each option a letter, a short bold label, then what happens if the person picks it, so the person can reply with just the letter. Each message has at most one lettered question, and it comes last. When a message asks several numbered questions, their choices are bold names with no letters, with the default marked, and the person answers with the number and the name, such as "2: exploratory." When the answer is something the person types, such as a folder path, one option says what to type. When the person may not know the answer, one option is "not sure," with what you'll do, as the "No impasse" rule says.
 - **Say what each question is for.** Each question says what you're asking, why the bug bash needs it, and whether it's optional.
 - **Look, with a yes.** When a question can be answered by a check the person said yes to, check first, then ask the person to confirm what you found. Say where you looked.
-- **No code search for flags or permissions.** Setup never searches the code for feature flags or permissions. The build-board skill does that before each board, and saves what it finds with the person's yes.
+- **No code search.** Setup saves the code folder and doesn't search the code. Before each board, the build-board skill searches it for feature flags and permissions and saves what it finds with the person's yes, and the story-qa-notes skill finds each story's commits by its story number. Don't ask how commit messages or branches show a story number.
 - **No sign-in requests.** A status row may say that the person can sign in to a connector from Claude. Don't ask them to sign in. When they pick an app the skill can't use, offer the options in that app's fourth-status row.
 - **Use everyday examples.** Examples in a question come from tools and situations most people know. Don't use examples from any one client's project.
 - **Optional means optional.** When the person skips an optional item, write `not used` and move on.
-- **No impasse.** When a question asks something the person may not know, such as how developers name commits, offer "not sure" as an answer and say what you'll do with it, such as saving what you found marked "not confirmed." Never leave the person stuck on a question they can't answer.
+- **No impasse.** When a question asks something the person may not know, such as how a tester gets a permission, offer "not sure" as an answer and say what you'll do with it, such as saving what you found marked "not confirmed." Never leave the person stuck on a question they can't answer.
 
 ## If a setup file already exists
 
@@ -126,7 +126,7 @@ Show saved entries in two steps, so the first screen comes up fast. Claude write
   - **Finding tags:** the board's instructions tell testers which tag to start each finding with, as one list.
   - **Finding tag definitions:** the board's instructions say what each tag means.
 - **A short first column.** Keep entry names and labels to about 20 characters, so the first column doesn't widen and wrap. When a saved name is longer, show a short name marked "(suggested)" and add a "Covers" row with the full name. The person can change the short name in their answer, and it's saved only when they confirm. When a label needs a qualifier, such as the feature a constraint belongs to, put the qualifier at the start of the value, such as "Orders: you can delete a test order and create it again."
-- **What's saved, not a summary.** Each test setup shows Link, Note and Constraint, with "none" when nothing is saved. Its constraints come from the Testing constraints section. A list, such as test stores, gets one row per item with the same label. Show the commit forms and the tag definitions in full.
+- **What's saved, not a summary.** Each test setup shows Link, Note and Constraint, with "none" when nothing is saved. Its constraints come from the Testing constraints section. A list, such as test stores, gets one row per item with the same label. Show the tag definitions in full.
 - **Test data in plain words.** When every test setup uses the same test data, leave the Test data row off each setup. Show the list once, right after the setups, with a name that says what it's for, such as "7. Test stores, used by every test site above." When a test setup has its own test data, its Test data row says what that data is, such as "the Team A test store."
 - **No entry numbers in values.** A value never points to another entry by its number, such as "the stores in entry 7." Name the thing instead, in words someone who didn't write the setup would understand.
 - **Alignment.** Left-align text columns. Center a column only when every cell in it is an acronym. Right-align a column only when every cell is a number, with the same number of decimal places in each.
@@ -222,14 +222,13 @@ When the person asks for help setting up a connection, name the connector or com
 
 ## Step 3: Access request
 
-List only the checks the skill wants to run, numbered: the safeguards check, each picked app that has a check, and the code. Each line gives what it is, what the skill does with it, then what it uses or runs. Leave out a line for anything the person skipped. Picked apps with nothing to check during setup go in a short note under the list, headed "No check needed now." Leave the note out when every picked app has a check. Then wait for the answer.
+List only the checks the skill wants to run, numbered: the safeguards check and each picked app that has a check. Each line gives what it is, what the skill does with it, then what it uses or runs. Leave out a line for anything the person skipped. Picked apps with nothing to check during setup go in a short note under the list, headed "No check needed now." Leave the note out when every picked app has a check. Then wait for the answer.
 
 > Here are the checks I'd like to make. Each one only reads. After the checks, I'll show you a draft of your whole setup.
 >
 > 1. **Safeguards on your repos (optional):** a bug bash doesn't need Claude to edit files, commit or push in your repos. I'd check whether your Claude Code settings already stop Claude from doing those things, and if they don't, suggest rules you could add in the draft. To check, I'd read your Claude Code permission settings: `~/.claude/settings.json`, and the `.claude/settings.json` and `.claude/settings.local.json` files in `<code folder>` and its repos. I only read these files, and I never change them.
 > 2. **<Work tracking app>, for stories and bugs:** <what the skill does>. <What it uses or runs>.
 > 3. **<Log app>, for logs:** <what the skill does>. <What it uses or runs>.
-> 4. **Your code in <folder>:** read a few recent commit messages and branch names, so I can learn how your team names a story in them. I'd run `git -C <repo> log` and `git -C <repo> branch` for each repo, one plain command at a time. I don't search the code for feature flags or permissions during setup. The build-board skill does that before each board.
 >
 > **No check needed now:**
 >
@@ -297,7 +296,6 @@ The draft holds these lines:
 | Where to read | Each board or team the check could see, with its columns or statuses (found) |
 | Ready for testing | One line per board or team, each with its own columns and tags: the columns that look like "ready for testing" (found). The person can give other columns or a tag for a board, or say they'll give story numbers at each bug bash. A column or tag the person gives goes only on the board they name |
 | Features | How the story the check read groups into a feature, such as a parent feature card (found) |
-| Story names in the code | The forms found in commit messages and branch names, each with an example and, for one ready-for-testing story, its title next to the commits found for it. Mark it "not confirmed," and say: "You can check with someone on your team who knows the code, or leave it as not confirmed." Don't ask how commits name a story, because the person may be a tester who doesn't make the commits. A number right after "Merged PR" is a pull request number, not a story number |
 | Where to test | **Need from you**: for each setup, how people open the app, the test data they use, and anything testers should know when they open it, such as a colored banner that shows they're on the test site. Test data can be a database, a set of accounts, a store, a tenant or anything else the app separates data by |
 | Devices | **Need from you**: such as "Chrome and Edge on Windows" or "iPhone and Android phones" |
 | Test accounts | **Need from you**: which accounts testers sign in with, and how a tester gets one |

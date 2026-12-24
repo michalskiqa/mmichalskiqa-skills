@@ -36,7 +36,6 @@ Read `~/.claude/bug-bash/setup.md` if it exists. It names:
 
 - the work tracking system and how to connect to it
 - where the code repos live
-- how commits or branches name a story
 - where specs are: from the cards, or a folder, repo or link
 
 Skip every entry in the setup file's Archived section. When the setup file has more than one work tracking entry or code entry, ask which to use, one question at a time, and list the entries by their short names. Skip these questions when another skill ran this one and passed along the picked entries.
@@ -95,7 +94,7 @@ When the person picks A, read the repos again. When they pick B, go on with the 
 
 ## Step 4: Find each story's changes
 
-Search each repo for the story number, using the pattern the setup file gives. Without a pattern, search all of these:
+Search each repo's commit messages and branch names for the story number. Teams write it in different ways, such as `4521 Add a filter`, `[4521]` or `#4521`, so search for the number itself and don't ask the person how their team writes it:
 
 ```bash
 git log --all --oneline --grep='<story number>'
@@ -103,6 +102,8 @@ git branch -a --list '*<story number>*'
 ```
 
 A number right after "Merged PR" is the pull request's number, not a story's. Don't count a commit as the story's when the story number shows up only in that spot.
+
+A commit can also mention another story's number, such as "follow-up to 4521." Before using a commit, read its title and full message, and count it as the story's only when it says the work is for this story. When you can't tell, compare its change with what the story says it changes. If it's still not clear, leave it out, and name the commit in the story's notes so a person can check.
 
 Find the repo's main branch (`git symbolic-ref refs/remotes/origin/HEAD`, usually `main` or `master`). Then work out the story's change set, using only commits that belong to the story:
 

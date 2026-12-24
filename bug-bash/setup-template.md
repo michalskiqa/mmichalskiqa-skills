@@ -42,7 +42,6 @@ One entry per folder of repos.
 
 - **Project:** <project name>
 - **Repo location:** <folder that holds the repos>
-- **How commits name a story:** <such as "Merged PR 123: title (TICKET-456)", or the branch name, or not known yet>, <confirmed or not confirmed>
 
 ## Specs (optional)
 
