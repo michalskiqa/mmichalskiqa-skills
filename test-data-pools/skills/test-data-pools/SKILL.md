@@ -36,7 +36,14 @@ python3 pick.py postal --country mx --count 5 --english-only
 - For Mexico, the picker reads the Spanish-letter file unless you add `--english-only`. Add `--spanish` or `--mix` for Mexican people names too, because the default names are U.S. names.
 - The same `--seed` gives the same entries again. A single run never repeats an entry.
 
-If `python3` isn't available, such as on a Windows machine without Python, pick at random from the same files another way, such as with PowerShell. Follow the same rules, and never make up a value that isn't in the files.
+Before the first `pick.py` command, check for Python with this command. It prints the name of a Python that works, or nothing, and it never fails:
+
+```bash
+for p in python3 python py; do $p -c "import sys" >/dev/null 2>&1 && { echo $p; break; }; done; true
+```
+
+- If it prints a name, run `pick.py` with that name in place of `python3`.
+- If it prints nothing, don't try to run Python. On Windows, `python` and `python3` can exist without Python installed and fail with a Microsoft Store message. Pick at random from the same files another way, such as with PowerShell. Follow the same rules, and never make up a value that isn't in the files.
 
 ## What's in data/
 
