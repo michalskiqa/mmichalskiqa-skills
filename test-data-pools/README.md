@@ -58,7 +58,7 @@ Claude shows the data in the chat unless you ask for a file, such as a CSV.
 - **Spanish names:** ask for Spanish names or names with Spanish letters. Every name in this list has an accent, ñ or ü, so it's a good test of whether a system accepts, stores, searches and prints those letters.
 - **French names:** ask for French names or names with French letters. Every name in this list has a French letter, such as é, è, ç or ï, and they're common names in Quebec.
 - **A mix:** ask for a mix of names, and Claude draws from the U.S., Spanish and French lists.
-- **Plain letters only:** ask for names and addresses with plain U.S. English letters, for systems that can't take accents. The Mexico data has a plain-letters version for this.
+- **Plain letters only:** ask for names and addresses with plain U.S. English letters, for systems that can't take accents. The Mexico data has a plain-letters version for this. The picker won't mix it with Spanish or French names, because those have accents.
 - **Two-part first names:** many Spanish first names have two parts, like María José. They test whether a system accepts a space in a first name. Some French first names have two parts joined by a hyphen, like Jean-François, which tests whether a system accepts a hyphen.
 - **Addresses:** ask for U.S., Canada, Mexico or Michigan addresses. Each address uses a real postal code with its matching town and state or province, and includes the country.
 - **Quebec addresses with French letters:** ask for Quebec or French addresses. The towns are spelled the official way, such as Montréal and Trois-Rivières, and every street name has a French letter. The street line is written the Quebec way: 1234, rue des Érables.

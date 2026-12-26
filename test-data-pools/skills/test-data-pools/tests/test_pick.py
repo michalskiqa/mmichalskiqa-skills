@@ -45,10 +45,26 @@ def test_us_records_keep_postal_rows_together():
 
 def test_canada_french_streets_only_in_quebec_and_new_brunswick():
     _, body = rows("record", "--country", "ca", "--count", "900", "--seed", "3")
+    french = 0
     for r in body:
         assert r[5] == "Canada"
-        if any(f" {t} " in f" {r[1]} " for t in ("Rue", "Chemin", "Avenue", "Route")):
+        if ", " in r[1]:
+            french += 1
             assert r[3] in ("QC", "NB"), r
+            number, street = r[1].split(", ", 1)
+            assert number.isdigit() and street.split(" ")[0] in ("rue", "chemin", "avenue", "route"), r
+            assert street != "chemin Principale", r
+        else:
+            assert not any(f" {t} " in f" {r[1]} " for t in ("Rue", "Chemin", "rue", "chemin")), r
+    assert french > 0
+
+
+def test_principale_never_gets_chemin():
+    _, body = rows("record", "--country", "ca", "--count", "1000", "--seed", "11")
+    for seed in range(12, 20):
+        body += rows("record", "--country", "ca", "--count", "1000", "--seed", str(seed))[1]
+    principale = [r[1].split(", ", 1)[1] for r in body if r[1].endswith(" Principale")]
+    assert principale and "chemin Principale" not in principale, principale[:5]
 
 
 def test_mexico_spanish_and_english_versions():
@@ -133,6 +149,21 @@ def test_quebec_records_use_french_streets_and_official_towns():
 def test_french_addresses_need_canada():
     code, out, err = run("street", "--country", "us", "--count", "2", "--french")
     assert code != 0 and out == "" and "--country ca" in err
+
+
+def test_prints_utf8_whatever_the_system_encoding():
+    env = dict(os.environ, PYTHONIOENCODING="cp437")
+    r = subprocess.run([sys.executable, "-s", PICK, "record", "--country", "ca", "--count", "260",
+                        "--french"], capture_output=True, env=env)
+    assert r.returncode == 0, r.stderr.decode("utf-8", "replace")
+    out = r.stdout.decode("utf-8")
+    assert "Montréal" in out and "–" in out
+
+
+def test_english_only_refuses_names_with_accents():
+    for opt in ("--spanish", "--french", "--mix"):
+        code, out, err = run("record", "--country", "mx", "--count", "2", "--english-only", opt)
+        assert code != 0 and out == "" and "--english-only" in err, opt
 
 
 def test_every_data_file_credits_its_sources():

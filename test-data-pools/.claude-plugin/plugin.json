@@ -1,6 +1,6 @@
 {
   "name": "test-data-pools",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Lists to draw from when making test or seed data: common U.S., Spanish and Quebec French people names, real nonprofit business names with famous names changed, common street names and sampled postal codes for the U.S., Canada and Mexico, with versions in Spanish and French letters.",
   "author": {
     "name": "Miranda Michalski"

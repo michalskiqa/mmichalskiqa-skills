@@ -33,7 +33,8 @@ python3 pick.py postal --country mx --count 5 --english-only
 - `record` prints a header line, then one tab-separated record per line: name, street, city, state, postal code and country. Mexico records add the colonia (neighborhood) before the city.
 - Names are people unless `--business michigan` or `--business national` picks organizations. `--spanish` gives Spanish-letter names only, `--french` gives Quebec French-letter names only, and `--mix` draws from all three name lists.
 - For Canada, `--french` also uses Quebec postal codes with the towns spelled the official way (Montréal) and Quebec street names with French letters, written the Quebec way: `1234, rue des Érables`. It works with `street` and `postal` too, with `--country ca`.
-- For Mexico, the picker reads the Spanish-letter file unless you add `--english-only`. Add `--spanish` or `--mix` for Mexican people names too, because the default names are U.S. names.
+- For Mexico, the picker reads the Spanish-letter file unless you add `--english-only`. Add `--spanish` or `--mix` for Mexican people names too, because the default names are U.S. names. `--english-only` can't go with `--spanish`, `--french` or `--mix`, because those add names with accents.
+- In plain Canada records, a French street name in Quebec or New Brunswick is written the Quebec way too: `1234, rue des Érables`.
 - The same `--seed` gives the same entries again. A single run never repeats an entry.
 
 Before the first `pick.py` command, check for Python with this command. It prints the name of a Python that works, or nothing, and it never fails:

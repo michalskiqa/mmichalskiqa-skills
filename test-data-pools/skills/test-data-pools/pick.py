@@ -33,7 +33,8 @@ letter, written the Quebec way: 1234, rue des Érables.
 
 Mexico data comes in two versions. By default the picker reads the version with
 Spanish letters (Ciudad de México). Add --english-only for plain letters
-(Distrito Federal).
+(Distrito Federal). --english-only can't go with --spanish, --french or --mix,
+because those add names with accents.
 
 Postal code lines end with the country: United States, Canada, or México
 (Mexico with --english-only).
@@ -65,8 +66,9 @@ def sample(items, count, rng, label):
 
 
 COUNTRY_NAMES = {"us": "United States", "ca": "Canada", "mx": "México"}
-# Canadian street types as written in an address. RUE, CH and AV are French and go
-# before the name (123 Rue des Érables); the rest go after it (45 Maple Cres).
+# Canadian street types as written in an address. RUE, CH, AV and ROUTE are French and go
+# before the name, in lower case after a comma (123, rue des Érables); the rest go after
+# the name (45 Maple Cres).
 CA_TYPES = {"RD": "Rd", "ST": "St", "DR": "Dr", "AVE": "Ave", "LANE": "Lane", "CRES": "Cres",
             "CRT": "Crt", "PL": "Pl", "WAY": "Way", "BLVD": "Blvd", "BAY": "Bay",
             "RUE": "Rue", "CH": "Chemin", "AV": "Avenue", "ROUTE": "Route"}
@@ -107,8 +109,10 @@ def street_line(country, name, types, rng):
     if country == "us":
         return f"{number} {name} {weighted_type(types, rng)}"
     if french_name(name):
-        kind = weighted_type(types, rng, CA_FRENCH_TYPES)
-        return f"{number} {CA_TYPES[kind]} {name}"
+        # Principale agrees with feminine types (rue Principale); chemin is masculine.
+        allowed = CA_FRENCH_TYPES - {"CH"} if name == "Principale" else CA_FRENCH_TYPES
+        kind = weighted_type(types, rng, allowed)
+        return f"{number}, {CA_TYPES[kind].lower()} {name}"
     kind = weighted_type(types, rng, set(CA_TYPES) - CA_FRENCH_TYPES)
     return f"{number} {name} {CA_TYPES[kind]}"
 
@@ -180,6 +184,10 @@ def main():
                    help="Mexico only: use the file with plain U.S. English letters "
                         "instead of the one with Spanish letters")
     a = p.parse_args()
+    # Print UTF-8 whatever the system's default text encoding is, so French and Spanish
+    # letters don't stop the script on Windows.
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.stderr.reconfigure(encoding="utf-8")
     if (a.spanish or a.mix) and a.kind not in ("people", "record"):
         sys.exit("--spanish and --mix are for people names and records only.")
     if (a.spanish or a.mix) and a.business:
@@ -192,6 +200,9 @@ def main():
         sys.exit("French addresses are for Quebec: add --country ca.")
     if a.english_only and a.country != "mx":
         sys.exit("--english-only is for Mexico only: add --country mx.")
+    if a.english_only and (a.spanish or a.french or a.mix):
+        sys.exit("--english-only is for plain letters, and --spanish, --french and --mix add names "
+                 "with accents. Leave one of them out.")
     if a.list and a.kind != "business":
         sys.exit("--list is for business names only; for records use --business.")
     if a.business and a.kind != "record":
